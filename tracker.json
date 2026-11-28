@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 81,
-  "updated": "2026-11-28T16:48:55.241Z",
+  "updated": "2026-11-28T16:48:59.050Z",
   "tasks": [
     {
       "id": 1,
@@ -2821,8 +2821,8 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 75,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Масштаб кота в шейдере",
@@ -2838,14 +2838,14 @@
         },
         {
           "text": "Сборка и файл",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-11-28T16:38:57.902Z",
-      "updated": "2026-11-28T16:48:55.240Z",
+      "updated": "2026-11-28T16:48:59.050Z",
       "started": "2026-11-28T16:38:57.902Z",
-      "completed": null
+      "completed": "2026-11-28T16:48:59.049Z"
     }
   ],
   "events": [
@@ -6677,6 +6677,14 @@
       "actor": "claude",
       "msg": "Перерендер",
       "progress": 75
+    },
+    {
+      "ts": "2026-11-28T16:48:59.050Z",
+      "task": 80,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Кот уменьшен (0.62), мяу — настоящие записи, reel_box_upload.mp4 готов",
+      "progress": 100
     }
   ]
 }
