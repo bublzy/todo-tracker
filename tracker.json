@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 82,
-  "updated": "2026-11-28T18:43:29.496Z",
+  "nextId": 83,
+  "updated": "2026-11-28T19:01:30.874Z",
   "tasks": [
     {
       "id": 1,
@@ -2879,6 +2879,39 @@
       "updated": "2026-11-28T18:43:29.496Z",
       "started": "2026-11-28T18:23:08.705Z",
       "completed": "2026-11-28T18:43:29.494Z"
+    },
+    {
+      "id": 82,
+      "title": "Загрузка «If it fits, I sits» на Funny Stuff Zone",
+      "description": "3D-кот, хозяин со спины, мяу из записей пользователя",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Открыть YouTube Studio",
+          "done": false
+        },
+        {
+          "text": "Загрузить и заполнить",
+          "done": false
+        },
+        {
+          "text": "Опубликовать (Public)",
+          "done": false
+        },
+        {
+          "text": "Записать ссылку",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-11-28T19:01:30.872Z",
+      "updated": "2026-11-28T19:01:30.873Z",
+      "started": "2026-11-28T19:01:30.872Z",
+      "completed": null
     }
   ],
   "events": [
@@ -6748,6 +6781,20 @@
       "actor": "claude",
       "msg": "Мяу из записей пользователя (кот 1/2) в рилсе, клип перерендерен, reel_box_upload.mp4 готов",
       "progress": 100
+    },
+    {
+      "ts": "2026-11-28T19:01:30.873Z",
+      "task": 82,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-11-28T19:01:30.873Z",
+      "task": 82,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
