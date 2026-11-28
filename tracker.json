@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 84,
-  "updated": "2026-11-28T19:58:55.489Z",
+  "updated": "2026-11-28T20:04:29.412Z",
   "tasks": [
     {
       "id": 1,
@@ -2921,7 +2921,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 60,
+      "progress": 80,
       "steps": [
         {
           "text": "Сценарий и мяу",
@@ -2937,7 +2937,7 @@
         },
         {
           "text": "Рендер и сборка",
-          "done": false
+          "done": true
         },
         {
           "text": "Файл для загрузки",
@@ -2946,7 +2946,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-28T19:52:56.108Z",
-      "updated": "2026-11-28T19:58:55.488Z",
+      "updated": "2026-11-28T20:04:29.410Z",
       "started": "2026-11-28T19:52:56.108Z",
       "completed": null
     }
@@ -6894,6 +6894,14 @@
       "actor": "claude",
       "msg": "Анимация клипа — Клип cuke 9,6 с",
       "progress": 60
+    },
+    {
+      "ts": "2026-11-28T20:04:29.410Z",
+      "task": 83,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер и сборка",
+      "progress": 80
     }
   ]
 }
