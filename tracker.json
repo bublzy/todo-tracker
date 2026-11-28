@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 86,
-  "updated": "2026-11-28T21:27:45.402Z",
+  "updated": "2026-11-28T21:27:49.071Z",
   "tasks": [
     {
       "id": 1,
@@ -2995,7 +2995,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 50,
+      "progress": 75,
       "steps": [
         {
           "text": "Растяжка времени в анимации",
@@ -3007,7 +3007,7 @@
         },
         {
           "text": "Рендер и сборка",
-          "done": false
+          "done": true
         },
         {
           "text": "Файл для загрузки",
@@ -3016,7 +3016,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-28T21:16:42.108Z",
-      "updated": "2026-11-28T21:27:45.399Z",
+      "updated": "2026-11-28T21:27:49.070Z",
       "started": "2026-11-28T21:16:42.108Z",
       "completed": null
     }
@@ -7064,6 +7064,14 @@
       "actor": "claude",
       "msg": "Подписи, звук, липсинк",
       "progress": 50
+    },
+    {
+      "ts": "2026-11-28T21:27:49.070Z",
+      "task": 85,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер и сборка",
+      "progress": 75
     }
   ]
 }
