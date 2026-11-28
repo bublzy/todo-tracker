@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 85,
-  "updated": "2026-11-28T20:52:56.797Z",
+  "updated": "2026-11-28T21:03:04.928Z",
   "tasks": [
     {
       "id": 1,
@@ -2958,11 +2958,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Потолок и люстра в шейдере",
-          "done": false
+          "done": true
         },
         {
           "text": "Естественный бросок огурца",
@@ -2983,7 +2983,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-28T20:52:56.796Z",
-      "updated": "2026-11-28T20:52:56.797Z",
+      "updated": "2026-11-28T21:03:04.927Z",
       "started": "2026-11-28T20:52:56.796Z",
       "completed": null
     }
@@ -6961,6 +6961,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-11-28T21:03:04.927Z",
+      "task": 84,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Потолок и люстра в шейдере",
+      "progress": 20
     }
   ]
 }
