@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 79,
-  "updated": "2026-11-28T09:31:39.380Z",
+  "nextId": 80,
+  "updated": "2026-11-28T16:22:18.515Z",
   "tasks": [
     {
       "id": 1,
@@ -2775,6 +2775,43 @@
       "created": "2026-11-28T09:13:59.460Z",
       "updated": "2026-11-28T09:31:39.379Z",
       "started": "2026-11-28T09:13:59.460Z",
+      "completed": null
+    },
+    {
+      "id": 79,
+      "title": "Рилс с котом: «Если влезу — значит, сижу»",
+      "description": "Кот влезает в маленькую коробку на столе, хозяин со спины",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и мяу",
+          "done": false
+        },
+        {
+          "text": "Коробка в шейдере",
+          "done": false
+        },
+        {
+          "text": "Анимация клипа",
+          "done": false
+        },
+        {
+          "text": "Рендер и сборка",
+          "done": false
+        },
+        {
+          "text": "Файл для загрузки",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-11-28T16:22:18.513Z",
+      "updated": "2026-11-28T16:22:18.515Z",
+      "started": "2026-11-28T16:22:18.513Z",
       "completed": null
     }
   ],
@@ -6515,6 +6552,20 @@
       "actor": "claude",
       "msg": "ждёт: фото-референсы лиц от пользователя",
       "progress": 40
+    },
+    {
+      "ts": "2026-11-28T16:22:18.515Z",
+      "task": 79,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-11-28T16:22:18.515Z",
+      "task": 79,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
