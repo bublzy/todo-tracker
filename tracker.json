@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 85,
-  "updated": "2026-11-28T21:08:21.003Z",
+  "nextId": 86,
+  "updated": "2026-11-28T21:16:42.111Z",
   "tasks": [
     {
       "id": 1,
@@ -2986,6 +2986,39 @@
       "updated": "2026-11-28T21:08:21.003Z",
       "started": "2026-11-28T20:52:56.796Z",
       "completed": "2026-11-28T21:08:21.002Z"
+    },
+    {
+      "id": 85,
+      "title": "Рилс «огурец»: длиннее примерно в 2 раза",
+      "description": "Растянуть спокойные планы, действия в реальном темпе",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Растяжка времени в анимации",
+          "done": false
+        },
+        {
+          "text": "Подписи, звук, липсинк",
+          "done": false
+        },
+        {
+          "text": "Рендер и сборка",
+          "done": false
+        },
+        {
+          "text": "Файл для загрузки",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-11-28T21:16:42.108Z",
+      "updated": "2026-11-28T21:16:42.111Z",
+      "started": "2026-11-28T21:16:42.108Z",
+      "completed": null
     }
   ],
   "events": [
@@ -7001,6 +7034,20 @@
       "actor": "claude",
       "msg": "3 сцены, люстра, нормальный бросок огурца: reel_cuke_upload.mp4 готов",
       "progress": 100
+    },
+    {
+      "ts": "2026-11-28T21:16:42.111Z",
+      "task": 85,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-11-28T21:16:42.111Z",
+      "task": 85,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
