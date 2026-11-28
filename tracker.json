@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 84,
-  "updated": "2026-11-28T20:04:29.412Z",
+  "updated": "2026-11-28T20:04:33.206Z",
   "tasks": [
     {
       "id": 1,
@@ -2920,8 +2920,8 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 80,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Сценарий и мяу",
@@ -2941,14 +2941,14 @@
         },
         {
           "text": "Файл для загрузки",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-11-28T19:52:56.108Z",
-      "updated": "2026-11-28T20:04:29.410Z",
+      "updated": "2026-11-28T20:04:33.206Z",
       "started": "2026-11-28T19:52:56.108Z",
-      "completed": null
+      "completed": "2026-11-28T20:04:33.205Z"
     }
   ],
   "events": [
@@ -6902,6 +6902,14 @@
       "actor": "claude",
       "msg": "Рендер и сборка",
       "progress": 80
+    },
+    {
+      "ts": "2026-11-28T20:04:33.206Z",
+      "task": 83,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Рилс «My cat vs a cucumber» готов: reels/cat-3d/reel_cuke_upload.mp4 (9,6 с), ждёт решения о публикации",
+      "progress": 100
     }
   ]
 }
