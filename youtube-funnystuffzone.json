@@ -1,25 +1,45 @@
 {
  "version": 1,
- "updated": "2026-11-28T19:00:39.905Z",
+ "updated": "2026-11-28T21:54:53.116Z",
  "channel": {
   "id": "UC-Q84K0dxrXnFin06qiCadw",
   "title": "Funny Stuff Zone",
   "handle": "@funnystuffzone",
   "thumb": "https://yt3.ggpht.com/2GNYUVKty_D9bnlkRawu8YaN5gs-_s5CSB1S9u8PNSoyGZkcuMbE_5N2OAc9IXSvtxht5bjqtw=s240-c-k-c0x00ffffff-no-rj",
-  "views": 6275,
+  "views": 7528,
   "channelViews": 6266,
   "subs": 7,
   "hiddenSubs": false,
-  "videos": 8
+  "videos": 10
  },
  "videos": [
+  {
+   "id": "fjvZl3e1lyU",
+   "title": "\"I'll remember this, you cucumber psycho.\" 🐱🥒 #shorts",
+   "published": "2026-11-28T21:30:14Z",
+   "duration": 19,
+   "thumb": "https://i.ytimg.com/vi/fjvZl3e1lyU/mqdefault.jpg",
+   "views": 318,
+   "likes": 6,
+   "comments": 0
+  },
+  {
+   "id": "EaaN-XyWKqQ",
+   "title": "\"It fits.\" — my cat vs a box that's WAY too small 🐱📦 #shorts",
+   "published": "2026-11-28T19:03:28Z",
+   "duration": 16,
+   "thumb": "https://i.ytimg.com/vi/EaaN-XyWKqQ/mqdefault.jpg",
+   "views": 927,
+   "likes": 7,
+   "comments": 0
+  },
   {
    "id": "xty-Tzt_CMY",
    "title": "\"I'm not doing anything.\" — my cat vs my glass of milk 🐱🥛 #shorts",
    "published": "2026-11-27T21:59:11Z",
    "duration": 18,
    "thumb": "https://i.ytimg.com/vi/xty-Tzt_CMY/mqdefault.jpg",
-   "views": 1121,
+   "views": 1122,
    "likes": 8,
    "comments": 0
   },
@@ -39,7 +59,7 @@
    "published": "2026-11-26T16:09:36Z",
    "duration": 27,
    "thumb": "https://i.ytimg.com/vi/qMrqO7zsRZ8/mqdefault.jpg",
-   "views": 1561,
+   "views": 1568,
    "likes": 23,
    "comments": 1
   },
@@ -786,6 +806,25 @@
     "xty-Tzt_CMY": 1121,
     "kMQzECSr5rg": 999,
     "qMrqO7zsRZ8": 1561,
+    "8giNb4JcRNc": 84,
+    "D46UP7ZZdqs": 455,
+    "YMWyYhfkYh8": 1293,
+    "iO3abIgk54g": 580,
+    "iV30FQkMz6Y": 182
+   }
+  },
+  {
+   "ts": "2026-11-28T21:54:53.116Z",
+   "views": 7528,
+   "channelViews": 6266,
+   "subs": 7,
+   "videos": 10,
+   "v": {
+    "fjvZl3e1lyU": 318,
+    "EaaN-XyWKqQ": 927,
+    "xty-Tzt_CMY": 1122,
+    "kMQzECSr5rg": 999,
+    "qMrqO7zsRZ8": 1568,
     "8giNb4JcRNc": 84,
     "D46UP7ZZdqs": 455,
     "YMWyYhfkYh8": 1293,
