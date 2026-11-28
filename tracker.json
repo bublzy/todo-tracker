@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 80,
-  "updated": "2026-11-28T16:37:42.472Z",
+  "nextId": 81,
+  "updated": "2026-11-28T16:38:57.903Z",
   "tasks": [
     {
       "id": 1,
@@ -2813,6 +2813,39 @@
       "updated": "2026-11-28T16:37:42.472Z",
       "started": "2026-11-28T16:22:18.513Z",
       "completed": "2026-11-28T16:37:42.470Z"
+    },
+    {
+      "id": 80,
+      "title": "Рилс «If it fits»: кот меньше",
+      "description": "Уменьшить кота относительно хозяина, коробку пропорционально",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Масштаб кота в шейдере",
+          "done": false
+        },
+        {
+          "text": "Подогнать коробку и камеру",
+          "done": false
+        },
+        {
+          "text": "Перерендер",
+          "done": false
+        },
+        {
+          "text": "Сборка и файл",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-11-28T16:38:57.902Z",
+      "updated": "2026-11-28T16:38:57.903Z",
+      "started": "2026-11-28T16:38:57.902Z",
+      "completed": null
     }
   ],
   "events": [
@@ -6606,6 +6639,20 @@
       "actor": "claude",
       "msg": "Рилс «If it fits, I sits» готов: reels/cat-3d/reel_box_upload.mp4 (15,6 с), ждёт решения о публикации",
       "progress": 100
+    },
+    {
+      "ts": "2026-11-28T16:38:57.903Z",
+      "task": 80,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-11-28T16:38:57.903Z",
+      "task": 80,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
