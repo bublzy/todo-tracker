@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 82,
-  "updated": "2026-11-28T18:23:08.707Z",
+  "updated": "2026-11-28T18:23:13.720Z",
   "tasks": [
     {
       "id": 1,
@@ -2855,11 +2855,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 25,
       "steps": [
         {
           "text": "Разобрать записи",
-          "done": false
+          "done": true
         },
         {
           "text": "Мяу на реплики",
@@ -2876,7 +2876,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-28T18:23:08.705Z",
-      "updated": "2026-11-28T18:23:08.707Z",
+      "updated": "2026-11-28T18:23:13.718Z",
       "started": "2026-11-28T18:23:08.705Z",
       "completed": null
     }
@@ -6732,6 +6732,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-11-28T18:23:13.718Z",
+      "task": 81,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Разобрать записи",
+      "progress": 25
     }
   ]
 }
