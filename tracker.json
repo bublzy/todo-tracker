@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 85,
-  "updated": "2026-11-28T21:08:17.012Z",
+  "updated": "2026-11-28T21:08:21.003Z",
   "tasks": [
     {
       "id": 1,
@@ -2957,8 +2957,8 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 80,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Потолок и люстра в шейдере",
@@ -2978,14 +2978,14 @@
         },
         {
           "text": "Файл для загрузки",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-11-28T20:52:56.796Z",
-      "updated": "2026-11-28T21:08:17.011Z",
+      "updated": "2026-11-28T21:08:21.003Z",
       "started": "2026-11-28T20:52:56.796Z",
-      "completed": null
+      "completed": "2026-11-28T21:08:21.002Z"
     }
   ],
   "events": [
@@ -6993,6 +6993,14 @@
       "actor": "claude",
       "msg": "Рендер и сборка",
       "progress": 80
+    },
+    {
+      "ts": "2026-11-28T21:08:21.003Z",
+      "task": 84,
+      "type": "done",
+      "actor": "claude",
+      "msg": "3 сцены, люстра, нормальный бросок огурца: reel_cuke_upload.mp4 готов",
+      "progress": 100
     }
   ]
 }
