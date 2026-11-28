@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 83,
-  "updated": "2026-11-28T19:02:42.560Z",
+  "updated": "2026-11-28T19:04:26.161Z",
   "tasks": [
     {
       "id": 1,
@@ -2887,8 +2887,8 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 50,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Открыть YouTube Studio",
@@ -2900,18 +2900,18 @@
         },
         {
           "text": "Опубликовать (Public)",
-          "done": false
+          "done": true
         },
         {
           "text": "Записать ссылку",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-11-28T19:01:30.872Z",
-      "updated": "2026-11-28T19:02:42.558Z",
+      "updated": "2026-11-28T19:04:26.161Z",
       "started": "2026-11-28T19:01:30.872Z",
-      "completed": null
+      "completed": "2026-11-28T19:04:26.160Z"
     }
   ],
   "events": [
@@ -6811,6 +6811,14 @@
       "actor": "claude",
       "msg": "Загрузить и заполнить — Загружено, данные заполнены",
       "progress": 50
+    },
+    {
+      "ts": "2026-11-28T19:04:26.161Z",
+      "task": 82,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликовано на Funny Stuff Zone (Public): youtube.com/shorts/EaaN-XyWKqQ",
+      "progress": 100
     }
   ]
 }
