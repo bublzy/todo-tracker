@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 86,
-  "updated": "2026-11-28T21:27:52.844Z",
+  "nextId": 87,
+  "updated": "2026-11-28T21:28:40.794Z",
   "tasks": [
     {
       "id": 1,
@@ -3019,6 +3019,39 @@
       "updated": "2026-11-28T21:27:52.844Z",
       "started": "2026-11-28T21:16:42.108Z",
       "completed": "2026-11-28T21:27:52.842Z"
+    },
+    {
+      "id": 86,
+      "title": "Загрузка «My cat vs a cucumber» на Funny Stuff Zone",
+      "description": "3D-кот, 3 сцены, люстра, 18 с",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Открыть YouTube Studio",
+          "done": false
+        },
+        {
+          "text": "Загрузить и заполнить",
+          "done": false
+        },
+        {
+          "text": "Опубликовать (Public)",
+          "done": false
+        },
+        {
+          "text": "Записать ссылку",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-11-28T21:28:40.793Z",
+      "updated": "2026-11-28T21:28:40.794Z",
+      "started": "2026-11-28T21:28:40.793Z",
+      "completed": null
     }
   ],
   "events": [
@@ -7080,6 +7113,20 @@
       "actor": "claude",
       "msg": "Длинная версия 18 с готова: reel_cuke_upload.mp4",
       "progress": 100
+    },
+    {
+      "ts": "2026-11-28T21:28:40.794Z",
+      "task": 86,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-11-28T21:28:40.794Z",
+      "task": 86,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
