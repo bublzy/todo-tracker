@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 84,
-  "updated": "2026-11-28T20:04:33.206Z",
+  "nextId": 85,
+  "updated": "2026-11-28T20:52:56.797Z",
   "tasks": [
     {
       "id": 1,
@@ -2949,6 +2949,43 @@
       "updated": "2026-11-28T20:04:33.206Z",
       "started": "2026-11-28T19:52:56.108Z",
       "completed": "2026-11-28T20:04:33.205Z"
+    },
+    {
+      "id": 84,
+      "title": "Рилс «огурец»: 3 сцены, люстра, нормальное падение огурца",
+      "description": "Крупный план чилла, бросок+прыжок, кот на люстре угрожает",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Потолок и люстра в шейдере",
+          "done": false
+        },
+        {
+          "text": "Естественный бросок огурца",
+          "done": false
+        },
+        {
+          "text": "Три ракурса",
+          "done": false
+        },
+        {
+          "text": "Рендер и сборка",
+          "done": false
+        },
+        {
+          "text": "Файл для загрузки",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-11-28T20:52:56.796Z",
+      "updated": "2026-11-28T20:52:56.797Z",
+      "started": "2026-11-28T20:52:56.796Z",
+      "completed": null
     }
   ],
   "events": [
@@ -6910,6 +6947,20 @@
       "actor": "claude",
       "msg": "Рилс «My cat vs a cucumber» готов: reels/cat-3d/reel_cuke_upload.mp4 (9,6 с), ждёт решения о публикации",
       "progress": 100
+    },
+    {
+      "ts": "2026-11-28T20:52:56.797Z",
+      "task": 84,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-11-28T20:52:56.797Z",
+      "task": 84,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
