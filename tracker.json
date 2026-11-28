@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 82,
-  "updated": "2026-11-28T18:23:13.720Z",
+  "updated": "2026-11-28T18:43:29.496Z",
   "tasks": [
     {
       "id": 1,
@@ -2854,8 +2854,8 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 25,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Разобрать записи",
@@ -2863,22 +2863,22 @@
         },
         {
           "text": "Мяу на реплики",
-          "done": false
+          "done": true
         },
         {
           "text": "Перерендер",
-          "done": false
+          "done": true
         },
         {
           "text": "Сборка и файл",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-11-28T18:23:08.705Z",
-      "updated": "2026-11-28T18:23:13.718Z",
+      "updated": "2026-11-28T18:43:29.496Z",
       "started": "2026-11-28T18:23:08.705Z",
-      "completed": null
+      "completed": "2026-11-28T18:43:29.494Z"
     }
   ],
   "events": [
@@ -6740,6 +6740,14 @@
       "actor": "claude",
       "msg": "Разобрать записи",
       "progress": 25
+    },
+    {
+      "ts": "2026-11-28T18:43:29.496Z",
+      "task": 81,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Мяу из записей пользователя (кот 1/2) в рилсе, клип перерендерен, reel_box_upload.mp4 готов",
+      "progress": 100
     }
   ]
 }
