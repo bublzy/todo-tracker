@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 81,
-  "updated": "2026-11-28T16:48:59.050Z",
+  "nextId": 82,
+  "updated": "2026-11-28T18:23:08.707Z",
   "tasks": [
     {
       "id": 1,
@@ -2846,6 +2846,39 @@
       "updated": "2026-11-28T16:48:59.050Z",
       "started": "2026-11-28T16:38:57.902Z",
       "completed": "2026-11-28T16:48:59.049Z"
+    },
+    {
+      "id": 81,
+      "title": "Рилс «If it fits»: мяуканье из записей пользователя",
+      "description": "Свои записи «кот 1/2.mp3» вместо Commons",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Разобрать записи",
+          "done": false
+        },
+        {
+          "text": "Мяу на реплики",
+          "done": false
+        },
+        {
+          "text": "Перерендер",
+          "done": false
+        },
+        {
+          "text": "Сборка и файл",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-11-28T18:23:08.705Z",
+      "updated": "2026-11-28T18:23:08.707Z",
+      "started": "2026-11-28T18:23:08.705Z",
+      "completed": null
     }
   ],
   "events": [
@@ -6685,6 +6718,20 @@
       "actor": "claude",
       "msg": "Кот уменьшен (0.62), мяу — настоящие записи, reel_box_upload.mp4 готов",
       "progress": 100
+    },
+    {
+      "ts": "2026-11-28T18:23:08.707Z",
+      "task": 81,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-11-28T18:23:08.707Z",
+      "task": 81,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
