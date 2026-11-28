@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 80,
-  "updated": "2026-11-28T16:37:38.488Z",
+  "updated": "2026-11-28T16:37:42.472Z",
   "tasks": [
     {
       "id": 1,
@@ -2784,8 +2784,8 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 80,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Сценарий и мяу",
@@ -2805,14 +2805,14 @@
         },
         {
           "text": "Файл для загрузки",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-11-28T16:22:18.513Z",
-      "updated": "2026-11-28T16:37:38.486Z",
+      "updated": "2026-11-28T16:37:42.472Z",
       "started": "2026-11-28T16:22:18.513Z",
-      "completed": null
+      "completed": "2026-11-28T16:37:42.470Z"
     }
   ],
   "events": [
@@ -6598,6 +6598,14 @@
       "actor": "claude",
       "msg": "Рендер и сборка",
       "progress": 80
+    },
+    {
+      "ts": "2026-11-28T16:37:42.472Z",
+      "task": 79,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Рилс «If it fits, I sits» готов: reels/cat-3d/reel_box_upload.mp4 (15,6 с), ждёт решения о публикации",
+      "progress": 100
     }
   ]
 }
