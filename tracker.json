@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 83,
-  "updated": "2026-11-28T19:04:26.161Z",
+  "nextId": 84,
+  "updated": "2026-11-28T19:52:56.109Z",
   "tasks": [
     {
       "id": 1,
@@ -2912,6 +2912,43 @@
       "updated": "2026-11-28T19:04:26.161Z",
       "started": "2026-11-28T19:01:30.872Z",
       "completed": "2026-11-28T19:04:26.160Z"
+    },
+    {
+      "id": 83,
+      "title": "Рилс с котом: кот и огурец",
+      "description": "Кот чилит, хозяин кидает огурец, кот подпрыгивает до потолка: «огуречный психопат»",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и мяу",
+          "done": false
+        },
+        {
+          "text": "Огурец в шейдере",
+          "done": false
+        },
+        {
+          "text": "Анимация клипа",
+          "done": false
+        },
+        {
+          "text": "Рендер и сборка",
+          "done": false
+        },
+        {
+          "text": "Файл для загрузки",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-11-28T19:52:56.108Z",
+      "updated": "2026-11-28T19:52:56.109Z",
+      "started": "2026-11-28T19:52:56.108Z",
+      "completed": null
     }
   ],
   "events": [
@@ -6819,6 +6856,20 @@
       "actor": "claude",
       "msg": "Опубликовано на Funny Stuff Zone (Public): youtube.com/shorts/EaaN-XyWKqQ",
       "progress": 100
+    },
+    {
+      "ts": "2026-11-28T19:52:56.109Z",
+      "task": 83,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-11-28T19:52:56.109Z",
+      "task": 83,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
