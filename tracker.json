@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 86,
-  "updated": "2026-11-28T21:27:49.071Z",
+  "updated": "2026-11-28T21:27:52.844Z",
   "tasks": [
     {
       "id": 1,
@@ -2994,8 +2994,8 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 75,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Растяжка времени в анимации",
@@ -3011,14 +3011,14 @@
         },
         {
           "text": "Файл для загрузки",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-11-28T21:16:42.108Z",
-      "updated": "2026-11-28T21:27:49.070Z",
+      "updated": "2026-11-28T21:27:52.844Z",
       "started": "2026-11-28T21:16:42.108Z",
-      "completed": null
+      "completed": "2026-11-28T21:27:52.842Z"
     }
   ],
   "events": [
@@ -7072,6 +7072,14 @@
       "actor": "claude",
       "msg": "Рендер и сборка",
       "progress": 75
+    },
+    {
+      "ts": "2026-11-28T21:27:52.844Z",
+      "task": 85,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Длинная версия 18 с готова: reel_cuke_upload.mp4",
+      "progress": 100
     }
   ]
 }
