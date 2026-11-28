@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 86,
-  "updated": "2026-11-28T21:16:42.111Z",
+  "updated": "2026-11-28T21:27:41.054Z",
   "tasks": [
     {
       "id": 1,
@@ -2995,11 +2995,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 25,
       "steps": [
         {
           "text": "Растяжка времени в анимации",
-          "done": false
+          "done": true
         },
         {
           "text": "Подписи, звук, липсинк",
@@ -3016,7 +3016,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-28T21:16:42.108Z",
-      "updated": "2026-11-28T21:16:42.111Z",
+      "updated": "2026-11-28T21:27:41.052Z",
       "started": "2026-11-28T21:16:42.108Z",
       "completed": null
     }
@@ -7048,6 +7048,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-11-28T21:27:41.052Z",
+      "task": 85,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Растяжка времени в анимации",
+      "progress": 25
     }
   ]
 }
