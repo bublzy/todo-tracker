@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 84,
-  "updated": "2026-11-28T19:52:56.109Z",
+  "updated": "2026-11-28T19:58:47.983Z",
   "tasks": [
     {
       "id": 1,
@@ -2921,11 +2921,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Сценарий и мяу",
-          "done": false
+          "done": true
         },
         {
           "text": "Огурец в шейдере",
@@ -2946,7 +2946,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-28T19:52:56.108Z",
-      "updated": "2026-11-28T19:52:56.109Z",
+      "updated": "2026-11-28T19:58:47.982Z",
       "started": "2026-11-28T19:52:56.108Z",
       "completed": null
     }
@@ -6870,6 +6870,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-11-28T19:58:47.982Z",
+      "task": 83,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и мяу",
+      "progress": 20
     }
   ]
 }
