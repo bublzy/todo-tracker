@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 80,
-  "updated": "2026-11-28T16:22:18.515Z",
+  "updated": "2026-11-28T16:29:36.577Z",
   "tasks": [
     {
       "id": 1,
@@ -2785,11 +2785,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Сценарий и мяу",
-          "done": false
+          "done": true
         },
         {
           "text": "Коробка в шейдере",
@@ -2810,7 +2810,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-28T16:22:18.513Z",
-      "updated": "2026-11-28T16:22:18.515Z",
+      "updated": "2026-11-28T16:29:36.576Z",
       "started": "2026-11-28T16:22:18.513Z",
       "completed": null
     }
@@ -6566,6 +6566,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-11-28T16:29:36.576Z",
+      "task": 79,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и мяу",
+      "progress": 20
     }
   ]
 }
