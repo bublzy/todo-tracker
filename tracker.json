@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 81,
-  "updated": "2026-11-28T16:38:57.903Z",
+  "updated": "2026-11-28T16:42:00.495Z",
   "tasks": [
     {
       "id": 1,
@@ -2822,11 +2822,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 25,
       "steps": [
         {
           "text": "Масштаб кота в шейдере",
-          "done": false
+          "done": true
         },
         {
           "text": "Подогнать коробку и камеру",
@@ -2843,7 +2843,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-28T16:38:57.902Z",
-      "updated": "2026-11-28T16:38:57.903Z",
+      "updated": "2026-11-28T16:42:00.493Z",
       "started": "2026-11-28T16:38:57.902Z",
       "completed": null
     }
@@ -6653,6 +6653,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-11-28T16:42:00.493Z",
+      "task": 80,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Масштаб кота в шейдере",
+      "progress": 25
     }
   ]
 }
