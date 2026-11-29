@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 88,
-  "updated": "2026-11-29T20:50:57.802Z",
+  "nextId": 89,
+  "updated": "2026-11-29T20:52:54.498Z",
   "tasks": [
     {
       "id": 1,
@@ -3089,6 +3089,43 @@
       "updated": "2026-11-29T20:50:57.802Z",
       "started": "2026-11-29T20:36:12.265Z",
       "completed": "2026-11-29T20:50:57.801Z"
+    },
+    {
+      "id": 88,
+      "title": "«Cucumber 2»: кот уходит, хозяин убегает",
+      "description": "Финал: хозяин удирает из кадра, кот уходит и спрыгивает со стола",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Смещение хозяина в шейдере",
+          "done": false
+        },
+        {
+          "text": "Анимация побега и ухода кота",
+          "done": false
+        },
+        {
+          "text": "Подписи, пыль, звуки",
+          "done": false
+        },
+        {
+          "text": "Рендер и сборка",
+          "done": false
+        },
+        {
+          "text": "Файл для загрузки",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-11-29T20:52:54.496Z",
+      "updated": "2026-11-29T20:52:54.498Z",
+      "started": "2026-11-29T20:52:54.496Z",
+      "completed": null
     }
   ],
   "events": [
@@ -7242,6 +7279,20 @@
       "actor": "claude",
       "msg": "Рилс «Cucumber 2: Revenge» готов: reels/cat-3d/reel_rev_upload.mp4 (18 с), ждёт решения о публикации",
       "progress": 100
+    },
+    {
+      "ts": "2026-11-29T20:52:54.498Z",
+      "task": 88,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-11-29T20:52:54.498Z",
+      "task": 88,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
