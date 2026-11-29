@@ -1,13 +1,13 @@
 {
  "version": 1,
- "updated": "2026-11-29T07:24:06.067Z",
+ "updated": "2026-11-29T09:59:56.719Z",
  "channel": {
   "id": "UC-Q84K0dxrXnFin06qiCadw",
   "title": "Funny Stuff Zone",
   "handle": "@funnystuffzone",
   "thumb": "https://yt3.ggpht.com/2GNYUVKty_D9bnlkRawu8YaN5gs-_s5CSB1S9u8PNSoyGZkcuMbE_5N2OAc9IXSvtxht5bjqtw=s240-c-k-c0x00ffffff-no-rj",
-  "views": 8594,
-  "channelViews": 6266,
+  "views": 8663,
+  "channelViews": 7477,
   "subs": 7,
   "hiddenSubs": false,
   "videos": 10
@@ -19,7 +19,7 @@
    "published": "2026-11-28T21:30:14Z",
    "duration": 19,
    "thumb": "https://i.ytimg.com/vi/fjvZl3e1lyU/mqdefault.jpg",
-   "views": 1082,
+   "views": 1086,
    "likes": 13,
    "comments": 0
   },
@@ -29,7 +29,7 @@
    "published": "2026-11-28T19:03:28Z",
    "duration": 16,
    "thumb": "https://i.ytimg.com/vi/EaaN-XyWKqQ/mqdefault.jpg",
-   "views": 1191,
+   "views": 1192,
    "likes": 5,
    "comments": 0
   },
@@ -39,9 +39,9 @@
    "published": "2026-11-27T21:59:11Z",
    "duration": 18,
    "thumb": "https://i.ytimg.com/vi/xty-Tzt_CMY/mqdefault.jpg",
-   "views": 1123,
+   "views": 1175,
    "likes": 10,
-   "comments": 0
+   "comments": 1
   },
   {
    "id": "kMQzECSr5rg",
@@ -50,7 +50,7 @@
    "duration": 25,
    "thumb": "https://i.ytimg.com/vi/kMQzECSr5rg/mqdefault.jpg",
    "views": 1001,
-   "likes": 15,
+   "likes": 17,
    "comments": 0
   },
   {
@@ -59,7 +59,7 @@
    "published": "2026-11-26T16:09:36Z",
    "duration": 27,
    "thumb": "https://i.ytimg.com/vi/qMrqO7zsRZ8/mqdefault.jpg",
-   "views": 1602,
+   "views": 1613,
    "likes": 23,
    "comments": 1
   },
@@ -79,7 +79,7 @@
    "published": "2026-11-22T22:00:37Z",
    "duration": 31,
    "thumb": "https://i.ytimg.com/vi/D46UP7ZZdqs/mqdefault.jpg",
-   "views": 456,
+   "views": 457,
    "likes": 8,
    "comments": 0
   },
@@ -884,6 +884,25 @@
     "qMrqO7zsRZ8": 1602,
     "8giNb4JcRNc": 84,
     "D46UP7ZZdqs": 456,
+    "YMWyYhfkYh8": 1293,
+    "iO3abIgk54g": 580,
+    "iV30FQkMz6Y": 182
+   }
+  },
+  {
+   "ts": "2026-11-29T09:59:56.719Z",
+   "views": 8663,
+   "channelViews": 7477,
+   "subs": 7,
+   "videos": 10,
+   "v": {
+    "fjvZl3e1lyU": 1086,
+    "EaaN-XyWKqQ": 1192,
+    "xty-Tzt_CMY": 1175,
+    "kMQzECSr5rg": 1001,
+    "qMrqO7zsRZ8": 1613,
+    "8giNb4JcRNc": 84,
+    "D46UP7ZZdqs": 457,
     "YMWyYhfkYh8": 1293,
     "iO3abIgk54g": 580,
     "iV30FQkMz6Y": 182
