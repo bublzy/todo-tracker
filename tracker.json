@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 90,
-  "updated": "2026-11-29T21:16:26.322Z",
+  "updated": "2026-11-29T21:16:30.168Z",
   "tasks": [
     {
       "id": 1,
@@ -3135,7 +3135,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 25,
+      "progress": 50,
       "steps": [
         {
           "text": "Открыть YouTube Studio",
@@ -3143,7 +3143,7 @@
         },
         {
           "text": "Загрузить и заполнить",
-          "done": false
+          "done": true
         },
         {
           "text": "Опубликовать (Public)",
@@ -3156,7 +3156,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-29T21:14:44.011Z",
-      "updated": "2026-11-29T21:16:26.321Z",
+      "updated": "2026-11-29T21:16:30.166Z",
       "started": "2026-11-29T21:14:44.011Z",
       "completed": null
     }
@@ -7388,6 +7388,14 @@
       "actor": "claude",
       "msg": "Открыть YouTube Studio",
       "progress": 25
+    },
+    {
+      "ts": "2026-11-29T21:16:30.166Z",
+      "task": 89,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Загрузить и заполнить — Загружено, данные заполнены",
+      "progress": 50
     }
   ]
 }
