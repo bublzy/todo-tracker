@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 91,
-  "updated": "2026-11-29T21:36:28.594Z",
+  "updated": "2026-11-29T21:36:32.788Z",
   "tasks": [
     {
       "id": 1,
@@ -3168,7 +3168,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 67,
+      "progress": 83,
       "steps": [
         {
           "text": "Лазерная точка в шейдере",
@@ -3188,7 +3188,7 @@
         },
         {
           "text": "Монтаж: звёзды и «to be continued»",
-          "done": false
+          "done": true
         },
         {
           "text": "Файл для загрузки",
@@ -3197,7 +3197,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-29T21:21:18.167Z",
-      "updated": "2026-11-29T21:36:28.592Z",
+      "updated": "2026-11-29T21:36:32.786Z",
       "started": "2026-11-29T21:21:18.167Z",
       "completed": null
     }
@@ -7491,6 +7491,14 @@
       "actor": "claude",
       "msg": "Рендер",
       "progress": 67
+    },
+    {
+      "ts": "2026-11-29T21:36:32.786Z",
+      "task": 90,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Монтаж: звёзды и «to be continued»",
+      "progress": 83
     }
   ]
 }
