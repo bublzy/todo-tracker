@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 88,
-  "updated": "2026-11-29T20:40:31.826Z",
+  "updated": "2026-11-29T20:40:35.850Z",
   "tasks": [
     {
       "id": 1,
@@ -3061,7 +3061,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 20,
+      "progress": 40,
       "steps": [
         {
           "text": "Сценарий и мяу",
@@ -3069,7 +3069,7 @@
         },
         {
           "text": "Анимация 3 сцен",
-          "done": false
+          "done": true
         },
         {
           "text": "Проверка кадров",
@@ -3086,7 +3086,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-29T20:36:12.265Z",
-      "updated": "2026-11-29T20:40:31.825Z",
+      "updated": "2026-11-29T20:40:35.848Z",
       "started": "2026-11-29T20:36:12.265Z",
       "completed": null
     }
@@ -7210,6 +7210,14 @@
       "actor": "claude",
       "msg": "Сценарий и мяу",
       "progress": 20
+    },
+    {
+      "ts": "2026-11-29T20:40:35.848Z",
+      "task": 87,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Анимация 3 сцен",
+      "progress": 40
     }
   ]
 }
