@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 91,
-  "updated": "2026-11-29T21:27:17.120Z",
+  "updated": "2026-11-29T21:36:28.594Z",
   "tasks": [
     {
       "id": 1,
@@ -3168,7 +3168,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 50,
+      "progress": 67,
       "steps": [
         {
           "text": "Лазерная точка в шейдере",
@@ -3184,7 +3184,7 @@
         },
         {
           "text": "Рендер",
-          "done": false
+          "done": true
         },
         {
           "text": "Монтаж: звёзды и «to be continued»",
@@ -3197,7 +3197,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-29T21:21:18.167Z",
-      "updated": "2026-11-29T21:27:17.119Z",
+      "updated": "2026-11-29T21:36:28.592Z",
       "started": "2026-11-29T21:21:18.167Z",
       "completed": null
     }
@@ -7483,6 +7483,14 @@
       "actor": "claude",
       "msg": "Анимация 4 сцен — 4 сцены: стол, удар о стену, на полу с точкой на лбу, злой взгляд сверху",
       "progress": 50
+    },
+    {
+      "ts": "2026-11-29T21:36:28.592Z",
+      "task": 90,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер",
+      "progress": 67
     }
   ]
 }
