@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 91,
-  "updated": "2026-11-29T21:36:32.788Z",
+  "updated": "2026-11-29T21:36:36.541Z",
   "tasks": [
     {
       "id": 1,
@@ -3167,8 +3167,8 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 83,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Лазерная точка в шейдере",
@@ -3192,14 +3192,14 @@
         },
         {
           "text": "Файл для загрузки",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-11-29T21:21:18.167Z",
-      "updated": "2026-11-29T21:36:32.786Z",
+      "updated": "2026-11-29T21:36:36.540Z",
       "started": "2026-11-29T21:21:18.167Z",
-      "completed": null
+      "completed": "2026-11-29T21:36:36.539Z"
     }
   ],
   "events": [
@@ -7499,6 +7499,14 @@
       "actor": "claude",
       "msg": "Монтаж: звёзды и «to be continued»",
       "progress": 83
+    },
+    {
+      "ts": "2026-11-29T21:36:36.540Z",
+      "task": 90,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Рилс «My cat vs the red dot» готов: reels/cat-3d/reel_dot_upload.mp4 (20,6 с), ждёт решения о публикации",
+      "progress": 100
     }
   ]
 }
