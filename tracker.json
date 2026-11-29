@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 92,
-  "updated": "2026-11-29T21:41:32.194Z",
+  "updated": "2026-11-29T21:53:51.287Z",
   "tasks": [
     {
       "id": 1,
@@ -3209,11 +3209,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 33,
       "steps": [
         {
           "text": "Шейдер точки",
-          "done": false
+          "done": true
         },
         {
           "text": "Перерендер",
@@ -3226,7 +3226,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-29T21:41:32.192Z",
-      "updated": "2026-11-29T21:41:32.194Z",
+      "updated": "2026-11-29T21:53:51.285Z",
       "started": "2026-11-29T21:41:32.192Z",
       "completed": null
     }
@@ -7550,6 +7550,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-11-29T21:53:51.285Z",
+      "task": 91,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Шейдер точки",
+      "progress": 33
     }
   ]
 }
