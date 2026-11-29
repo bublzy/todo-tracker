@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 92,
-  "updated": "2026-11-29T21:53:55.442Z",
+  "updated": "2026-11-29T21:53:59.102Z",
   "tasks": [
     {
       "id": 1,
@@ -3208,8 +3208,8 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 67,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Шейдер точки",
@@ -3221,14 +3221,14 @@
         },
         {
           "text": "Сборка и файл",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-11-29T21:41:32.192Z",
-      "updated": "2026-11-29T21:53:55.441Z",
+      "updated": "2026-11-29T21:53:59.102Z",
       "started": "2026-11-29T21:41:32.192Z",
-      "completed": null
+      "completed": "2026-11-29T21:53:59.101Z"
     }
   ],
   "events": [
@@ -7566,6 +7566,14 @@
       "actor": "claude",
       "msg": "Перерендер",
       "progress": 67
+    },
+    {
+      "ts": "2026-11-29T21:53:59.102Z",
+      "task": 91,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Точка — чёткий красный диск, клип перерендерен, reel_dot_upload.mp4 готов",
+      "progress": 100
     }
   ]
 }
