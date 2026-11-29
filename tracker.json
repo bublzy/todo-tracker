@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 91,
-  "updated": "2026-11-29T21:36:36.541Z",
+  "nextId": 92,
+  "updated": "2026-11-29T21:41:32.194Z",
   "tasks": [
     {
       "id": 1,
@@ -3200,6 +3200,35 @@
       "updated": "2026-11-29T21:36:36.540Z",
       "started": "2026-11-29T21:21:18.167Z",
       "completed": "2026-11-29T21:36:36.539Z"
+    },
+    {
+      "id": 91,
+      "title": "«Красная точка»: чёткая красная точка",
+      "description": "Точка — плотный красный диск вместо размытого пятна",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Шейдер точки",
+          "done": false
+        },
+        {
+          "text": "Перерендер",
+          "done": false
+        },
+        {
+          "text": "Сборка и файл",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-11-29T21:41:32.192Z",
+      "updated": "2026-11-29T21:41:32.194Z",
+      "started": "2026-11-29T21:41:32.192Z",
+      "completed": null
     }
   ],
   "events": [
@@ -7507,6 +7536,20 @@
       "actor": "claude",
       "msg": "Рилс «My cat vs the red dot» готов: reels/cat-3d/reel_dot_upload.mp4 (20,6 с), ждёт решения о публикации",
       "progress": 100
+    },
+    {
+      "ts": "2026-11-29T21:41:32.194Z",
+      "task": 91,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-11-29T21:41:32.194Z",
+      "task": 91,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
