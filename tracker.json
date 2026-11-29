@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 90,
-  "updated": "2026-11-29T21:18:31.036Z",
+  "nextId": 91,
+  "updated": "2026-11-29T21:21:18.168Z",
   "tasks": [
     {
       "id": 1,
@@ -3159,6 +3159,47 @@
       "updated": "2026-11-29T21:18:31.036Z",
       "started": "2026-11-29T21:14:44.011Z",
       "completed": "2026-11-29T21:18:31.035Z"
+    },
+    {
+      "id": 90,
+      "title": "Рилс с котом: «Красная точка»",
+      "description": "Лазер, кот врезается в стену, точка на лбу, злой взгляд, продолжение следует",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Лазерная точка в шейдере",
+          "done": false
+        },
+        {
+          "text": "Сценарий и мяу",
+          "done": false
+        },
+        {
+          "text": "Анимация 4 сцен",
+          "done": false
+        },
+        {
+          "text": "Рендер",
+          "done": false
+        },
+        {
+          "text": "Монтаж: звёзды и «to be continued»",
+          "done": false
+        },
+        {
+          "text": "Файл для загрузки",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-11-29T21:21:18.167Z",
+      "updated": "2026-11-29T21:21:18.168Z",
+      "started": "2026-11-29T21:21:18.167Z",
+      "completed": null
     }
   ],
   "events": [
@@ -7404,6 +7445,20 @@
       "actor": "claude",
       "msg": "Опубликовано на Funny Stuff Zone (Public): youtube.com/shorts/hl6CAmkn8d0",
       "progress": 100
+    },
+    {
+      "ts": "2026-11-29T21:21:18.168Z",
+      "task": 90,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-11-29T21:21:18.168Z",
+      "task": 90,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
