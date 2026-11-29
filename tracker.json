@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 89,
-  "updated": "2026-11-29T21:05:31.530Z",
+  "updated": "2026-11-29T21:05:35.313Z",
   "tasks": [
     {
       "id": 1,
@@ -3097,8 +3097,8 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 80,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Смещение хозяина в шейдере",
@@ -3118,14 +3118,14 @@
         },
         {
           "text": "Файл для загрузки",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-11-29T20:52:54.496Z",
-      "updated": "2026-11-29T21:05:31.529Z",
+      "updated": "2026-11-29T21:05:35.313Z",
       "started": "2026-11-29T20:52:54.496Z",
-      "completed": null
+      "completed": "2026-11-29T21:05:35.312Z"
     }
   ],
   "events": [
@@ -7325,6 +7325,14 @@
       "actor": "claude",
       "msg": "Рендер и сборка",
       "progress": 80
+    },
+    {
+      "ts": "2026-11-29T21:05:35.313Z",
+      "task": 88,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Хозяин удирает, кот уходит: reel_rev_upload.mp4 (20,4 с) готов",
+      "progress": 100
     }
   ]
 }
