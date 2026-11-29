@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 88,
-  "updated": "2026-11-29T20:50:53.530Z",
+  "updated": "2026-11-29T20:50:57.802Z",
   "tasks": [
     {
       "id": 1,
@@ -3060,8 +3060,8 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 80,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Сценарий и мяу",
@@ -3081,14 +3081,14 @@
         },
         {
           "text": "Файл для загрузки",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-11-29T20:36:12.265Z",
-      "updated": "2026-11-29T20:50:53.529Z",
+      "updated": "2026-11-29T20:50:57.802Z",
       "started": "2026-11-29T20:36:12.265Z",
-      "completed": null
+      "completed": "2026-11-29T20:50:57.801Z"
     }
   ],
   "events": [
@@ -7234,6 +7234,14 @@
       "actor": "claude",
       "msg": "Рендер и сборка",
       "progress": 80
+    },
+    {
+      "ts": "2026-11-29T20:50:57.802Z",
+      "task": 87,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Рилс «Cucumber 2: Revenge» готов: reels/cat-3d/reel_rev_upload.mp4 (18 с), ждёт решения о публикации",
+      "progress": 100
     }
   ]
 }
