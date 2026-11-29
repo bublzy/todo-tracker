@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 88,
-  "updated": "2026-11-29T20:36:12.267Z",
+  "updated": "2026-11-29T20:40:31.826Z",
   "tasks": [
     {
       "id": 1,
@@ -3061,11 +3061,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Сценарий и мяу",
-          "done": false
+          "done": true
         },
         {
           "text": "Анимация 3 сцен",
@@ -3086,7 +3086,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-29T20:36:12.265Z",
-      "updated": "2026-11-29T20:36:12.267Z",
+      "updated": "2026-11-29T20:40:31.825Z",
       "started": "2026-11-29T20:36:12.265Z",
       "completed": null
     }
@@ -7202,6 +7202,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-11-29T20:40:31.825Z",
+      "task": 87,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и мяу",
+      "progress": 20
     }
   ]
 }
