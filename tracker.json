@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 91,
-  "updated": "2026-11-29T21:21:18.168Z",
+  "updated": "2026-11-29T21:27:09.345Z",
   "tasks": [
     {
       "id": 1,
@@ -3168,11 +3168,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Лазерная точка в шейдере",
-          "done": false
+          "done": true
         },
         {
           "text": "Сценарий и мяу",
@@ -3197,7 +3197,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-29T21:21:18.167Z",
-      "updated": "2026-11-29T21:21:18.168Z",
+      "updated": "2026-11-29T21:27:09.344Z",
       "started": "2026-11-29T21:21:18.167Z",
       "completed": null
     }
@@ -7459,6 +7459,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-11-29T21:27:09.344Z",
+      "task": 90,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Лазерная точка в шейдере",
+      "progress": 17
     }
   ]
 }
