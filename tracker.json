@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 92,
-  "updated": "2026-11-29T21:53:59.102Z",
+  "nextId": 93,
+  "updated": "2026-11-29T21:54:48.797Z",
   "tasks": [
     {
       "id": 1,
@@ -3229,6 +3229,39 @@
       "updated": "2026-11-29T21:53:59.102Z",
       "started": "2026-11-29T21:41:32.192Z",
       "completed": "2026-11-29T21:53:59.101Z"
+    },
+    {
+      "id": 92,
+      "title": "Загрузка «My cat vs the red dot» на Funny Stuff Zone",
+      "description": "Лазерная точка, продолжение следует, 20,6 с",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Открыть YouTube Studio",
+          "done": false
+        },
+        {
+          "text": "Загрузить и заполнить",
+          "done": false
+        },
+        {
+          "text": "Опубликовать (Public)",
+          "done": false
+        },
+        {
+          "text": "Записать ссылку",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-11-29T21:54:48.796Z",
+      "updated": "2026-11-29T21:54:48.797Z",
+      "started": "2026-11-29T21:54:48.796Z",
+      "completed": null
     }
   ],
   "events": [
@@ -7574,6 +7607,20 @@
       "actor": "claude",
       "msg": "Точка — чёткий красный диск, клип перерендерен, reel_dot_upload.mp4 готов",
       "progress": 100
+    },
+    {
+      "ts": "2026-11-29T21:54:48.797Z",
+      "task": 92,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-11-29T21:54:48.797Z",
+      "task": 92,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
