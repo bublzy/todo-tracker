@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 89,
-  "updated": "2026-11-29T21:05:27.546Z",
+  "updated": "2026-11-29T21:05:31.530Z",
   "tasks": [
     {
       "id": 1,
@@ -3098,7 +3098,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 60,
+      "progress": 80,
       "steps": [
         {
           "text": "Смещение хозяина в шейдере",
@@ -3114,7 +3114,7 @@
         },
         {
           "text": "Рендер и сборка",
-          "done": false
+          "done": true
         },
         {
           "text": "Файл для загрузки",
@@ -3123,7 +3123,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-29T20:52:54.496Z",
-      "updated": "2026-11-29T21:05:27.544Z",
+      "updated": "2026-11-29T21:05:31.529Z",
       "started": "2026-11-29T20:52:54.496Z",
       "completed": null
     }
@@ -7317,6 +7317,14 @@
       "actor": "claude",
       "msg": "Подписи, пыль, звуки",
       "progress": 60
+    },
+    {
+      "ts": "2026-11-29T21:05:31.529Z",
+      "task": 88,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер и сборка",
+      "progress": 80
     }
   ]
 }
