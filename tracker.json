@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 87,
-  "updated": "2026-11-28T21:30:38.603Z",
+  "nextId": 88,
+  "updated": "2026-11-29T20:36:12.267Z",
   "tasks": [
     {
       "id": 1,
@@ -3052,6 +3052,43 @@
       "updated": "2026-11-28T21:30:38.603Z",
       "started": "2026-11-28T21:28:40.793Z",
       "completed": "2026-11-28T21:30:38.601Z"
+    },
+    {
+      "id": 87,
+      "title": "Рилс с котом: «Огурец 2: Месть»",
+      "description": "Кот подкладывает огурец хозяину, хозяин подскакивает",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и мяу",
+          "done": false
+        },
+        {
+          "text": "Анимация 3 сцен",
+          "done": false
+        },
+        {
+          "text": "Проверка кадров",
+          "done": false
+        },
+        {
+          "text": "Рендер и сборка",
+          "done": false
+        },
+        {
+          "text": "Файл для загрузки",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-11-29T20:36:12.265Z",
+      "updated": "2026-11-29T20:36:12.267Z",
+      "started": "2026-11-29T20:36:12.265Z",
+      "completed": null
     }
   ],
   "events": [
@@ -7151,6 +7188,20 @@
       "actor": "claude",
       "msg": "Опубликовано на Funny Stuff Zone (Public): youtube.com/shorts/fjvZl3e1lyU",
       "progress": 100
+    },
+    {
+      "ts": "2026-11-29T20:36:12.267Z",
+      "task": 87,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-11-29T20:36:12.267Z",
+      "task": 87,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
