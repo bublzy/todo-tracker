@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 89,
-  "updated": "2026-11-29T21:05:35.313Z",
+  "nextId": 90,
+  "updated": "2026-11-29T21:14:44.013Z",
   "tasks": [
     {
       "id": 1,
@@ -3126,6 +3126,39 @@
       "updated": "2026-11-29T21:05:35.313Z",
       "started": "2026-11-29T20:52:54.496Z",
       "completed": "2026-11-29T21:05:35.312Z"
+    },
+    {
+      "id": 89,
+      "title": "Загрузка «Cucumber 2: Revenge» на Funny Stuff Zone",
+      "description": "Продолжение огурца, 20 с",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Открыть YouTube Studio",
+          "done": false
+        },
+        {
+          "text": "Загрузить и заполнить",
+          "done": false
+        },
+        {
+          "text": "Опубликовать (Public)",
+          "done": false
+        },
+        {
+          "text": "Записать ссылку",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-11-29T21:14:44.011Z",
+      "updated": "2026-11-29T21:14:44.013Z",
+      "started": "2026-11-29T21:14:44.011Z",
+      "completed": null
     }
   ],
   "events": [
@@ -7333,6 +7366,20 @@
       "actor": "claude",
       "msg": "Хозяин удирает, кот уходит: reel_rev_upload.mp4 (20,4 с) готов",
       "progress": 100
+    },
+    {
+      "ts": "2026-11-29T21:14:44.013Z",
+      "task": 89,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-11-29T21:14:44.013Z",
+      "task": 89,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
