@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T10:33:38.069Z",
+ "updated": "2026-11-30T13:31:02.334Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Наука — Сегодня",
@@ -1063,6 +1063,17 @@
   },
   {
    "ts": "2026-11-30T10:33:38.069Z",
+   "views": 159,
+   "channelViews": 159,
+   "subs": 1,
+   "videos": 2,
+   "v": {
+    "O0FypmBZ7E4": 16,
+    "udKb8RWEOgM": 143
+   }
+  },
+  {
+   "ts": "2026-11-30T13:31:02.334Z",
    "views": 159,
    "channelViews": 159,
    "subs": 1,
