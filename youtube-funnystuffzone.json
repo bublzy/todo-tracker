@@ -1,13 +1,13 @@
 {
  "version": 1,
- "updated": "2026-11-30T04:28:55.858Z",
+ "updated": "2026-11-30T07:45:55.506Z",
  "channel": {
   "id": "UC-Q84K0dxrXnFin06qiCadw",
   "title": "Funny Stuff Zone",
   "handle": "@funnystuffzone",
   "thumb": "https://yt3.ggpht.com/2GNYUVKty_D9bnlkRawu8YaN5gs-_s5CSB1S9u8PNSoyGZkcuMbE_5N2OAc9IXSvtxht5bjqtw=s240-c-k-c0x00ffffff-no-rj",
-  "views": 10817,
-  "channelViews": 8959,
+  "views": 10941,
+  "channelViews": 9010,
   "subs": 10,
   "hiddenSubs": false,
   "videos": 12
@@ -19,7 +19,7 @@
    "published": "2026-11-29T21:56:32Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/4ChpvL_c7xg/mqdefault.jpg",
-   "views": 1224,
+   "views": 1232,
    "likes": 7,
    "comments": 0
   },
@@ -29,7 +29,7 @@
    "published": "2026-11-29T21:18:09Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/hl6CAmkn8d0/mqdefault.jpg",
-   "views": 281,
+   "views": 355,
    "likes": 3,
    "comments": 0
   },
@@ -49,7 +49,7 @@
    "published": "2026-11-28T19:03:28Z",
    "duration": 16,
    "thumb": "https://i.ytimg.com/vi/EaaN-XyWKqQ/mqdefault.jpg",
-   "views": 1224,
+   "views": 1239,
    "likes": 6,
    "comments": 0
   },
@@ -59,7 +59,7 @@
    "published": "2026-11-27T21:59:11Z",
    "duration": 18,
    "thumb": "https://i.ytimg.com/vi/xty-Tzt_CMY/mqdefault.jpg",
-   "views": 1211,
+   "views": 1214,
    "likes": 10,
    "comments": 1
   },
@@ -79,7 +79,7 @@
    "published": "2026-11-26T16:09:36Z",
    "duration": 27,
    "thumb": "https://i.ytimg.com/vi/qMrqO7zsRZ8/mqdefault.jpg",
-   "views": 1695,
+   "views": 1719,
    "likes": 25,
    "comments": 1
   },
@@ -1041,6 +1041,27 @@
     "xty-Tzt_CMY": 1211,
     "kMQzECSr5rg": 1249,
     "qMrqO7zsRZ8": 1695,
+    "8giNb4JcRNc": 85,
+    "D46UP7ZZdqs": 458,
+    "YMWyYhfkYh8": 1293,
+    "iO3abIgk54g": 582,
+    "iV30FQkMz6Y": 184
+   }
+  },
+  {
+   "ts": "2026-11-30T07:45:55.506Z",
+   "views": 10941,
+   "channelViews": 9010,
+   "subs": 10,
+   "videos": 12,
+   "v": {
+    "4ChpvL_c7xg": 1232,
+    "hl6CAmkn8d0": 355,
+    "fjvZl3e1lyU": 1331,
+    "EaaN-XyWKqQ": 1239,
+    "xty-Tzt_CMY": 1214,
+    "kMQzECSr5rg": 1249,
+    "qMrqO7zsRZ8": 1719,
     "8giNb4JcRNc": 85,
     "D46UP7ZZdqs": 458,
     "YMWyYhfkYh8": 1293,
