@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 95,
-  "updated": "2026-11-30T19:04:11.593Z",
+  "updated": "2026-11-30T19:04:15.775Z",
   "tasks": [
     {
       "id": 1,
@@ -3270,7 +3270,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -3292,9 +3292,9 @@
       ],
       "actor": "claude",
       "created": "2026-11-30T18:48:13.177Z",
-      "updated": "2026-11-30T18:59:49.903Z",
+      "updated": "2026-11-30T19:04:15.775Z",
       "started": "2026-11-30T18:48:13.177Z",
-      "completed": null
+      "completed": "2026-11-30T19:04:15.773Z"
     },
     {
       "id": 94,
@@ -7810,6 +7810,14 @@
       "actor": "claude",
       "msg": "ждёт выбора сюжета для ролика с двумя котами",
       "progress": 75
+    },
+    {
+      "ts": "2026-11-30T19:04:15.775Z",
+      "task": 93,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Модель кошки готова, превью photos/cat2_model_preview.jpg",
+      "progress": 100
     }
   ]
 }
