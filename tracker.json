@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 96,
-  "updated": "2026-11-30T19:36:31.243Z",
+  "updated": "2026-11-30T19:36:35.590Z",
   "tasks": [
     {
       "id": 1,
@@ -3337,7 +3337,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 75,
+      "progress": 100,
       "steps": [
         {
           "text": "Сценарий и голоса",
@@ -3353,12 +3353,12 @@
         },
         {
           "text": "Сборка и файл",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-11-30T19:15:33.701Z",
-      "updated": "2026-11-30T19:36:31.240Z",
+      "updated": "2026-11-30T19:36:35.588Z",
       "started": "2026-11-30T19:15:33.701Z",
       "completed": null
     }
@@ -7897,6 +7897,14 @@
       "actor": "claude",
       "msg": "Рендер — Рендер дорисован (517+53 кадра), склеен",
       "progress": 75
+    },
+    {
+      "ts": "2026-11-30T19:36:35.588Z",
+      "task": 95,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сборка и файл — Рилс собран: reel_room_upload.mp4, 19 с, 8,2 МБ",
+      "progress": 100
     }
   ]
 }
