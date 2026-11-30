@@ -1,25 +1,35 @@
 {
  "version": 1,
- "updated": "2026-11-30T19:16:27.550Z",
+ "updated": "2026-11-30T22:09:20.566Z",
  "channel": {
   "id": "UC-Q84K0dxrXnFin06qiCadw",
   "title": "Funny Stuff Zone",
   "handle": "@funnystuffzone",
   "thumb": "https://yt3.ggpht.com/2GNYUVKty_D9bnlkRawu8YaN5gs-_s5CSB1S9u8PNSoyGZkcuMbE_5N2OAc9IXSvtxht5bjqtw=s240-c-k-c0x00ffffff-no-rj",
-  "views": 11515,
-  "channelViews": 9010,
-  "subs": 10,
+  "views": 11582,
+  "channelViews": 11051,
+  "subs": 11,
   "hiddenSubs": false,
-  "videos": 12
+  "videos": 13
  },
  "videos": [
+  {
+   "id": "hS5mW7M5BcE",
+   "title": "\"Absolutely not.\" — my cat meets the new roommate 🐱🐱 #shorts",
+   "published": "2026-11-30T21:35:07Z",
+   "duration": 22,
+   "thumb": "https://i.ytimg.com/vi/hS5mW7M5BcE/mqdefault.jpg",
+   "views": 43,
+   "likes": 2,
+   "comments": 0
+  },
   {
    "id": "4ChpvL_c7xg",
    "title": "\"I almost had it.\" — my cat vs the red dot 🐱🔴 #shorts",
    "published": "2026-11-29T21:56:32Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/4ChpvL_c7xg/mqdefault.jpg",
-   "views": 1269,
+   "views": 1281,
    "likes": 7,
    "comments": 0
   },
@@ -29,7 +39,7 @@
    "published": "2026-11-29T21:18:09Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/hl6CAmkn8d0/mqdefault.jpg",
-   "views": 847,
+   "views": 854,
    "likes": 6,
    "comments": 0
   },
@@ -79,7 +89,7 @@
    "published": "2026-11-26T16:09:36Z",
    "duration": 27,
    "thumb": "https://i.ytimg.com/vi/qMrqO7zsRZ8/mqdefault.jpg",
-   "views": 1764,
+   "views": 1769,
    "likes": 26,
    "comments": 1
   },
@@ -1146,6 +1156,28 @@
     "xty-Tzt_CMY": 1214,
     "kMQzECSr5rg": 1249,
     "qMrqO7zsRZ8": 1764,
+    "8giNb4JcRNc": 85,
+    "D46UP7ZZdqs": 458,
+    "YMWyYhfkYh8": 1293,
+    "iO3abIgk54g": 582,
+    "iV30FQkMz6Y": 184
+   }
+  },
+  {
+   "ts": "2026-11-30T22:09:20.566Z",
+   "views": 11582,
+   "channelViews": 11051,
+   "subs": 11,
+   "videos": 13,
+   "v": {
+    "hS5mW7M5BcE": 43,
+    "4ChpvL_c7xg": 1281,
+    "hl6CAmkn8d0": 854,
+    "fjvZl3e1lyU": 1331,
+    "EaaN-XyWKqQ": 1239,
+    "xty-Tzt_CMY": 1214,
+    "kMQzECSr5rg": 1249,
+    "qMrqO7zsRZ8": 1769,
     "8giNb4JcRNc": 85,
     "D46UP7ZZdqs": 458,
     "YMWyYhfkYh8": 1293,
