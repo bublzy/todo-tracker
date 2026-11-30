@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 96,
-  "updated": "2026-11-30T21:17:43.248Z",
+  "updated": "2026-11-30T21:31:09.828Z",
   "tasks": [
     {
       "id": 1,
@@ -3336,7 +3336,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 100,
       "steps": [
         {
@@ -3358,7 +3358,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-30T19:15:33.701Z",
-      "updated": "2026-11-30T21:17:43.246Z",
+      "updated": "2026-11-30T21:31:09.827Z",
       "started": "2026-11-30T19:15:33.701Z",
       "completed": null
     }
@@ -7936,6 +7936,14 @@
       "type": "started",
       "actor": "claude",
       "msg": "v2: сцена на полу, она подходит сама, 2 раза лезет к нему, он тает; голос кошки — новая запись пользователя",
+      "progress": 100
+    },
+    {
+      "ts": "2026-11-30T21:31:09.827Z",
+      "task": 95,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "ждёт: проверка v2 и разрешение на загрузку",
       "progress": 100
     }
   ]
