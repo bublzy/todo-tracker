@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 95,
-  "updated": "2026-11-30T19:04:15.775Z",
+  "updated": "2026-11-30T19:15:29.300Z",
   "tasks": [
     {
       "id": 1,
@@ -3303,8 +3303,8 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
-      "progress": 75,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Массивы uniform в шейдере",
@@ -3320,14 +3320,14 @@
         },
         {
           "text": "Сюжет ролика",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-11-30T19:01:00.154Z",
-      "updated": "2026-11-30T19:04:11.592Z",
+      "updated": "2026-11-30T19:15:29.300Z",
       "started": "2026-11-30T19:01:00.154Z",
-      "completed": null
+      "completed": "2026-11-30T19:15:29.298Z"
     }
   ],
   "events": [
@@ -7817,6 +7817,14 @@
       "type": "done",
       "actor": "claude",
       "msg": "Модель кошки готова, превью photos/cat2_model_preview.jpg",
+      "progress": 100
+    },
+    {
+      "ts": "2026-11-30T19:15:29.300Z",
+      "task": 94,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Два кота в кадре работают; выбран сюжет «New roommate»",
       "progress": 100
     }
   ]
