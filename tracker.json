@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 95,
-  "updated": "2026-11-30T19:03:59.504Z",
+  "updated": "2026-11-30T19:04:03.912Z",
   "tasks": [
     {
       "id": 1,
@@ -3304,7 +3304,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 25,
+      "progress": 50,
       "steps": [
         {
           "text": "Массивы uniform в шейдере",
@@ -3312,7 +3312,7 @@
         },
         {
           "text": "Два кота в anim.js и index.html",
-          "done": false
+          "done": true
         },
         {
           "text": "Тестовый кадр",
@@ -3325,7 +3325,7 @@
       ],
       "actor": "claude",
       "created": "2026-11-30T19:01:00.154Z",
-      "updated": "2026-11-30T19:03:59.503Z",
+      "updated": "2026-11-30T19:04:03.911Z",
       "started": "2026-11-30T19:01:00.154Z",
       "completed": null
     }
@@ -7786,6 +7786,14 @@
       "actor": "claude",
       "msg": "Массивы uniform в шейдере",
       "progress": 25
+    },
+    {
+      "ts": "2026-11-30T19:04:03.911Z",
+      "task": 94,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Два кота в anim.js и index.html",
+      "progress": 50
     }
   ]
 }
