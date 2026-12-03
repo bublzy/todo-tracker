@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 101,
-  "updated": "2026-12-03T20:51:24.354Z",
+  "updated": "2026-12-03T20:51:28.261Z",
   "tasks": [
     {
       "id": 1,
@@ -3516,7 +3516,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 100,
       "steps": [
         {
@@ -3538,7 +3538,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-03T20:34:02.034Z",
-      "updated": "2026-12-03T20:51:24.353Z",
+      "updated": "2026-12-03T20:51:28.259Z",
       "started": "2026-12-03T20:34:02.034Z",
       "completed": null
     }
@@ -8378,6 +8378,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Сборка и файл — reel_night2_upload.mp4, 23 с, 8,7 МБ",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-03T20:51:28.259Z",
+      "task": 100,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "ждёт: проверка и разрешение на загрузку",
       "progress": 100
     }
   ]
