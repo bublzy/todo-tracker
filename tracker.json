@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 101,
-  "updated": "2026-12-03T20:40:02.253Z",
+  "updated": "2026-12-03T20:40:06.463Z",
   "tasks": [
     {
       "id": 1,
@@ -3476,7 +3476,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 50,
+      "progress": 67,
       "steps": [
         {
           "text": "Обход всех экранов",
@@ -3492,7 +3492,7 @@
         },
         {
           "text": "Таблицы и формы под телефон",
-          "done": false
+          "done": true
         },
         {
           "text": "Проверка",
@@ -3505,7 +3505,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-03T20:32:00.525Z",
-      "updated": "2026-12-03T20:40:02.251Z",
+      "updated": "2026-12-03T20:40:06.461Z",
       "started": "2026-12-03T20:32:00.525Z",
       "completed": null
     },
@@ -8331,6 +8331,14 @@
       "actor": "claude",
       "msg": "Навигация и шапка",
       "progress": 50
+    },
+    {
+      "ts": "2026-12-03T20:40:06.461Z",
+      "task": 99,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Таблицы и формы под телефон",
+      "progress": 67
     }
   ]
 }
