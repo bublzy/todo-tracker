@@ -1,18 +1,38 @@
 {
  "version": 1,
- "updated": "2026-12-03T20:05:59.600Z",
+ "updated": "2026-12-03T22:51:43.534Z",
  "channel": {
   "id": "UC-Q84K0dxrXnFin06qiCadw",
   "title": "Funny Stuff Zone",
   "handle": "@funnystuffzone",
   "thumb": "https://yt3.ggpht.com/2GNYUVKty_D9bnlkRawu8YaN5gs-_s5CSB1S9u8PNSoyGZkcuMbE_5N2OAc9IXSvtxht5bjqtw=s240-c-k-c0x00ffffff-no-rj",
-  "views": 12949,
-  "channelViews": 12930,
-  "subs": 12,
+  "views": 14247,
+  "channelViews": 12941,
+  "subs": 13,
   "hiddenSubs": false,
-  "videos": 13
+  "videos": 15
  },
  "videos": [
+  {
+   "id": "70fv_8OvYDY",
+   "title": "\"Is he dead?\" \"Boop him.\" — 3 AM, now there are two 🐱🐱⏰ #shorts",
+   "published": "2026-12-03T21:09:48Z",
+   "duration": 24,
+   "thumb": "https://i.ytimg.com/vi/70fv_8OvYDY/mqdefault.jpg",
+   "views": 407,
+   "likes": 2,
+   "comments": 0
+  },
+  {
+   "id": "wND6wbj6mco",
+   "title": "\"Now I get it.\" — The Red Dot 2: Revenge 🐱🔴 #shorts",
+   "published": "2026-12-03T20:18:56Z",
+   "duration": 22,
+   "thumb": "https://i.ytimg.com/vi/wND6wbj6mco/mqdefault.jpg",
+   "views": 888,
+   "likes": 8,
+   "comments": 0
+  },
   {
    "id": "hS5mW7M5BcE",
    "title": "\"Absolutely not.\" — my cat meets the new roommate 🐱🐱 #shorts",
@@ -29,7 +49,7 @@
    "published": "2026-11-29T21:56:32Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/4ChpvL_c7xg/mqdefault.jpg",
-   "views": 1387,
+   "views": 1390,
    "likes": 8,
    "comments": 0
   },
@@ -1678,6 +1698,30 @@
    "v": {
     "hS5mW7M5BcE": 1009,
     "4ChpvL_c7xg": 1387,
+    "hl6CAmkn8d0": 1093,
+    "fjvZl3e1lyU": 1336,
+    "EaaN-XyWKqQ": 1244,
+    "xty-Tzt_CMY": 1225,
+    "kMQzECSr5rg": 1266,
+    "qMrqO7zsRZ8": 1773,
+    "8giNb4JcRNc": 92,
+    "D46UP7ZZdqs": 461,
+    "YMWyYhfkYh8": 1294,
+    "iO3abIgk54g": 584,
+    "iV30FQkMz6Y": 185
+   }
+  },
+  {
+   "ts": "2026-12-03T22:51:43.534Z",
+   "views": 14247,
+   "channelViews": 12941,
+   "subs": 13,
+   "videos": 15,
+   "v": {
+    "70fv_8OvYDY": 407,
+    "wND6wbj6mco": 888,
+    "hS5mW7M5BcE": 1009,
+    "4ChpvL_c7xg": 1390,
     "hl6CAmkn8d0": 1093,
     "fjvZl3e1lyU": 1336,
     "EaaN-XyWKqQ": 1244,
