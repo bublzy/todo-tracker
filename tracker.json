@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 101,
-  "updated": "2026-12-03T20:40:06.463Z",
+  "updated": "2026-12-03T20:40:10.890Z",
   "tasks": [
     {
       "id": 1,
@@ -3476,7 +3476,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 67,
+      "progress": 83,
       "steps": [
         {
           "text": "Обход всех экранов",
@@ -3496,7 +3496,7 @@
         },
         {
           "text": "Проверка",
-          "done": false
+          "done": true
         },
         {
           "text": "Публикация и APK",
@@ -3505,7 +3505,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-03T20:32:00.525Z",
-      "updated": "2026-12-03T20:40:06.461Z",
+      "updated": "2026-12-03T20:40:10.885Z",
       "started": "2026-12-03T20:32:00.525Z",
       "completed": null
     },
@@ -8339,6 +8339,14 @@
       "actor": "claude",
       "msg": "Таблицы и формы под телефон",
       "progress": 67
+    },
+    {
+      "ts": "2026-12-03T20:40:10.885Z",
+      "task": 99,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Проверка",
+      "progress": 83
     }
   ]
 }
