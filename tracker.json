@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 101,
-  "updated": "2026-12-03T20:40:10.890Z",
+  "updated": "2026-12-03T20:40:15.075Z",
   "tasks": [
     {
       "id": 1,
@@ -3475,8 +3475,8 @@
       "project": "zamer",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 83,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Обход всех экранов",
@@ -3500,14 +3500,14 @@
         },
         {
           "text": "Публикация и APK",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-03T20:32:00.525Z",
-      "updated": "2026-12-03T20:40:10.885Z",
+      "updated": "2026-12-03T20:40:15.075Z",
       "started": "2026-12-03T20:32:00.525Z",
-      "completed": null
+      "completed": "2026-12-03T20:40:15.074Z"
     },
     {
       "id": 100,
@@ -8347,6 +8347,14 @@
       "actor": "claude",
       "msg": "Проверка",
       "progress": 83
+    },
+    {
+      "ts": "2026-12-03T20:40:15.075Z",
+      "task": 99,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Нижнее меню на телефоне, компактная шапка, карточки вместо таблиц в смете, материалах и расходах, поля без увеличения на iPhone. Версия 6, APK 1.2",
+      "progress": 100
     }
   ]
 }
