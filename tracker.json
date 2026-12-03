@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 96,
-  "updated": "2026-11-30T21:35:32.103Z",
+  "nextId": 97,
+  "updated": "2026-12-03T19:47:56.851Z",
   "tasks": [
     {
       "id": 1,
@@ -3361,6 +3361,43 @@
       "updated": "2026-11-30T21:35:32.103Z",
       "started": "2026-11-30T19:15:33.701Z",
       "completed": "2026-11-30T21:35:32.101Z"
+    },
+    {
+      "id": 96,
+      "title": "Рилс: «Красная точка 2: Месть» (2 кота, голоса как в «сосиске»)",
+      "description": "Кот крадёт указку, кошка врезается в стену, точка на хозяине",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и реплики",
+          "done": false
+        },
+        {
+          "text": "Озвучка edge-tts (кот + кошка)",
+          "done": false
+        },
+        {
+          "text": "Анимация и проверка кадров",
+          "done": false
+        },
+        {
+          "text": "Рендер",
+          "done": false
+        },
+        {
+          "text": "Сборка и файл",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-03T19:47:56.849Z",
+      "updated": "2026-12-03T19:47:56.851Z",
+      "started": "2026-12-03T19:47:56.849Z",
+      "completed": null
     }
   ],
   "events": [
@@ -7953,6 +7990,20 @@
       "actor": "claude",
       "msg": "Опубликовано: youtube.com/shorts/hS5mW7M5BcE (v2 на полу, голос кошки — запись пользователя)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-03T19:47:56.851Z",
+      "task": 96,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-03T19:47:56.851Z",
+      "task": 96,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
