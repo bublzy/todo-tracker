@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 101,
-  "updated": "2026-12-03T20:51:20.469Z",
+  "updated": "2026-12-03T20:51:24.354Z",
   "tasks": [
     {
       "id": 1,
@@ -3517,7 +3517,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 75,
+      "progress": 100,
       "steps": [
         {
           "text": "Сценарий и голоса",
@@ -3533,12 +3533,12 @@
         },
         {
           "text": "Сборка и файл",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-03T20:34:02.034Z",
-      "updated": "2026-12-03T20:51:20.468Z",
+      "updated": "2026-12-03T20:51:24.353Z",
       "started": "2026-12-03T20:34:02.034Z",
       "completed": null
     }
@@ -8371,6 +8371,14 @@
       "actor": "claude",
       "msg": "Рендер — Рендер 648 кадров",
       "progress": 75
+    },
+    {
+      "ts": "2026-12-03T20:51:24.353Z",
+      "task": 100,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сборка и файл — reel_night2_upload.mp4, 23 с, 8,7 МБ",
+      "progress": 100
     }
   ]
 }
