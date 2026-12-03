@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 101,
-  "updated": "2026-12-03T20:51:28.261Z",
+  "updated": "2026-12-03T20:54:53.783Z",
   "tasks": [
     {
       "id": 1,
@@ -3516,7 +3516,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 100,
       "steps": [
         {
@@ -3538,7 +3538,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-03T20:34:02.034Z",
-      "updated": "2026-12-03T20:51:28.259Z",
+      "updated": "2026-12-03T20:54:53.782Z",
       "started": "2026-12-03T20:34:02.034Z",
       "completed": null
     }
@@ -8386,6 +8386,14 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "ждёт: проверка и разрешение на загрузку",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-03T20:54:53.782Z",
+      "task": 100,
+      "type": "started",
+      "actor": "claude",
+      "msg": "Правка: коты не должны пересекаться в кадре",
       "progress": 100
     }
   ]
