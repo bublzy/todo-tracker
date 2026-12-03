@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 101,
-  "updated": "2026-12-03T20:38:45.262Z",
+  "updated": "2026-12-03T20:39:53.172Z",
   "tasks": [
     {
       "id": 1,
@@ -3476,11 +3476,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Обход всех экранов",
-          "done": false
+          "done": true
         },
         {
           "text": "Список проблем",
@@ -3505,7 +3505,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-03T20:32:00.525Z",
-      "updated": "2026-12-03T20:32:00.527Z",
+      "updated": "2026-12-03T20:39:53.168Z",
       "started": "2026-12-03T20:32:00.525Z",
       "completed": null
     },
@@ -8307,6 +8307,14 @@
       "actor": "claude",
       "msg": "Анимация двух котов — Анимация двух котов в спальне",
       "progress": 25
+    },
+    {
+      "ts": "2026-12-03T20:39:53.168Z",
+      "task": 99,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Обход всех экранов",
+      "progress": 17
     }
   ]
 }
