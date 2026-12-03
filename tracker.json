@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 101,
-  "updated": "2026-12-03T20:51:16.324Z",
+  "updated": "2026-12-03T20:51:20.469Z",
   "tasks": [
     {
       "id": 1,
@@ -3517,7 +3517,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 50,
+      "progress": 75,
       "steps": [
         {
           "text": "Сценарий и голоса",
@@ -3529,7 +3529,7 @@
         },
         {
           "text": "Рендер",
-          "done": false
+          "done": true
         },
         {
           "text": "Сборка и файл",
@@ -3538,7 +3538,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-03T20:34:02.034Z",
-      "updated": "2026-12-03T20:51:16.323Z",
+      "updated": "2026-12-03T20:51:20.468Z",
       "started": "2026-12-03T20:34:02.034Z",
       "completed": null
     }
@@ -8363,6 +8363,14 @@
       "actor": "claude",
       "msg": "Сценарий и голоса",
       "progress": 50
+    },
+    {
+      "ts": "2026-12-03T20:51:20.468Z",
+      "task": 100,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер — Рендер 648 кадров",
+      "progress": 75
     }
   ]
 }
