@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 101,
-  "updated": "2026-12-03T21:07:54.186Z",
+  "updated": "2026-12-03T21:10:10.086Z",
   "tasks": [
     {
       "id": 1,
@@ -3516,7 +3516,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -3538,9 +3538,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-03T20:34:02.034Z",
-      "updated": "2026-12-03T21:07:54.184Z",
+      "updated": "2026-12-03T21:10:10.086Z",
       "started": "2026-12-03T20:34:02.034Z",
-      "completed": null
+      "completed": "2026-12-03T21:10:10.084Z"
     }
   ],
   "events": [
@@ -8402,6 +8402,14 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "ждёт: проверка v2 (коты разведены) и разрешение на загрузку",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-03T21:10:10.086Z",
+      "task": 100,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликовано: youtube.com/shorts/70fv_8OvYDY (коты разведены, не пересекаются)",
       "progress": 100
     }
   ]
