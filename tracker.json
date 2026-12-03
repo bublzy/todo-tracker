@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 98,
-  "updated": "2026-12-03T19:53:39.072Z",
+  "nextId": 99,
+  "updated": "2026-12-03T19:54:31.327Z",
   "tasks": [
     {
       "id": 1,
@@ -3430,6 +3430,43 @@
       "updated": "2026-12-03T19:53:39.072Z",
       "started": "2026-12-03T19:51:52.214Z",
       "completed": "2026-12-03T19:53:39.071Z"
+    },
+    {
+      "id": 98,
+      "title": "Конструктор сантехузла в «Замере»",
+      "description": "Узел из деталей: схема, подсказки по порядку, перенос в материалы",
+      "project": "zamer",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "База деталей и модель узла",
+          "done": false
+        },
+        {
+          "text": "Вкладка со схемой и редактором",
+          "done": false
+        },
+        {
+          "text": "Подсказки и перенос в материалы",
+          "done": false
+        },
+        {
+          "text": "Проверка на компьютере и телефоне",
+          "done": false
+        },
+        {
+          "text": "Публикация и APK",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-03T19:54:31.326Z",
+      "updated": "2026-12-03T19:54:31.327Z",
+      "started": "2026-12-03T19:54:31.326Z",
+      "completed": null
     }
   ],
   "events": [
@@ -8066,6 +8103,20 @@
       "actor": "claude",
       "msg": "Гайд обновлён: Kling 4.0 (правка своего видео до 30 с), новые альтернативы, цены Kling/Viggle/Higgsfield/Magic Hour",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-03T19:54:31.327Z",
+      "task": 98,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-03T19:54:31.327Z",
+      "task": 98,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
