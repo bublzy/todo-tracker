@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 99,
-  "updated": "2026-12-03T20:19:15.100Z",
+  "nextId": 100,
+  "updated": "2026-12-03T20:32:00.527Z",
   "tasks": [
     {
       "id": 1,
@@ -3467,6 +3467,47 @@
       "updated": "2026-12-03T20:04:02.225Z",
       "started": "2026-12-03T19:54:31.326Z",
       "completed": "2026-12-03T20:04:02.223Z"
+    },
+    {
+      "id": 99,
+      "title": "Дизайн и удобство «Замера»",
+      "description": "Пройти все экраны, поправить навигацию, таблицы и формы под телефон",
+      "project": "zamer",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Обход всех экранов",
+          "done": false
+        },
+        {
+          "text": "Список проблем",
+          "done": false
+        },
+        {
+          "text": "Навигация и шапка",
+          "done": false
+        },
+        {
+          "text": "Таблицы и формы под телефон",
+          "done": false
+        },
+        {
+          "text": "Проверка",
+          "done": false
+        },
+        {
+          "text": "Публикация и APK",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-03T20:32:00.525Z",
+      "updated": "2026-12-03T20:32:00.527Z",
+      "started": "2026-12-03T20:32:00.525Z",
+      "completed": null
     }
   ],
   "events": [
@@ -8197,6 +8238,20 @@
       "actor": "claude",
       "msg": "Опубликовано: youtube.com/shorts/wND6wbj6mco (коты говорят голосами edge-tts)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-03T20:32:00.527Z",
+      "task": 99,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-03T20:32:00.527Z",
+      "task": 99,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
