@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 99,
-  "updated": "2026-12-03T19:54:31.327Z",
+  "updated": "2026-12-03T19:56:27.709Z",
   "tasks": [
     {
       "id": 1,
@@ -3370,7 +3370,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Сценарий и реплики",
@@ -3382,7 +3382,7 @@
         },
         {
           "text": "Анимация и проверка кадров",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер",
@@ -3395,7 +3395,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-03T19:47:56.849Z",
-      "updated": "2026-12-03T19:47:56.851Z",
+      "updated": "2026-12-03T19:56:27.707Z",
       "started": "2026-12-03T19:47:56.849Z",
       "completed": null
     },
@@ -8117,6 +8117,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-03T19:56:27.707Z",
+      "task": 96,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Анимация и проверка кадров — Анимация 5 сцен, указка — новый предмет в шейдере",
+      "progress": 20
     }
   ]
 }
