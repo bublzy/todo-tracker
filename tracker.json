@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 100,
-  "updated": "2026-12-03T20:32:00.527Z",
+  "nextId": 101,
+  "updated": "2026-12-03T20:34:02.037Z",
   "tasks": [
     {
       "id": 1,
@@ -3507,6 +3507,39 @@
       "created": "2026-12-03T20:32:00.525Z",
       "updated": "2026-12-03T20:32:00.527Z",
       "started": "2026-12-03T20:32:00.525Z",
+      "completed": null
+    },
+    {
+      "id": 100,
+      "title": "Рилс: «3 часа ночи: теперь их двое»",
+      "description": "Ночная спальня, оба кота будят хозяина, говорящие голоса",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и голоса",
+          "done": false
+        },
+        {
+          "text": "Анимация двух котов",
+          "done": false
+        },
+        {
+          "text": "Рендер",
+          "done": false
+        },
+        {
+          "text": "Сборка и файл",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-03T20:34:02.034Z",
+      "updated": "2026-12-03T20:34:02.037Z",
+      "started": "2026-12-03T20:34:02.034Z",
       "completed": null
     }
   ],
@@ -8249,6 +8282,20 @@
     {
       "ts": "2026-12-03T20:32:00.527Z",
       "task": 99,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-03T20:34:02.037Z",
+      "task": 100,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-03T20:34:02.037Z",
+      "task": 100,
       "type": "started",
       "actor": "claude",
       "progress": 0
