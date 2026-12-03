@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 98,
-  "updated": "2026-12-03T19:51:52.216Z",
+  "updated": "2026-12-03T19:52:58.915Z",
   "tasks": [
     {
       "id": 1,
@@ -3410,11 +3410,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 33,
       "steps": [
         {
           "text": "Поиск свежих данных",
-          "done": false
+          "done": true
         },
         {
           "text": "Обновить документ",
@@ -3427,7 +3427,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-03T19:51:52.214Z",
-      "updated": "2026-12-03T19:51:52.216Z",
+      "updated": "2026-12-03T19:52:58.913Z",
       "started": "2026-12-03T19:51:52.214Z",
       "completed": null
     }
@@ -8050,6 +8050,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-03T19:52:58.913Z",
+      "task": 97,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Поиск свежих данных — Kling 4.0, новые цены, Higgsfield/Magic Hour/Luma/Pika",
+      "progress": 33
     }
   ]
 }
