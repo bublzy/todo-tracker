@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 97,
-  "updated": "2026-12-03T19:47:56.851Z",
+  "nextId": 98,
+  "updated": "2026-12-03T19:51:52.216Z",
   "tasks": [
     {
       "id": 1,
@@ -3397,6 +3397,38 @@
       "created": "2026-12-03T19:47:56.849Z",
       "updated": "2026-12-03T19:47:56.851Z",
       "started": "2026-12-03T19:47:56.849Z",
+      "completed": null
+    },
+    {
+      "id": 97,
+      "title": "Обновить гайд по роликам с ИИ-котами",
+      "description": "Свежие данные по инструментам, ценам и оплате; обновить документ",
+      "project": "game",
+      "tags": [
+        "youtube",
+        "research"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Поиск свежих данных",
+          "done": false
+        },
+        {
+          "text": "Обновить документ",
+          "done": false
+        },
+        {
+          "text": "Итог пользователю",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-03T19:51:52.214Z",
+      "updated": "2026-12-03T19:51:52.216Z",
+      "started": "2026-12-03T19:51:52.214Z",
       "completed": null
     }
   ],
@@ -8001,6 +8033,20 @@
     {
       "ts": "2026-12-03T19:47:56.851Z",
       "task": 96,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-03T19:51:52.216Z",
+      "task": 97,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-03T19:51:52.216Z",
+      "task": 97,
       "type": "started",
       "actor": "claude",
       "progress": 0
