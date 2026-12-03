@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 101,
-  "updated": "2026-12-03T20:34:02.037Z",
+  "updated": "2026-12-03T20:38:45.262Z",
   "tasks": [
     {
       "id": 1,
@@ -3517,7 +3517,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 25,
       "steps": [
         {
           "text": "Сценарий и голоса",
@@ -3525,7 +3525,7 @@
         },
         {
           "text": "Анимация двух котов",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер",
@@ -3538,7 +3538,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-03T20:34:02.034Z",
-      "updated": "2026-12-03T20:34:02.037Z",
+      "updated": "2026-12-03T20:38:45.260Z",
       "started": "2026-12-03T20:34:02.034Z",
       "completed": null
     }
@@ -8299,6 +8299,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-03T20:38:45.260Z",
+      "task": 100,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Анимация двух котов — Анимация двух котов в спальне",
+      "progress": 25
     }
   ]
 }
