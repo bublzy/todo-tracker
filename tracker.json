@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 99,
-  "updated": "2026-12-03T20:08:00.986Z",
+  "updated": "2026-12-03T20:08:05.321Z",
   "tasks": [
     {
       "id": 1,
@@ -3370,7 +3370,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 40,
+      "progress": 60,
       "steps": [
         {
           "text": "Сценарий и реплики",
@@ -3390,12 +3390,12 @@
         },
         {
           "text": "Сборка и файл",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-03T19:47:56.849Z",
-      "updated": "2026-12-03T20:08:00.983Z",
+      "updated": "2026-12-03T20:08:05.320Z",
       "started": "2026-12-03T19:47:56.849Z",
       "completed": null
     },
@@ -8173,6 +8173,14 @@
       "actor": "claude",
       "msg": "Рендер — Рендер 630 кадров",
       "progress": 40
+    },
+    {
+      "ts": "2026-12-03T20:08:05.320Z",
+      "task": 96,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сборка и файл — reel_dot2_upload.mp4, 21 с, 8,4 МБ",
+      "progress": 60
     }
   ]
 }
