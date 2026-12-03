@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 101,
-  "updated": "2026-12-03T20:39:53.172Z",
+  "updated": "2026-12-03T20:39:57.859Z",
   "tasks": [
     {
       "id": 1,
@@ -3476,7 +3476,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 17,
+      "progress": 33,
       "steps": [
         {
           "text": "Обход всех экранов",
@@ -3484,7 +3484,7 @@
         },
         {
           "text": "Список проблем",
-          "done": false
+          "done": true
         },
         {
           "text": "Навигация и шапка",
@@ -3505,7 +3505,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-03T20:32:00.525Z",
-      "updated": "2026-12-03T20:39:53.168Z",
+      "updated": "2026-12-03T20:39:57.856Z",
       "started": "2026-12-03T20:32:00.525Z",
       "completed": null
     },
@@ -8315,6 +8315,14 @@
       "actor": "claude",
       "msg": "Обход всех экранов",
       "progress": 17
+    },
+    {
+      "ts": "2026-12-03T20:39:57.856Z",
+      "task": 99,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Список проблем",
+      "progress": 33
     }
   ]
 }
