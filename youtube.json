@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T04:27:50.467Z",
+ "updated": "2026-12-04T07:35:48.803Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Наука — Сегодня",
@@ -54,17 +54,6 @@
    "v": {
     "O0FypmBZ7E4": 2,
     "udKb8RWEOgM": 122
-   }
-  },
-  {
-   "ts": "2026-11-20T04:00:30.206Z",
-   "views": 134,
-   "channelViews": 0,
-   "subs": 1,
-   "videos": 2,
-   "v": {
-    "O0FypmBZ7E4": 10,
-    "udKb8RWEOgM": 124
    }
   },
   {
@@ -1301,6 +1290,17 @@
   },
   {
    "ts": "2026-12-04T04:27:50.467Z",
+   "views": 159,
+   "channelViews": 159,
+   "subs": 1,
+   "videos": 2,
+   "v": {
+    "O0FypmBZ7E4": 16,
+    "udKb8RWEOgM": 143
+   }
+  },
+  {
+   "ts": "2026-12-04T07:35:48.803Z",
    "views": 159,
    "channelViews": 159,
    "subs": 1,
