@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 102,
-  "updated": "2026-12-04T20:14:03.248Z",
+  "nextId": 103,
+  "updated": "2026-12-04T20:15:59.850Z",
   "tasks": [
     {
       "id": 1,
@@ -3577,6 +3577,37 @@
       "created": "2026-12-04T20:08:32.396Z",
       "updated": "2026-12-04T20:14:03.246Z",
       "started": "2026-12-04T20:08:32.396Z",
+      "completed": null
+    },
+    {
+      "id": 102,
+      "title": "Анализ ICP 04.12",
+      "description": "Разбор ICP командой --coin + новости",
+      "project": "crypto-analyst",
+      "tags": [
+        "analysis"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Запуск разбора",
+          "done": false
+        },
+        {
+          "text": "Новости",
+          "done": false
+        },
+        {
+          "text": "Итог",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-04T20:15:59.843Z",
+      "updated": "2026-12-04T20:15:59.850Z",
+      "started": "2026-12-04T20:15:59.843Z",
       "completed": null
     }
   ],
@@ -8486,6 +8517,20 @@
       "actor": "claude",
       "msg": "Анимация и проверка кадров — Анимация: перетягивание, рывок, половинки",
       "progress": 60
+    },
+    {
+      "ts": "2026-12-04T20:15:59.850Z",
+      "task": 102,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-04T20:15:59.850Z",
+      "task": 102,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
