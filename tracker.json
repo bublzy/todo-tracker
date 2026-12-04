@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 103,
-  "updated": "2026-12-04T20:15:59.850Z",
+  "updated": "2026-12-04T20:18:55.323Z",
   "tasks": [
     {
       "id": 1,
@@ -3588,27 +3588,27 @@
         "analysis"
       ],
       "priority": "normal",
-      "status": "doing",
-      "progress": 0,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Запуск разбора",
-          "done": false
+          "done": true
         },
         {
           "text": "Новости",
-          "done": false
+          "done": true
         },
         {
           "text": "Итог",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-04T20:15:59.843Z",
-      "updated": "2026-12-04T20:15:59.850Z",
+      "updated": "2026-12-04T20:18:55.323Z",
       "started": "2026-12-04T20:15:59.843Z",
-      "completed": null
+      "completed": "2026-12-04T20:18:55.322Z"
     }
   ],
   "events": [
@@ -8531,6 +8531,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-04T20:18:55.323Z",
+      "task": 102,
+      "type": "done",
+      "actor": "claude",
+      "msg": "ICP 1.69: новый исторический минимум на обвале рынка (BTC ниже 50k), тренд вниз, сильная перепроданность",
+      "progress": 100
     }
   ]
 }
