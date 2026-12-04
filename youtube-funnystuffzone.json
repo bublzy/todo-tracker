@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-04T02:28:01.598Z",
+ "updated": "2026-12-04T04:27:50.905Z",
  "channel": {
   "id": "UC-Q84K0dxrXnFin06qiCadw",
   "title": "Funny Stuff Zone",
   "handle": "@funnystuffzone",
   "thumb": "https://yt3.ggpht.com/2GNYUVKty_D9bnlkRawu8YaN5gs-_s5CSB1S9u8PNSoyGZkcuMbE_5N2OAc9IXSvtxht5bjqtw=s240-c-k-c0x00ffffff-no-rj",
-  "views": 14550,
-  "channelViews": 12941,
-  "subs": 13,
+  "views": 14861,
+  "channelViews": 12952,
+  "subs": 12,
   "hiddenSubs": false,
   "videos": 15
  },
@@ -29,7 +29,7 @@
    "published": "2026-12-03T20:18:56Z",
    "duration": 22,
    "thumb": "https://i.ytimg.com/vi/wND6wbj6mco/mqdefault.jpg",
-   "views": 888,
+   "views": 1199,
    "likes": 6,
    "comments": 0
   },
@@ -49,7 +49,7 @@
    "published": "2026-11-29T21:56:32Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/4ChpvL_c7xg/mqdefault.jpg",
-   "views": 1390,
+   "views": 1388,
    "likes": 8,
    "comments": 0
   },
@@ -69,7 +69,7 @@
    "published": "2026-11-28T21:30:14Z",
    "duration": 19,
    "thumb": "https://i.ytimg.com/vi/fjvZl3e1lyU/mqdefault.jpg",
-   "views": 1337,
+   "views": 1338,
    "likes": 13,
    "comments": 0
   },
@@ -139,7 +139,7 @@
    "published": "2026-11-21T20:49:46Z",
    "duration": 29,
    "thumb": "https://i.ytimg.com/vi/YMWyYhfkYh8/mqdefault.jpg",
-   "views": 1294,
+   "views": 1295,
    "likes": 24,
    "comments": 1
   },
@@ -1755,6 +1755,30 @@
     "8giNb4JcRNc": 92,
     "D46UP7ZZdqs": 461,
     "YMWyYhfkYh8": 1294,
+    "iO3abIgk54g": 584,
+    "iV30FQkMz6Y": 185
+   }
+  },
+  {
+   "ts": "2026-12-04T04:27:50.905Z",
+   "views": 14861,
+   "channelViews": 12952,
+   "subs": 12,
+   "videos": 15,
+   "v": {
+    "70fv_8OvYDY": 699,
+    "wND6wbj6mco": 1199,
+    "hS5mW7M5BcE": 1012,
+    "4ChpvL_c7xg": 1388,
+    "hl6CAmkn8d0": 1093,
+    "fjvZl3e1lyU": 1338,
+    "EaaN-XyWKqQ": 1244,
+    "xty-Tzt_CMY": 1226,
+    "kMQzECSr5rg": 1267,
+    "qMrqO7zsRZ8": 1778,
+    "8giNb4JcRNc": 92,
+    "D46UP7ZZdqs": 461,
+    "YMWyYhfkYh8": 1295,
     "iO3abIgk54g": 584,
     "iV30FQkMz6Y": 185
    }
