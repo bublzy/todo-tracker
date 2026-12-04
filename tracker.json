@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 103,
-  "updated": "2026-12-04T20:21:14.819Z",
+  "updated": "2026-12-04T20:21:19.251Z",
   "tasks": [
     {
       "id": 1,
@@ -3550,7 +3550,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 80,
+      "progress": 100,
       "steps": [
         {
           "text": "Сосиска из двух половинок в шейдере",
@@ -3570,12 +3570,12 @@
         },
         {
           "text": "Сборка и файл",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-04T20:08:32.396Z",
-      "updated": "2026-12-04T20:21:14.817Z",
+      "updated": "2026-12-04T20:21:19.249Z",
       "started": "2026-12-04T20:08:32.396Z",
       "completed": null
     },
@@ -8547,6 +8547,14 @@
       "actor": "claude",
       "msg": "Рендер — Рендер 600 кадров",
       "progress": 80
+    },
+    {
+      "ts": "2026-12-04T20:21:19.249Z",
+      "task": 101,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сборка и файл — reel_saus2_upload.mp4, 20 с, 8,5 МБ",
+      "progress": 100
     }
   ]
 }
