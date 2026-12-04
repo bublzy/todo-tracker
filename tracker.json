@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 103,
-  "updated": "2026-12-04T20:28:40.001Z",
+  "updated": "2026-12-04T20:40:47.054Z",
   "tasks": [
     {
       "id": 1,
@@ -3549,7 +3549,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 100,
       "steps": [
         {
@@ -3575,7 +3575,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-04T20:08:32.396Z",
-      "updated": "2026-12-04T20:28:40.000Z",
+      "updated": "2026-12-04T20:40:47.053Z",
       "started": "2026-12-04T20:08:32.396Z",
       "completed": null
     },
@@ -8570,6 +8570,14 @@
       "type": "started",
       "actor": "claude",
       "msg": "Правка: детский голос кота, динамичнее сцены",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-04T20:40:47.053Z",
+      "task": 101,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "ждёт: проверка v2 (детский голос, динамика) и разрешение на загрузку",
       "progress": 100
     }
   ]
