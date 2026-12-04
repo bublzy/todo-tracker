@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-04T07:35:49.284Z",
+ "updated": "2026-12-04T10:17:44.615Z",
  "channel": {
   "id": "UC-Q84K0dxrXnFin06qiCadw",
   "title": "Funny Stuff Zone",
   "handle": "@funnystuffzone",
   "thumb": "https://yt3.ggpht.com/2GNYUVKty_D9bnlkRawu8YaN5gs-_s5CSB1S9u8PNSoyGZkcuMbE_5N2OAc9IXSvtxht5bjqtw=s240-c-k-c0x00ffffff-no-rj",
-  "views": 15173,
+  "views": 15197,
   "channelViews": 12952,
   "subs": 12,
   "hiddenSubs": false,
@@ -19,7 +19,7 @@
    "published": "2026-12-03T21:09:48Z",
    "duration": 24,
    "thumb": "https://i.ytimg.com/vi/70fv_8OvYDY/mqdefault.jpg",
-   "views": 1009,
+   "views": 1029,
    "likes": 4,
    "comments": 0
   },
@@ -29,7 +29,7 @@
    "published": "2026-12-03T20:18:56Z",
    "duration": 22,
    "thumb": "https://i.ytimg.com/vi/wND6wbj6mco/mqdefault.jpg",
-   "views": 1201,
+   "views": 1205,
    "likes": 6,
    "comments": 0
   },
@@ -1792,6 +1792,30 @@
    "v": {
     "70fv_8OvYDY": 1009,
     "wND6wbj6mco": 1201,
+    "hS5mW7M5BcE": 1012,
+    "4ChpvL_c7xg": 1388,
+    "hl6CAmkn8d0": 1093,
+    "fjvZl3e1lyU": 1338,
+    "EaaN-XyWKqQ": 1244,
+    "xty-Tzt_CMY": 1226,
+    "kMQzECSr5rg": 1267,
+    "qMrqO7zsRZ8": 1778,
+    "8giNb4JcRNc": 92,
+    "D46UP7ZZdqs": 461,
+    "YMWyYhfkYh8": 1295,
+    "iO3abIgk54g": 584,
+    "iV30FQkMz6Y": 185
+   }
+  },
+  {
+   "ts": "2026-12-04T10:17:44.615Z",
+   "views": 15197,
+   "channelViews": 12952,
+   "subs": 12,
+   "videos": 15,
+   "v": {
+    "70fv_8OvYDY": 1029,
+    "wND6wbj6mco": 1205,
     "hS5mW7M5BcE": 1012,
     "4ChpvL_c7xg": 1388,
     "hl6CAmkn8d0": 1093,
