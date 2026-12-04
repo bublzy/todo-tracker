@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 101,
-  "updated": "2026-12-03T21:10:10.086Z",
+  "nextId": 102,
+  "updated": "2026-12-04T20:08:32.398Z",
   "tasks": [
     {
       "id": 1,
@@ -3541,6 +3541,43 @@
       "updated": "2026-12-03T21:10:10.086Z",
       "started": "2026-12-03T20:34:02.034Z",
       "completed": "2026-12-03T21:10:10.084Z"
+    },
+    {
+      "id": 101,
+      "title": "Рилс: «Сосиска 2: Делёж» (2 кота, говорят)",
+      "description": "Коты тянут одну сосиску, она рвётся, хозяин: это был мой ужин",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сосиска из двух половинок в шейдере",
+          "done": false
+        },
+        {
+          "text": "Сценарий и голоса",
+          "done": false
+        },
+        {
+          "text": "Анимация и проверка кадров",
+          "done": false
+        },
+        {
+          "text": "Рендер",
+          "done": false
+        },
+        {
+          "text": "Сборка и файл",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-04T20:08:32.396Z",
+      "updated": "2026-12-04T20:08:32.398Z",
+      "started": "2026-12-04T20:08:32.396Z",
+      "completed": null
     }
   ],
   "events": [
@@ -8411,6 +8448,20 @@
       "actor": "claude",
       "msg": "Опубликовано: youtube.com/shorts/70fv_8OvYDY (коты разведены, не пересекаются)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-04T20:08:32.398Z",
+      "task": 101,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-04T20:08:32.398Z",
+      "task": 101,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
