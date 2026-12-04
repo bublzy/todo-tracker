@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 102,
-  "updated": "2026-12-04T20:08:32.398Z",
+  "updated": "2026-12-04T20:13:52.900Z",
   "tasks": [
     {
       "id": 1,
@@ -3550,11 +3550,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Сосиска из двух половинок в шейдере",
-          "done": false
+          "done": true
         },
         {
           "text": "Сценарий и голоса",
@@ -3575,7 +3575,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-04T20:08:32.396Z",
-      "updated": "2026-12-04T20:08:32.398Z",
+      "updated": "2026-12-04T20:13:52.899Z",
       "started": "2026-12-04T20:08:32.396Z",
       "completed": null
     }
@@ -8462,6 +8462,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-04T20:13:52.899Z",
+      "task": 101,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сосиска из двух половинок в шейдере",
+      "progress": 20
     }
   ]
 }
