@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 104,
-  "updated": "2026-12-05T08:23:46.073Z",
+  "updated": "2026-12-05T08:31:57.562Z",
   "tasks": [
     {
       "id": 1,
@@ -3619,31 +3619,31 @@
         "analysis"
       ],
       "priority": "normal",
-      "status": "doing",
-      "progress": 0,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Данные рынка, BTC, ETH",
-          "done": false
+          "done": true
         },
         {
           "text": "Новости",
-          "done": false
+          "done": true
         },
         {
           "text": "Публикация отчёта",
-          "done": false
+          "done": true
         },
         {
           "text": "Итог",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-05T08:23:46.072Z",
-      "updated": "2026-12-05T08:23:46.073Z",
+      "updated": "2026-12-05T08:31:57.562Z",
       "started": "2026-12-05T08:23:46.072Z",
-      "completed": null
+      "completed": "2026-12-05T08:31:57.560Z"
     }
   ],
   "events": [
@@ -8636,6 +8636,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-05T08:31:57.562Z",
+      "task": 103,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Обвал 4-5.12: BTC до 42k, ликвидации ~.8B, страх на рекорде; ФРС 9.12 почти наверняка повысит ставку; отчёт обновлён",
+      "progress": 100
     }
   ]
 }
