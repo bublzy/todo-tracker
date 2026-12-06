@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 105,
-  "updated": "2026-12-06T11:27:59.133Z",
+  "updated": "2026-12-06T11:29:13.098Z",
   "tasks": [
     {
       "id": 1,
@@ -3652,7 +3652,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -3682,9 +3682,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-05T21:14:38.535Z",
-      "updated": "2026-12-06T11:27:59.132Z",
+      "updated": "2026-12-06T11:29:13.098Z",
       "started": "2026-12-05T21:14:38.535Z",
-      "completed": null
+      "completed": "2026-12-06T11:29:13.096Z"
     }
   ],
   "events": [
@@ -8794,6 +8794,14 @@
       "type": "started",
       "actor": "claude",
       "msg": "загружаю на Funny Stuff Zone",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-06T11:29:13.098Z",
+      "task": 104,
+      "type": "done",
+      "actor": "claude",
+      "msg": "опубликовано на Funny Stuff Zone: youtube.com/shorts/qd3S3_CDY_c (Public), с рождественской музыкой",
       "progress": 100
     }
   ]
