@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 106,
-  "updated": "2026-12-06T20:38:07.285Z",
+  "updated": "2026-12-06T20:39:07.352Z",
   "tasks": [
     {
       "id": 1,
@@ -3695,7 +3695,7 @@
         "reels"
       ],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 83,
       "steps": [
         {
@@ -3725,7 +3725,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-06T20:10:11.247Z",
-      "updated": "2026-12-06T20:38:07.284Z",
+      "updated": "2026-12-06T20:39:07.351Z",
       "started": "2026-12-06T20:10:11.247Z",
       "completed": null
     }
@@ -8907,6 +8907,14 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "ждёт: одобрение загрузки на Funny Stuff Zone",
+      "progress": 83
+    },
+    {
+      "ts": "2026-12-06T20:39:07.351Z",
+      "task": 105,
+      "type": "started",
+      "actor": "claude",
+      "msg": "загружаю на Funny Stuff Zone",
       "progress": 83
     }
   ]
