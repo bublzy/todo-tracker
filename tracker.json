@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 105,
-  "updated": "2026-12-06T11:29:13.098Z",
+  "nextId": 106,
+  "updated": "2026-12-06T20:10:11.248Z",
   "tasks": [
     {
       "id": 1,
@@ -3685,6 +3685,49 @@
       "updated": "2026-12-06T11:29:13.098Z",
       "started": "2026-12-05T21:14:38.535Z",
       "completed": "2026-12-06T11:29:13.096Z"
+    },
+    {
+      "id": 105,
+      "title": "Рилс: «Ёлка 2: Реванш»",
+      "description": "Продолжение ёлки: перемирие котов, ночная атака, ёлка висит вверх ногами под потолком",
+      "project": "cat-3d",
+      "tags": [
+        "reels"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и озвучка",
+          "done": false
+        },
+        {
+          "text": "Анимация клипа tree2",
+          "done": false
+        },
+        {
+          "text": "Проверка кадров",
+          "done": false
+        },
+        {
+          "text": "Рендер через Edge",
+          "done": false
+        },
+        {
+          "text": "Монтаж, музыка, файл для загрузки",
+          "done": false
+        },
+        {
+          "text": "Отправка и загрузка на канал",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-06T20:10:11.247Z",
+      "updated": "2026-12-06T20:10:11.248Z",
+      "started": "2026-12-06T20:10:11.247Z",
+      "completed": null
     }
   ],
   "events": [
@@ -8803,6 +8846,20 @@
       "actor": "claude",
       "msg": "опубликовано на Funny Stuff Zone: youtube.com/shorts/qd3S3_CDY_c (Public), с рождественской музыкой",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-06T20:10:11.248Z",
+      "task": 105,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-06T20:10:11.248Z",
+      "task": 105,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
