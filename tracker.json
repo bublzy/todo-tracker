@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 105,
-  "updated": "2026-12-06T09:52:27.689Z",
+  "updated": "2026-12-06T09:52:31.425Z",
   "tasks": [
     {
       "id": 1,
@@ -3653,7 +3653,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 33,
+      "progress": 50,
       "steps": [
         {
           "text": "Ёлка в шейдере",
@@ -3665,7 +3665,7 @@
         },
         {
           "text": "Анимация всех сцен",
-          "done": false
+          "done": true
         },
         {
           "text": "Проверка кадров",
@@ -3682,7 +3682,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-05T21:14:38.535Z",
-      "updated": "2026-12-06T09:52:27.687Z",
+      "updated": "2026-12-06T09:52:31.424Z",
       "started": "2026-12-05T21:14:38.535Z",
       "completed": null
     }
@@ -8715,6 +8715,14 @@
       "actor": "claude",
       "msg": "Сценарий и голоса",
       "progress": 33
+    },
+    {
+      "ts": "2026-12-06T09:52:31.424Z",
+      "task": 104,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Анимация всех сцен",
+      "progress": 50
     }
   ]
 }
