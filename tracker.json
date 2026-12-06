@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 106,
-  "updated": "2026-12-06T20:10:11.248Z",
+  "updated": "2026-12-06T20:24:30.415Z",
   "tasks": [
     {
       "id": 1,
@@ -3696,11 +3696,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Сценарий и озвучка",
-          "done": false
+          "done": true
         },
         {
           "text": "Анимация клипа tree2",
@@ -3725,7 +3725,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-06T20:10:11.247Z",
-      "updated": "2026-12-06T20:10:11.248Z",
+      "updated": "2026-12-06T20:24:30.413Z",
       "started": "2026-12-06T20:10:11.247Z",
       "completed": null
     }
@@ -8860,6 +8860,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-06T20:24:30.413Z",
+      "task": 105,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и озвучка — озвучка готова (edge-tts)",
+      "progress": 17
     }
   ]
 }
