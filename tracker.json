@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 105,
-  "updated": "2026-12-06T09:52:35.159Z",
+  "updated": "2026-12-06T10:03:34.745Z",
   "tasks": [
     {
       "id": 1,
@@ -3653,7 +3653,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 67,
+      "progress": 83,
       "steps": [
         {
           "text": "Ёлка в шейдере",
@@ -3673,7 +3673,7 @@
         },
         {
           "text": "Рендер",
-          "done": false
+          "done": true
         },
         {
           "text": "Сборка и файл",
@@ -3682,7 +3682,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-05T21:14:38.535Z",
-      "updated": "2026-12-06T09:52:35.158Z",
+      "updated": "2026-12-06T10:03:34.743Z",
       "started": "2026-12-05T21:14:38.535Z",
       "completed": null
     }
@@ -8731,6 +8731,14 @@
       "actor": "claude",
       "msg": "Проверка кадров",
       "progress": 67
+    },
+    {
+      "ts": "2026-12-06T10:03:34.743Z",
+      "task": 104,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер — Рендер 708 кадров через headless Edge",
+      "progress": 83
     }
   ]
 }
