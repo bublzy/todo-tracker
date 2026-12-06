@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 105,
-  "updated": "2026-12-06T10:12:55.889Z",
+  "updated": "2026-12-06T10:15:29.634Z",
   "tasks": [
     {
       "id": 1,
@@ -3652,7 +3652,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 100,
       "steps": [
         {
@@ -3682,7 +3682,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-05T21:14:38.535Z",
-      "updated": "2026-12-06T10:12:55.887Z",
+      "updated": "2026-12-06T10:15:29.633Z",
       "started": "2026-12-05T21:14:38.535Z",
       "completed": null
     }
@@ -8778,6 +8778,14 @@
       "type": "started",
       "actor": "claude",
       "msg": "Правка: рождественская фоновая музыка (Jingle Bells, своя аранжировка)",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-06T10:15:29.633Z",
+      "task": 104,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "ждёт: проверка версии с рождественской музыкой и разрешение на загрузку",
       "progress": 100
     }
   ]
