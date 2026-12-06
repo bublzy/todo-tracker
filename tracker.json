@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 105,
-  "updated": "2026-12-06T10:15:29.634Z",
+  "updated": "2026-12-06T11:27:59.133Z",
   "tasks": [
     {
       "id": 1,
@@ -3652,7 +3652,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 100,
       "steps": [
         {
@@ -3682,7 +3682,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-05T21:14:38.535Z",
-      "updated": "2026-12-06T10:15:29.633Z",
+      "updated": "2026-12-06T11:27:59.132Z",
       "started": "2026-12-05T21:14:38.535Z",
       "completed": null
     }
@@ -8786,6 +8786,14 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "ждёт: проверка версии с рождественской музыкой и разрешение на загрузку",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-06T11:27:59.132Z",
+      "task": 104,
+      "type": "started",
+      "actor": "claude",
+      "msg": "загружаю на Funny Stuff Zone",
       "progress": 100
     }
   ]
