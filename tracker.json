@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 105,
-  "updated": "2026-12-06T10:03:38.799Z",
+  "updated": "2026-12-06T10:03:42.635Z",
   "tasks": [
     {
       "id": 1,
@@ -3652,7 +3652,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 100,
       "steps": [
         {
@@ -3682,7 +3682,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-05T21:14:38.535Z",
-      "updated": "2026-12-06T10:03:38.798Z",
+      "updated": "2026-12-06T10:03:42.634Z",
       "started": "2026-12-05T21:14:38.535Z",
       "completed": null
     }
@@ -8746,6 +8746,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Сборка и файл — reel_tree_upload.mp4, 23,6 с, 8,9 МБ",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-06T10:03:42.634Z",
+      "task": 104,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "ждёт: проверка и разрешение на загрузку",
       "progress": 100
     }
   ]
