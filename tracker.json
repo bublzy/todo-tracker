@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 106,
-  "updated": "2026-12-06T20:39:07.352Z",
+  "updated": "2026-12-06T20:40:28.768Z",
   "tasks": [
     {
       "id": 1,
@@ -3695,8 +3695,8 @@
         "reels"
       ],
       "priority": "normal",
-      "status": "doing",
-      "progress": 83,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -3720,14 +3720,14 @@
         },
         {
           "text": "Отправка и загрузка на канал",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-06T20:10:11.247Z",
-      "updated": "2026-12-06T20:39:07.351Z",
+      "updated": "2026-12-06T20:40:28.768Z",
       "started": "2026-12-06T20:10:11.247Z",
-      "completed": null
+      "completed": "2026-12-06T20:40:28.767Z"
     }
   ],
   "events": [
@@ -8916,6 +8916,14 @@
       "actor": "claude",
       "msg": "загружаю на Funny Stuff Zone",
       "progress": 83
+    },
+    {
+      "ts": "2026-12-06T20:40:28.768Z",
+      "task": 105,
+      "type": "done",
+      "actor": "claude",
+      "msg": "опубликовано на Funny Stuff Zone: youtube.com/shorts/NishSw-SEXY (Public)",
+      "progress": 100
     }
   ]
 }
