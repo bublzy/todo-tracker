@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 106,
-  "updated": "2026-12-06T20:24:30.415Z",
+  "updated": "2026-12-06T20:24:34.676Z",
   "tasks": [
     {
       "id": 1,
@@ -3696,7 +3696,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 17,
+      "progress": 33,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -3704,7 +3704,7 @@
         },
         {
           "text": "Анимация клипа tree2",
-          "done": false
+          "done": true
         },
         {
           "text": "Проверка кадров",
@@ -3725,7 +3725,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-06T20:10:11.247Z",
-      "updated": "2026-12-06T20:24:30.413Z",
+      "updated": "2026-12-06T20:24:34.675Z",
       "started": "2026-12-06T20:10:11.247Z",
       "completed": null
     }
@@ -8868,6 +8868,14 @@
       "actor": "claude",
       "msg": "Сценарий и озвучка — озвучка готова (edge-tts)",
       "progress": 17
+    },
+    {
+      "ts": "2026-12-06T20:24:34.675Z",
+      "task": 105,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Анимация клипа tree2 — клип tree2: ёлка вверх ногами под потолком, качели на звезде",
+      "progress": 33
     }
   ]
 }
