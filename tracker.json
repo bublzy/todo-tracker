@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 106,
-  "updated": "2026-12-06T20:40:28.768Z",
+  "nextId": 107,
+  "updated": "2026-12-07T16:59:27.261Z",
   "tasks": [
     {
       "id": 1,
@@ -3728,6 +3728,49 @@
       "updated": "2026-12-06T20:40:28.768Z",
       "started": "2026-12-06T20:10:11.247Z",
       "completed": "2026-12-06T20:40:28.767Z"
+    },
+    {
+      "id": 106,
+      "title": "Рилс: «Ёлка 3: Финал»",
+      "description": "Финал трилогии: ёлка в огромной коробке, коты выбирают коробку и засыпают в ней",
+      "project": "cat-3d",
+      "tags": [
+        "reels"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и озвучка",
+          "done": false
+        },
+        {
+          "text": "Анимация клипа tree3",
+          "done": false
+        },
+        {
+          "text": "Проверка кадров",
+          "done": false
+        },
+        {
+          "text": "Рендер через Edge",
+          "done": false
+        },
+        {
+          "text": "Монтаж, музыка, файл для загрузки",
+          "done": false
+        },
+        {
+          "text": "Отправка и загрузка на канал",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-07T16:59:27.259Z",
+      "updated": "2026-12-07T16:59:27.261Z",
+      "started": "2026-12-07T16:59:27.259Z",
+      "completed": null
     }
   ],
   "events": [
@@ -8924,6 +8967,20 @@
       "actor": "claude",
       "msg": "опубликовано на Funny Stuff Zone: youtube.com/shorts/NishSw-SEXY (Public)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-07T16:59:27.261Z",
+      "task": 106,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-07T16:59:27.261Z",
+      "task": 106,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
