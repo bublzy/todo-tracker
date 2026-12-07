@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 107,
-  "updated": "2026-12-07T17:37:23.219Z",
+  "updated": "2026-12-07T17:39:10.451Z",
   "tasks": [
     {
       "id": 1,
@@ -3738,8 +3738,8 @@
         "reels"
       ],
       "priority": "normal",
-      "status": "doing",
-      "progress": 83,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -3763,14 +3763,14 @@
         },
         {
           "text": "Отправка и загрузка на канал",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-07T16:59:27.259Z",
-      "updated": "2026-12-07T17:37:23.217Z",
+      "updated": "2026-12-07T17:39:10.450Z",
       "started": "2026-12-07T16:59:27.259Z",
-      "completed": null
+      "completed": "2026-12-07T17:39:10.449Z"
     }
   ],
   "events": [
@@ -9037,6 +9037,14 @@
       "actor": "claude",
       "msg": "загружаю на Funny Stuff Zone",
       "progress": 83
+    },
+    {
+      "ts": "2026-12-07T17:39:10.450Z",
+      "task": 106,
+      "type": "done",
+      "actor": "claude",
+      "msg": "опубликовано на Funny Stuff Zone: youtube.com/shorts/57Jgw9oC1JQ (Public), трилогия завершена",
+      "progress": 100
     }
   ]
 }
