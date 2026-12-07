@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 107,
-  "updated": "2026-12-07T17:26:28.445Z",
+  "updated": "2026-12-07T17:26:32.765Z",
   "tasks": [
     {
       "id": 1,
@@ -3739,7 +3739,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 67,
+      "progress": 83,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -3759,7 +3759,7 @@
         },
         {
           "text": "Монтаж, музыка, файл для загрузки",
-          "done": false
+          "done": true
         },
         {
           "text": "Отправка и загрузка на канал",
@@ -3768,7 +3768,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-07T16:59:27.259Z",
-      "updated": "2026-12-07T17:26:28.443Z",
+      "updated": "2026-12-07T17:26:32.764Z",
       "started": "2026-12-07T16:59:27.259Z",
       "completed": null
     }
@@ -9013,6 +9013,14 @@
       "actor": "claude",
       "msg": "Рендер через Edge — рендер 612 кадров",
       "progress": 67
+    },
+    {
+      "ts": "2026-12-07T17:26:32.764Z",
+      "task": 106,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Монтаж, музыка, файл для загрузки — reel_tree3_upload.mp4 8.8 МБ",
+      "progress": 83
     }
   ]
 }
