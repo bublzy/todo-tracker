@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 107,
-  "updated": "2026-12-07T17:39:10.451Z",
+  "nextId": 108,
+  "updated": "2026-12-08T10:09:06.225Z",
   "tasks": [
     {
       "id": 1,
@@ -3771,6 +3771,53 @@
       "updated": "2026-12-07T17:39:10.450Z",
       "started": "2026-12-07T16:59:27.259Z",
       "completed": "2026-12-07T17:39:10.449Z"
+    },
+    {
+      "id": 107,
+      "title": "Рилс: «Подарок за 200 долларов»",
+      "description": "Хозяин дарит дорогую лежанку, коты выбирают коробку; «верну её» — «NO!», а через 5 секунд снова в коробке",
+      "project": "cat-3d",
+      "tags": [
+        "reels"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Новый реквизит: лежанка",
+          "done": false
+        },
+        {
+          "text": "Сценарий и озвучка",
+          "done": false
+        },
+        {
+          "text": "Анимация клипа gift",
+          "done": false
+        },
+        {
+          "text": "Проверка кадров",
+          "done": false
+        },
+        {
+          "text": "Рендер через Edge",
+          "done": false
+        },
+        {
+          "text": "Монтаж, музыка, файл для загрузки",
+          "done": false
+        },
+        {
+          "text": "Отправка и загрузка на канал",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-08T10:09:06.223Z",
+      "updated": "2026-12-08T10:09:06.225Z",
+      "started": "2026-12-08T10:09:06.223Z",
+      "completed": null
     }
   ],
   "events": [
@@ -9045,6 +9092,20 @@
       "actor": "claude",
       "msg": "опубликовано на Funny Stuff Zone: youtube.com/shorts/57Jgw9oC1JQ (Public), трилогия завершена",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-08T10:09:06.225Z",
+      "task": 107,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-08T10:09:06.225Z",
+      "task": 107,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
