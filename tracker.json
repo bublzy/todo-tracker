@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 108,
-  "updated": "2026-12-08T10:14:18.372Z",
+  "updated": "2026-12-08T10:14:22.549Z",
   "tasks": [
     {
       "id": 1,
@@ -3782,7 +3782,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 14,
+      "progress": 29,
       "steps": [
         {
           "text": "Новый реквизит: лежанка",
@@ -3790,7 +3790,7 @@
         },
         {
           "text": "Сценарий и озвучка",
-          "done": false
+          "done": true
         },
         {
           "text": "Анимация клипа gift",
@@ -3815,7 +3815,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-08T10:09:06.223Z",
-      "updated": "2026-12-08T10:14:18.370Z",
+      "updated": "2026-12-08T10:14:22.547Z",
       "started": "2026-12-08T10:09:06.223Z",
       "completed": null
     }
@@ -9114,6 +9114,14 @@
       "actor": "claude",
       "msg": "Новый реквизит: лежанка",
       "progress": 14
+    },
+    {
+      "ts": "2026-12-08T10:14:22.547Z",
+      "task": 107,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и озвучка",
+      "progress": 29
     }
   ]
 }
