@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 108,
-  "updated": "2026-12-08T10:09:06.225Z",
+  "updated": "2026-12-08T10:14:18.372Z",
   "tasks": [
     {
       "id": 1,
@@ -3782,11 +3782,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 14,
       "steps": [
         {
           "text": "Новый реквизит: лежанка",
-          "done": false
+          "done": true
         },
         {
           "text": "Сценарий и озвучка",
@@ -3815,7 +3815,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-08T10:09:06.223Z",
-      "updated": "2026-12-08T10:09:06.225Z",
+      "updated": "2026-12-08T10:14:18.370Z",
       "started": "2026-12-08T10:09:06.223Z",
       "completed": null
     }
@@ -9106,6 +9106,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-08T10:14:18.370Z",
+      "task": 107,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Новый реквизит: лежанка",
+      "progress": 14
     }
   ]
 }
