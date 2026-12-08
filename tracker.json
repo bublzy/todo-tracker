@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 108,
-  "updated": "2026-12-08T10:35:17.138Z",
+  "updated": "2026-12-08T10:36:42.815Z",
   "tasks": [
     {
       "id": 1,
@@ -3781,8 +3781,8 @@
         "reels"
       ],
       "priority": "normal",
-      "status": "doing",
-      "progress": 86,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Новый реквизит: лежанка",
@@ -3810,14 +3810,14 @@
         },
         {
           "text": "Отправка и загрузка на канал",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-08T10:09:06.223Z",
-      "updated": "2026-12-08T10:35:17.136Z",
+      "updated": "2026-12-08T10:36:42.815Z",
       "started": "2026-12-08T10:09:06.223Z",
-      "completed": null
+      "completed": "2026-12-08T10:36:42.813Z"
     }
   ],
   "events": [
@@ -9170,6 +9170,14 @@
       "actor": "claude",
       "msg": "загружаю на Funny Stuff Zone",
       "progress": 86
+    },
+    {
+      "ts": "2026-12-08T10:36:42.815Z",
+      "task": 107,
+      "type": "done",
+      "actor": "claude",
+      "msg": "опубликовано на Funny Stuff Zone: youtube.com/shorts/XPjQAT0drjo (Public)",
+      "progress": 100
     }
   ]
 }
