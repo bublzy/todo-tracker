@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 108,
-  "updated": "2026-12-08T10:14:26.519Z",
+  "updated": "2026-12-08T10:14:30.331Z",
   "tasks": [
     {
       "id": 1,
@@ -3782,7 +3782,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 43,
+      "progress": 57,
       "steps": [
         {
           "text": "Новый реквизит: лежанка",
@@ -3798,7 +3798,7 @@
         },
         {
           "text": "Проверка кадров",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер через Edge",
@@ -3815,7 +3815,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-08T10:09:06.223Z",
-      "updated": "2026-12-08T10:14:26.518Z",
+      "updated": "2026-12-08T10:14:30.330Z",
       "started": "2026-12-08T10:09:06.223Z",
       "completed": null
     }
@@ -9130,6 +9130,14 @@
       "actor": "claude",
       "msg": "Анимация клипа gift",
       "progress": 43
+    },
+    {
+      "ts": "2026-12-08T10:14:30.330Z",
+      "task": 107,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Проверка кадров",
+      "progress": 57
     }
   ]
 }
