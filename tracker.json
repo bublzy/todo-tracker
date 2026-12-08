@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 108,
-  "updated": "2026-12-08T10:14:30.331Z",
+  "updated": "2026-12-08T10:23:42.383Z",
   "tasks": [
     {
       "id": 1,
@@ -3782,7 +3782,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 57,
+      "progress": 71,
       "steps": [
         {
           "text": "Новый реквизит: лежанка",
@@ -3802,7 +3802,7 @@
         },
         {
           "text": "Рендер через Edge",
-          "done": false
+          "done": true
         },
         {
           "text": "Монтаж, музыка, файл для загрузки",
@@ -3815,7 +3815,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-08T10:09:06.223Z",
-      "updated": "2026-12-08T10:14:30.330Z",
+      "updated": "2026-12-08T10:23:42.381Z",
       "started": "2026-12-08T10:09:06.223Z",
       "completed": null
     }
@@ -9138,6 +9138,14 @@
       "actor": "claude",
       "msg": "Проверка кадров",
       "progress": 57
+    },
+    {
+      "ts": "2026-12-08T10:23:42.381Z",
+      "task": 107,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер через Edge — рендер 624 кадра",
+      "progress": 71
     }
   ]
 }
