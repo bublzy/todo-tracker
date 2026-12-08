@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 108,
-  "updated": "2026-12-08T10:23:42.383Z",
+  "updated": "2026-12-08T10:23:47.086Z",
   "tasks": [
     {
       "id": 1,
@@ -3782,7 +3782,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 71,
+      "progress": 86,
       "steps": [
         {
           "text": "Новый реквизит: лежанка",
@@ -3806,7 +3806,7 @@
         },
         {
           "text": "Монтаж, музыка, файл для загрузки",
-          "done": false
+          "done": true
         },
         {
           "text": "Отправка и загрузка на канал",
@@ -3815,7 +3815,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-08T10:09:06.223Z",
-      "updated": "2026-12-08T10:23:42.381Z",
+      "updated": "2026-12-08T10:23:47.085Z",
       "started": "2026-12-08T10:09:06.223Z",
       "completed": null
     }
@@ -9146,6 +9146,14 @@
       "actor": "claude",
       "msg": "Рендер через Edge — рендер 624 кадра",
       "progress": 71
+    },
+    {
+      "ts": "2026-12-08T10:23:47.085Z",
+      "task": 107,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Монтаж, музыка, файл для загрузки — reel_gift_upload.mp4 8.7 МБ, −17 LUFS",
+      "progress": 86
     }
   ]
 }
