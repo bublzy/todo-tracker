@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 109,
-  "updated": "2026-12-09T22:18:15.127Z",
+  "updated": "2026-12-09T22:18:19.494Z",
   "tasks": [
     {
       "id": 1,
@@ -3829,7 +3829,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 17,
+      "progress": 33,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -3837,7 +3837,7 @@
         },
         {
           "text": "Анимация клипа promises",
-          "done": false
+          "done": true
         },
         {
           "text": "Проверка кадров",
@@ -3858,7 +3858,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-09T22:00:29.783Z",
-      "updated": "2026-12-09T22:18:15.123Z",
+      "updated": "2026-12-09T22:18:19.492Z",
       "started": "2026-12-09T22:00:29.783Z",
       "completed": null
     }
@@ -9243,6 +9243,14 @@
       "actor": "claude",
       "msg": "Сценарий и озвучка",
       "progress": 17
+    },
+    {
+      "ts": "2026-12-09T22:18:19.492Z",
+      "task": 108,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Анимация клипа promises",
+      "progress": 33
     }
   ]
 }
