@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 109,
-  "updated": "2026-12-09T22:00:29.785Z",
+  "updated": "2026-12-09T22:18:15.127Z",
   "tasks": [
     {
       "id": 1,
@@ -3829,11 +3829,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Сценарий и озвучка",
-          "done": false
+          "done": true
         },
         {
           "text": "Анимация клипа promises",
@@ -3858,7 +3858,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-09T22:00:29.783Z",
-      "updated": "2026-12-09T22:00:29.785Z",
+      "updated": "2026-12-09T22:18:15.123Z",
       "started": "2026-12-09T22:00:29.783Z",
       "completed": null
     }
@@ -9235,6 +9235,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-09T22:18:15.123Z",
+      "task": 108,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и озвучка",
+      "progress": 17
     }
   ]
 }
