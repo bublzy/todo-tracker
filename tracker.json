@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 109,
-  "updated": "2026-12-09T22:18:23.523Z",
+  "updated": "2026-12-09T22:26:50.646Z",
   "tasks": [
     {
       "id": 1,
@@ -3829,7 +3829,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 50,
+      "progress": 67,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -3845,7 +3845,7 @@
         },
         {
           "text": "Рендер сегментов через Edge",
-          "done": false
+          "done": true
         },
         {
           "text": "Монтаж, музыка, файл для загрузки",
@@ -3858,7 +3858,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-09T22:00:29.783Z",
-      "updated": "2026-12-09T22:18:23.521Z",
+      "updated": "2026-12-09T22:26:50.643Z",
       "started": "2026-12-09T22:00:29.783Z",
       "completed": null
     }
@@ -9259,6 +9259,14 @@
       "actor": "claude",
       "msg": "Проверка кадров",
       "progress": 50
+    },
+    {
+      "ts": "2026-12-09T22:26:50.643Z",
+      "task": 108,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер сегментов через Edge",
+      "progress": 67
     }
   ]
 }
