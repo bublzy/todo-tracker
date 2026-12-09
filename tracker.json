@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 108,
-  "updated": "2026-12-08T10:36:42.815Z",
+  "nextId": 109,
+  "updated": "2026-12-09T22:00:29.785Z",
   "tasks": [
     {
       "id": 1,
@@ -3818,6 +3818,49 @@
       "updated": "2026-12-08T10:36:42.815Z",
       "started": "2026-12-08T10:09:06.223Z",
       "completed": "2026-12-08T10:36:42.813Z"
+    },
+    {
+      "id": 108,
+      "title": "Рилс: «Новогодние обещания»",
+      "description": "Коты дают обещания на Новый год, и каждое тут же нарушается; финал «NEXT YEAR.»",
+      "project": "cat-3d",
+      "tags": [
+        "reels"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и озвучка",
+          "done": false
+        },
+        {
+          "text": "Анимация клипа promises",
+          "done": false
+        },
+        {
+          "text": "Проверка кадров",
+          "done": false
+        },
+        {
+          "text": "Рендер сегментов через Edge",
+          "done": false
+        },
+        {
+          "text": "Монтаж, музыка, файл для загрузки",
+          "done": false
+        },
+        {
+          "text": "Отправка и загрузка на канал",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-09T22:00:29.783Z",
+      "updated": "2026-12-09T22:00:29.785Z",
+      "started": "2026-12-09T22:00:29.783Z",
+      "completed": null
     }
   ],
   "events": [
@@ -9178,6 +9221,20 @@
       "actor": "claude",
       "msg": "опубликовано на Funny Stuff Zone: youtube.com/shorts/XPjQAT0drjo (Public)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-09T22:00:29.785Z",
+      "task": 108,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-09T22:00:29.785Z",
+      "task": 108,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
