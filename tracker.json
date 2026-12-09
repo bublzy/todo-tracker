@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 109,
-  "updated": "2026-12-09T22:18:19.494Z",
+  "updated": "2026-12-09T22:18:23.523Z",
   "tasks": [
     {
       "id": 1,
@@ -3829,7 +3829,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 33,
+      "progress": 50,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -3841,7 +3841,7 @@
         },
         {
           "text": "Проверка кадров",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер сегментов через Edge",
@@ -3858,7 +3858,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-09T22:00:29.783Z",
-      "updated": "2026-12-09T22:18:19.492Z",
+      "updated": "2026-12-09T22:18:23.521Z",
       "started": "2026-12-09T22:00:29.783Z",
       "completed": null
     }
@@ -9251,6 +9251,14 @@
       "actor": "claude",
       "msg": "Анимация клипа promises",
       "progress": 33
+    },
+    {
+      "ts": "2026-12-09T22:18:23.521Z",
+      "task": 108,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Проверка кадров",
+      "progress": 50
     }
   ]
 }
