@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 110,
-  "updated": "2026-12-10T19:48:15.147Z",
+  "updated": "2026-12-10T19:48:19.200Z",
   "tasks": [
     {
       "id": 1,
@@ -3872,11 +3872,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Сценарий и озвучка",
-          "done": false
+          "done": true
         },
         {
           "text": "Мандарин в шейдере и анимация клипа",
@@ -3901,7 +3901,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-10T19:39:49.581Z",
-      "updated": "2026-12-10T19:39:49.583Z",
+      "updated": "2026-12-10T19:48:19.199Z",
       "started": "2026-12-10T19:39:49.581Z",
       "completed": null
     }
@@ -9363,6 +9363,14 @@
       "actor": "claude",
       "msg": "Сценарий и озвучка",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-10T19:48:19.199Z",
+      "task": 109,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и озвучка",
+      "progress": 17
     }
   ]
 }
