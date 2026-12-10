@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 110,
-  "updated": "2026-12-10T19:48:23.013Z",
+  "updated": "2026-12-10T19:48:27.013Z",
   "tasks": [
     {
       "id": 1,
@@ -3872,7 +3872,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 33,
+      "progress": 50,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -3884,7 +3884,7 @@
         },
         {
           "text": "Проверка кадров",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер через Edge",
@@ -3901,7 +3901,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-10T19:39:49.581Z",
-      "updated": "2026-12-10T19:48:23.011Z",
+      "updated": "2026-12-10T19:48:27.011Z",
       "started": "2026-12-10T19:39:49.581Z",
       "completed": null
     }
@@ -9379,6 +9379,14 @@
       "actor": "claude",
       "msg": "Мандарин в шейдере и анимация клипа",
       "progress": 33
+    },
+    {
+      "ts": "2026-12-10T19:48:27.011Z",
+      "task": 109,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Проверка кадров",
+      "progress": 50
     }
   ]
 }
