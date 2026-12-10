@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 109,
-  "updated": "2026-12-09T22:33:52.290Z",
+  "nextId": 110,
+  "updated": "2026-12-10T19:39:49.583Z",
   "tasks": [
     {
       "id": 1,
@@ -3861,6 +3861,49 @@
       "updated": "2026-12-09T22:33:52.290Z",
       "started": "2026-12-09T22:00:29.783Z",
       "completed": "2026-12-09T22:33:52.288Z"
+    },
+    {
+      "id": 109,
+      "title": "Рилс: «Мандарин»",
+      "description": "Коты впервые нюхают мандарин: «...BETRAYAL.»",
+      "project": "cat-3d",
+      "tags": [
+        "reels"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и озвучка",
+          "done": false
+        },
+        {
+          "text": "Мандарин в шейдере и анимация клипа",
+          "done": false
+        },
+        {
+          "text": "Проверка кадров",
+          "done": false
+        },
+        {
+          "text": "Рендер через Edge",
+          "done": false
+        },
+        {
+          "text": "Монтаж, музыка, файл для загрузки",
+          "done": false
+        },
+        {
+          "text": "Отправка и загрузка на канал",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-10T19:39:49.581Z",
+      "updated": "2026-12-10T19:39:49.583Z",
+      "started": "2026-12-10T19:39:49.581Z",
+      "completed": null
     }
   ],
   "events": [
@@ -9298,6 +9341,20 @@
       "actor": "claude",
       "msg": "Опубликовано: https://youtube.com/shorts/wQ9LfB2jsO8",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-10T19:39:49.583Z",
+      "task": 109,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-10T19:39:49.583Z",
+      "task": 109,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
