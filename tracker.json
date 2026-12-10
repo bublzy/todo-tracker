@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 110,
-  "updated": "2026-12-10T19:59:24.679Z",
+  "updated": "2026-12-10T20:18:23.810Z",
   "tasks": [
     {
       "id": 1,
@@ -3871,7 +3871,7 @@
         "reels"
       ],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 83,
       "steps": [
         {
@@ -3901,7 +3901,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-10T19:39:49.581Z",
-      "updated": "2026-12-10T19:59:24.678Z",
+      "updated": "2026-12-10T20:18:23.809Z",
       "started": "2026-12-10T19:39:49.581Z",
       "completed": null
     }
@@ -9410,6 +9410,13 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "Жду подтверждения на загрузку",
+      "progress": 83
+    },
+    {
+      "ts": "2026-12-10T20:18:23.809Z",
+      "task": 109,
+      "type": "started",
+      "actor": "claude",
       "progress": 83
     }
   ]
