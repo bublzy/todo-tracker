@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 110,
-  "updated": "2026-12-10T20:18:23.810Z",
+  "updated": "2026-12-10T20:19:45.077Z",
   "tasks": [
     {
       "id": 1,
@@ -3871,8 +3871,8 @@
         "reels"
       ],
       "priority": "normal",
-      "status": "doing",
-      "progress": 83,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -3896,14 +3896,14 @@
         },
         {
           "text": "Отправка и загрузка на канал",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-10T19:39:49.581Z",
-      "updated": "2026-12-10T20:18:23.809Z",
+      "updated": "2026-12-10T20:19:45.077Z",
       "started": "2026-12-10T19:39:49.581Z",
-      "completed": null
+      "completed": "2026-12-10T20:19:45.075Z"
     }
   ],
   "events": [
@@ -9418,6 +9418,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 83
+    },
+    {
+      "ts": "2026-12-10T20:19:45.077Z",
+      "task": 109,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликовано: https://youtube.com/shorts/NQJ24Zow2Yk",
+      "progress": 100
     }
   ]
 }
