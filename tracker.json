@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 110,
-  "updated": "2026-12-10T20:19:45.077Z",
+  "nextId": 111,
+  "updated": "2026-12-10T21:11:03.221Z",
   "tasks": [
     {
       "id": 1,
@@ -3904,6 +3904,39 @@
       "updated": "2026-12-10T20:19:45.077Z",
       "started": "2026-12-10T19:39:49.581Z",
       "completed": "2026-12-10T20:19:45.075Z"
+    },
+    {
+      "id": 110,
+      "title": "Все разделы в нижнем меню «Замера»",
+      "description": "Убрать «Ещё»: все разделы прямо в нижнем меню на телефоне",
+      "project": "zamer",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Все разделы в меню",
+          "done": false
+        },
+        {
+          "text": "«Сменить роль» в профиль",
+          "done": false
+        },
+        {
+          "text": "Проверка",
+          "done": false
+        },
+        {
+          "text": "Публикация и APK",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-10T21:11:03.219Z",
+      "updated": "2026-12-10T21:11:03.221Z",
+      "started": "2026-12-10T21:11:03.219Z",
+      "completed": null
     }
   ],
   "events": [
@@ -9426,6 +9459,20 @@
       "actor": "claude",
       "msg": "Опубликовано: https://youtube.com/shorts/NQJ24Zow2Yk",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-10T21:11:03.221Z",
+      "task": 110,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-10T21:11:03.221Z",
+      "task": 110,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
