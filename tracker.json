@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 111,
-  "updated": "2026-12-10T21:14:54.275Z",
+  "updated": "2026-12-10T21:15:32.467Z",
   "tasks": [
     {
       "id": 1,
@@ -3912,8 +3912,8 @@
       "project": "zamer",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 75,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Все разделы в меню",
@@ -3929,14 +3929,14 @@
         },
         {
           "text": "Публикация и APK",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-10T21:11:03.219Z",
-      "updated": "2026-12-10T21:14:54.274Z",
+      "updated": "2026-12-10T21:15:32.467Z",
       "started": "2026-12-10T21:11:03.219Z",
-      "completed": null
+      "completed": "2026-12-10T21:15:32.465Z"
     }
   ],
   "events": [
@@ -9511,6 +9511,14 @@
       "actor": "claude",
       "msg": "Проверка — Проверено: компьютер и телефон, клавиатура, без ошибок",
       "progress": 75
+    },
+    {
+      "ts": "2026-12-10T21:15:32.467Z",
+      "task": 110,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Логотип открывает меню со всеми разделами, строка вкладок убрана; опубликовано в артефакте, APK 1.3",
+      "progress": 100
     }
   ]
 }
