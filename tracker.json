@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 112,
-  "updated": "2026-12-11T20:21:50.520Z",
+  "updated": "2026-12-11T20:21:55.348Z",
   "tasks": [
     {
       "id": 1,
@@ -3948,7 +3948,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 43,
+      "progress": 57,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -3964,7 +3964,7 @@
         },
         {
           "text": "Проверка кадров",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер через Edge",
@@ -3981,7 +3981,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-11T20:12:57.025Z",
-      "updated": "2026-12-11T20:21:50.517Z",
+      "updated": "2026-12-11T20:21:55.346Z",
       "started": "2026-12-11T20:12:57.025Z",
       "completed": null
     }
@@ -9604,6 +9604,14 @@
       "actor": "claude",
       "msg": "Анимация клипа mand2",
       "progress": 43
+    },
+    {
+      "ts": "2026-12-11T20:21:55.346Z",
+      "task": 111,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Проверка кадров",
+      "progress": 57
     }
   ]
 }
