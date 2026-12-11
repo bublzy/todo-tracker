@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 112,
-  "updated": "2026-12-11T20:21:46.566Z",
+  "updated": "2026-12-11T20:21:50.520Z",
   "tasks": [
     {
       "id": 1,
@@ -3948,7 +3948,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 29,
+      "progress": 43,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -3960,7 +3960,7 @@
         },
         {
           "text": "Анимация клипа mand2",
-          "done": false
+          "done": true
         },
         {
           "text": "Проверка кадров",
@@ -3981,7 +3981,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-11T20:12:57.025Z",
-      "updated": "2026-12-11T20:21:46.565Z",
+      "updated": "2026-12-11T20:21:50.517Z",
       "started": "2026-12-11T20:12:57.025Z",
       "completed": null
     }
@@ -9596,6 +9596,14 @@
       "actor": "claude",
       "msg": "Шейдер: до 8 мандаринов",
       "progress": 29
+    },
+    {
+      "ts": "2026-12-11T20:21:50.517Z",
+      "task": 111,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Анимация клипа mand2",
+      "progress": 43
     }
   ]
 }
