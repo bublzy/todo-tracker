@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 112,
-  "updated": "2026-12-11T20:12:57.026Z",
+  "updated": "2026-12-11T20:21:42.404Z",
   "tasks": [
     {
       "id": 1,
@@ -3948,11 +3948,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 14,
       "steps": [
         {
           "text": "Сценарий и озвучка",
-          "done": false
+          "done": true
         },
         {
           "text": "Шейдер: до 8 мандаринов",
@@ -3981,7 +3981,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-11T20:12:57.025Z",
-      "updated": "2026-12-11T20:12:57.026Z",
+      "updated": "2026-12-11T20:21:42.402Z",
       "started": "2026-12-11T20:12:57.025Z",
       "completed": null
     }
@@ -9580,6 +9580,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-11T20:21:42.402Z",
+      "task": 111,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и озвучка",
+      "progress": 14
     }
   ]
 }
