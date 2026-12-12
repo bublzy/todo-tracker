@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 113,
-  "updated": "2026-12-12T16:22:32.125Z",
+  "nextId": 114,
+  "updated": "2026-12-12T16:51:59.277Z",
   "tasks": [
     {
       "id": 1,
@@ -4031,6 +4031,53 @@
       "updated": "2026-12-12T16:22:32.125Z",
       "started": "2026-12-12T15:22:16.916Z",
       "completed": "2026-12-12T16:22:32.124Z"
+    },
+    {
+      "id": 113,
+      "title": "Рилс: «Робот-пылесос» (32 с)",
+      "description": "Пылесос пугает кота, кошка на нём катается, он съедает ёлочный шар, гоняется за котом; ночью коты подкрадываются к доку",
+      "project": "cat-3d",
+      "tags": [
+        "reels"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и озвучка",
+          "done": false
+        },
+        {
+          "text": "Шейдер: пылесос и док",
+          "done": false
+        },
+        {
+          "text": "Анимация клипа vac",
+          "done": false
+        },
+        {
+          "text": "Проверка кадров",
+          "done": false
+        },
+        {
+          "text": "Рендер через Edge",
+          "done": false
+        },
+        {
+          "text": "Монтаж, музыка, файл для загрузки",
+          "done": false
+        },
+        {
+          "text": "Отправка и загрузка на канал",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-12T16:51:59.276Z",
+      "updated": "2026-12-12T16:51:59.277Z",
+      "started": "2026-12-12T16:51:59.276Z",
+      "completed": null
     }
   ],
   "events": [
@@ -9783,6 +9830,20 @@
       "actor": "claude",
       "msg": "Опубликовано: https://youtube.com/shorts/eFuwuOQIG68",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-12T16:51:59.277Z",
+      "task": 113,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-12T16:51:59.277Z",
+      "task": 113,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
