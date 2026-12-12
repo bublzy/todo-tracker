@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 115,
-  "updated": "2026-12-12T19:47:26.216Z",
+  "updated": "2026-12-12T19:47:29.950Z",
   "tasks": [
     {
       "id": 1,
@@ -4089,7 +4089,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 60,
+      "progress": 80,
       "steps": [
         {
           "text": "Разбор референса",
@@ -4105,7 +4105,7 @@
         },
         {
           "text": "Монтаж, музыка, файл",
-          "done": false
+          "done": true
         },
         {
           "text": "Отправка",
@@ -4114,7 +4114,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-12T19:28:00.879Z",
-      "updated": "2026-12-12T19:47:26.215Z",
+      "updated": "2026-12-12T19:47:29.948Z",
       "started": "2026-12-12T19:28:00.879Z",
       "completed": null
     }
@@ -9999,6 +9999,14 @@
       "actor": "claude",
       "msg": "Графика 8 этапов",
       "progress": 60
+    },
+    {
+      "ts": "2026-12-12T19:47:29.948Z",
+      "task": 114,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Монтаж, музыка, файл",
+      "progress": 80
     }
   ]
 }
