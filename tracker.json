@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 115,
-  "updated": "2026-12-12T19:47:22.555Z",
+  "updated": "2026-12-12T19:47:26.216Z",
   "tasks": [
     {
       "id": 1,
@@ -4089,7 +4089,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 40,
+      "progress": 60,
       "steps": [
         {
           "text": "Разбор референса",
@@ -4101,7 +4101,7 @@
         },
         {
           "text": "Графика 8 этапов",
-          "done": false
+          "done": true
         },
         {
           "text": "Монтаж, музыка, файл",
@@ -4114,7 +4114,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-12T19:28:00.879Z",
-      "updated": "2026-12-12T19:47:22.553Z",
+      "updated": "2026-12-12T19:47:26.215Z",
       "started": "2026-12-12T19:28:00.879Z",
       "completed": null
     }
@@ -9991,6 +9991,14 @@
       "actor": "claude",
       "msg": "Сценарий и озвучка",
       "progress": 40
+    },
+    {
+      "ts": "2026-12-12T19:47:26.215Z",
+      "task": 114,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Графика 8 этапов",
+      "progress": 60
     }
   ]
 }
