@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 115,
-  "updated": "2026-12-12T19:55:14.285Z",
+  "updated": "2026-12-12T19:55:18.242Z",
   "tasks": [
     {
       "id": 1,
@@ -4088,7 +4088,7 @@
         "reels"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -4114,9 +4114,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-12T19:28:00.879Z",
-      "updated": "2026-12-12T19:55:14.284Z",
+      "updated": "2026-12-12T19:55:18.242Z",
       "started": "2026-12-12T19:28:00.879Z",
-      "completed": null
+      "completed": "2026-12-12T19:55:18.240Z"
     }
   ],
   "events": [
@@ -10028,6 +10028,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Отправка",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-12T19:55:18.242Z",
+      "task": 114,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Разбор референса + шортс «Как песок становится процессором» опубликован на «Наука — Сегодня»",
       "progress": 100
     }
   ]
