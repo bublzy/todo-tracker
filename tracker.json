@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 113,
-  "updated": "2026-12-12T15:25:20.265Z",
+  "updated": "2026-12-12T15:25:24.101Z",
   "tasks": [
     {
       "id": 1,
@@ -3995,7 +3995,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 14,
+      "progress": 29,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -4003,7 +4003,7 @@
         },
         {
           "text": "Шейдер: снежок и лужа",
-          "done": false
+          "done": true
         },
         {
           "text": "Анимация клипа snow",
@@ -4028,7 +4028,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-12T15:22:16.916Z",
-      "updated": "2026-12-12T15:25:20.264Z",
+      "updated": "2026-12-12T15:25:24.100Z",
       "started": "2026-12-12T15:22:16.916Z",
       "completed": null
     }
@@ -9720,6 +9720,14 @@
       "actor": "claude",
       "msg": "Сценарий и озвучка",
       "progress": 14
+    },
+    {
+      "ts": "2026-12-12T15:25:24.100Z",
+      "task": 112,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Шейдер: снежок и лужа",
+      "progress": 29
     }
   ]
 }
