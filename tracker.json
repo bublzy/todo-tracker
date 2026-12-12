@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 113,
-  "updated": "2026-12-12T15:22:16.918Z",
+  "updated": "2026-12-12T15:25:20.265Z",
   "tasks": [
     {
       "id": 1,
@@ -3995,11 +3995,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 14,
       "steps": [
         {
           "text": "Сценарий и озвучка",
-          "done": false
+          "done": true
         },
         {
           "text": "Шейдер: снежок и лужа",
@@ -4028,7 +4028,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-12T15:22:16.916Z",
-      "updated": "2026-12-12T15:22:16.918Z",
+      "updated": "2026-12-12T15:25:20.264Z",
       "started": "2026-12-12T15:22:16.916Z",
       "completed": null
     }
@@ -9712,6 +9712,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-12T15:25:20.264Z",
+      "task": 112,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и озвучка",
+      "progress": 14
     }
   ]
 }
