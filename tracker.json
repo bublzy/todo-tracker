@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 112,
-  "updated": "2026-12-11T20:50:00.534Z",
+  "nextId": 113,
+  "updated": "2026-12-12T15:22:16.918Z",
   "tasks": [
     {
       "id": 1,
@@ -3984,6 +3984,53 @@
       "updated": "2026-12-11T20:50:00.534Z",
       "started": "2026-12-11T20:12:57.025Z",
       "completed": "2026-12-11T20:50:00.533Z"
+    },
+    {
+      "id": 112,
+      "title": "Рилс: «Снежок» (30 с)",
+      "description": "Хозяин приносит снежок, коты пытаются его спасти, он тает; похороны; потом снежок побольше",
+      "project": "cat-3d",
+      "tags": [
+        "reels"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и озвучка",
+          "done": false
+        },
+        {
+          "text": "Шейдер: снежок и лужа",
+          "done": false
+        },
+        {
+          "text": "Анимация клипа snow",
+          "done": false
+        },
+        {
+          "text": "Проверка кадров",
+          "done": false
+        },
+        {
+          "text": "Рендер через Edge",
+          "done": false
+        },
+        {
+          "text": "Монтаж, музыка, файл для загрузки",
+          "done": false
+        },
+        {
+          "text": "Отправка и загрузка на канал",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-12T15:22:16.916Z",
+      "updated": "2026-12-12T15:22:16.918Z",
+      "started": "2026-12-12T15:22:16.916Z",
+      "completed": null
     }
   ],
   "events": [
@@ -9651,6 +9698,20 @@
       "actor": "claude",
       "msg": "Опубликовано: https://youtube.com/shorts/6gvGWZafwbQ",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-12T15:22:16.918Z",
+      "task": 112,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-12T15:22:16.918Z",
+      "task": 112,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
