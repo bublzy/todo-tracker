@@ -1,26 +1,36 @@
 {
  "version": 1,
- "updated": "2026-12-11T09:13:56.668Z",
+ "updated": "2026-12-12T02:30:13.008Z",
  "channel": {
   "id": "UC-Q84K0dxrXnFin06qiCadw",
   "title": "Funny Stuff Zone",
   "handle": "@funnystuffzone",
   "thumb": "https://yt3.ggpht.com/2GNYUVKty_D9bnlkRawu8YaN5gs-_s5CSB1S9u8PNSoyGZkcuMbE_5N2OAc9IXSvtxht5bjqtw=s240-c-k-c0x00ffffff-no-rj",
-  "views": 26354,
-  "channelViews": 23930,
-  "subs": 24,
+  "views": 31985,
+  "channelViews": 27225,
+  "subs": 26,
   "hiddenSubs": false,
-  "videos": 22
+  "videos": 23
  },
  "videos": [
+  {
+   "id": "6gvGWZafwbQ",
+   "title": "I bought my cats MORE tangerines. They're not okay. 🍊🍊🍊🐱🐱 #shorts",
+   "published": "2026-12-11T20:49:39Z",
+   "duration": 22,
+   "thumb": "https://i.ytimg.com/vi/6gvGWZafwbQ/mqdefault.jpg",
+   "views": 1179,
+   "likes": 16,
+   "comments": 0
+  },
   {
    "id": "NQJ24Zow2Yk",
    "title": "My cats met a tangerine. It did not go well. 🍊🐱🐱 #shorts",
    "published": "2026-12-10T20:19:25Z",
    "duration": 22,
    "thumb": "https://i.ytimg.com/vi/NQJ24Zow2Yk/mqdefault.jpg",
-   "views": 2310,
-   "likes": 22,
+   "views": 6562,
+   "likes": 34,
    "comments": 0
   },
   {
@@ -29,7 +39,7 @@
    "published": "2026-12-09T22:33:33Z",
    "duration": 22,
    "thumb": "https://i.ytimg.com/vi/wQ9LfB2jsO8/mqdefault.jpg",
-   "views": 1677,
+   "views": 1775,
    "likes": 19,
    "comments": 0
   },
@@ -39,8 +49,8 @@
    "published": "2026-12-08T10:36:17Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/XPjQAT0drjo/mqdefault.jpg",
-   "views": 1245,
-   "likes": 7,
+   "views": 1276,
+   "likes": 8,
    "comments": 1
   },
   {
@@ -49,8 +59,8 @@
    "published": "2026-12-07T17:38:43Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/57Jgw9oC1JQ/mqdefault.jpg",
-   "views": 1294,
-   "likes": 15,
+   "views": 1305,
+   "likes": 16,
    "comments": 0
   },
   {
@@ -59,7 +69,7 @@
    "published": "2026-12-06T20:40:13Z",
    "duration": 25,
    "thumb": "https://i.ytimg.com/vi/NishSw-SEXY/mqdefault.jpg",
-   "views": 1366,
+   "views": 1381,
    "likes": 11,
    "comments": 0
   },
@@ -69,7 +79,7 @@
    "published": "2026-12-06T11:28:48Z",
    "duration": 23,
    "thumb": "https://i.ytimg.com/vi/qd3S3_CDY_c/mqdefault.jpg",
-   "views": 1392,
+   "views": 1402,
    "likes": 10,
    "comments": 0
   },
@@ -79,7 +89,7 @@
    "published": "2026-12-04T21:37:31Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/ezlXwG6e8EY/mqdefault.jpg",
-   "views": 1537,
+   "views": 1542,
    "likes": 8,
    "comments": 0
   },
@@ -89,8 +99,8 @@
    "published": "2026-12-03T21:09:48Z",
    "duration": 24,
    "thumb": "https://i.ytimg.com/vi/70fv_8OvYDY/mqdefault.jpg",
-   "views": 1217,
-   "likes": 4,
+   "views": 1222,
+   "likes": 5,
    "comments": 0
   },
   {
@@ -99,7 +109,7 @@
    "published": "2026-12-03T20:18:56Z",
    "duration": 22,
    "thumb": "https://i.ytimg.com/vi/wND6wbj6mco/mqdefault.jpg",
-   "views": 1210,
+   "views": 1219,
    "likes": 6,
    "comments": 0
   },
@@ -109,7 +119,7 @@
    "published": "2026-11-30T21:35:07Z",
    "duration": 22,
    "thumb": "https://i.ytimg.com/vi/hS5mW7M5BcE/mqdefault.jpg",
-   "views": 1029,
+   "views": 1031,
    "likes": 10,
    "comments": 0
   },
@@ -119,7 +129,7 @@
    "published": "2026-11-29T21:56:32Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/4ChpvL_c7xg/mqdefault.jpg",
-   "views": 1412,
+   "views": 1413,
    "likes": 8,
    "comments": 0
   },
@@ -129,7 +139,7 @@
    "published": "2026-11-29T21:18:09Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/hl6CAmkn8d0/mqdefault.jpg",
-   "views": 1104,
+   "views": 1105,
    "likes": 7,
    "comments": 0
   },
@@ -139,7 +149,7 @@
    "published": "2026-11-28T21:30:14Z",
    "duration": 19,
    "thumb": "https://i.ytimg.com/vi/fjvZl3e1lyU/mqdefault.jpg",
-   "views": 1344,
+   "views": 1345,
    "likes": 13,
    "comments": 0
   },
@@ -149,7 +159,7 @@
    "published": "2026-11-28T19:03:28Z",
    "duration": 16,
    "thumb": "https://i.ytimg.com/vi/EaaN-XyWKqQ/mqdefault.jpg",
-   "views": 1252,
+   "views": 1253,
    "likes": 6,
    "comments": 0
   },
@@ -159,7 +169,7 @@
    "published": "2026-11-27T21:59:11Z",
    "duration": 18,
    "thumb": "https://i.ytimg.com/vi/xty-Tzt_CMY/mqdefault.jpg",
-   "views": 1240,
+   "views": 1241,
    "likes": 10,
    "comments": 1
   },
@@ -169,7 +179,7 @@
    "published": "2026-11-27T20:39:30Z",
    "duration": 25,
    "thumb": "https://i.ytimg.com/vi/kMQzECSr5rg/mqdefault.jpg",
-   "views": 1296,
+   "views": 1297,
    "likes": 16,
    "comments": 0
   },
@@ -179,7 +189,7 @@
    "published": "2026-11-26T16:09:36Z",
    "duration": 27,
    "thumb": "https://i.ytimg.com/vi/qMrqO7zsRZ8/mqdefault.jpg",
-   "views": 1789,
+   "views": 1791,
    "likes": 25,
    "comments": 1
   },
@@ -189,7 +199,7 @@
    "published": "2026-11-23T18:55:13Z",
    "duration": 33,
    "thumb": "https://i.ytimg.com/vi/8giNb4JcRNc/mqdefault.jpg",
-   "views": 100,
+   "views": 102,
    "likes": 2,
    "comments": 0
   },
@@ -199,7 +209,7 @@
    "published": "2026-11-22T22:00:37Z",
    "duration": 31,
    "thumb": "https://i.ytimg.com/vi/D46UP7ZZdqs/mqdefault.jpg",
-   "views": 467,
+   "views": 468,
    "likes": 8,
    "comments": 0
   },
@@ -209,7 +219,7 @@
    "published": "2026-11-21T20:49:46Z",
    "duration": 29,
    "thumb": "https://i.ytimg.com/vi/YMWyYhfkYh8/mqdefault.jpg",
-   "views": 1298,
+   "views": 1299,
    "likes": 24,
    "comments": 1
   },
@@ -219,7 +229,7 @@
    "published": "2026-11-21T19:24:00Z",
    "duration": 34,
    "thumb": "https://i.ytimg.com/vi/iO3abIgk54g/mqdefault.jpg",
-   "views": 587,
+   "views": 588,
    "likes": 8,
    "comments": 0
   },
@@ -229,7 +239,7 @@
    "published": "2026-11-19T20:38:14Z",
    "duration": 31,
    "thumb": "https://i.ytimg.com/vi/iV30FQkMz6Y/mqdefault.jpg",
-   "views": 188,
+   "views": 189,
    "likes": 5,
    "comments": 0
   }
@@ -301,81 +311,6 @@
     "D46UP7ZZdqs": 446,
     "YMWyYhfkYh8": 1287,
     "iO3abIgk54g": 575,
-    "iV30FQkMz6Y": 181
-   }
-  },
-  {
-   "ts": "2026-11-27T07:30:28.853Z",
-   "views": 3864,
-   "channelViews": 3817,
-   "subs": 6,
-   "videos": 6,
-   "v": {
-    "qMrqO7zsRZ8": 1295,
-    "8giNb4JcRNc": 80,
-    "D46UP7ZZdqs": 446,
-    "YMWyYhfkYh8": 1287,
-    "iO3abIgk54g": 575,
-    "iV30FQkMz6Y": 181
-   }
-  },
-  {
-   "ts": "2026-11-27T10:17:11.692Z",
-   "views": 3893,
-   "channelViews": 3817,
-   "subs": 6,
-   "videos": 6,
-   "v": {
-    "qMrqO7zsRZ8": 1324,
-    "8giNb4JcRNc": 80,
-    "D46UP7ZZdqs": 446,
-    "YMWyYhfkYh8": 1287,
-    "iO3abIgk54g": 575,
-    "iV30FQkMz6Y": 181
-   }
-  },
-  {
-   "ts": "2026-11-27T13:27:10.069Z",
-   "views": 3935,
-   "channelViews": 3817,
-   "subs": 6,
-   "videos": 6,
-   "v": {
-    "qMrqO7zsRZ8": 1363,
-    "8giNb4JcRNc": 80,
-    "D46UP7ZZdqs": 449,
-    "YMWyYhfkYh8": 1287,
-    "iO3abIgk54g": 575,
-    "iV30FQkMz6Y": 181
-   }
-  },
-  {
-   "ts": "2026-11-27T16:13:56.432Z",
-   "views": 3975,
-   "channelViews": 3817,
-   "subs": 6,
-   "videos": 6,
-   "v": {
-    "qMrqO7zsRZ8": 1401,
-    "8giNb4JcRNc": 80,
-    "D46UP7ZZdqs": 449,
-    "YMWyYhfkYh8": 1287,
-    "iO3abIgk54g": 577,
-    "iV30FQkMz6Y": 181
-   }
-  },
-  {
-   "ts": "2026-11-27T19:07:39.137Z",
-   "views": 4023,
-   "channelViews": 3898,
-   "subs": 6,
-   "videos": 6,
-   "v": {
-    "qMrqO7zsRZ8": 1446,
-    "8giNb4JcRNc": 80,
-    "D46UP7ZZdqs": 451,
-    "YMWyYhfkYh8": 1287,
-    "iO3abIgk54g": 578,
     "iV30FQkMz6Y": 181
    }
   },
@@ -2039,6 +1974,38 @@
     "YMWyYhfkYh8": 1298,
     "iO3abIgk54g": 587,
     "iV30FQkMz6Y": 188
+   }
+  },
+  {
+   "ts": "2026-12-12T02:30:13.008Z",
+   "views": 31985,
+   "channelViews": 27225,
+   "subs": 26,
+   "videos": 23,
+   "v": {
+    "6gvGWZafwbQ": 1179,
+    "NQJ24Zow2Yk": 6562,
+    "wQ9LfB2jsO8": 1775,
+    "XPjQAT0drjo": 1276,
+    "57Jgw9oC1JQ": 1305,
+    "NishSw-SEXY": 1381,
+    "qd3S3_CDY_c": 1402,
+    "ezlXwG6e8EY": 1542,
+    "70fv_8OvYDY": 1222,
+    "wND6wbj6mco": 1219,
+    "hS5mW7M5BcE": 1031,
+    "4ChpvL_c7xg": 1413,
+    "hl6CAmkn8d0": 1105,
+    "fjvZl3e1lyU": 1345,
+    "EaaN-XyWKqQ": 1253,
+    "xty-Tzt_CMY": 1241,
+    "kMQzECSr5rg": 1297,
+    "qMrqO7zsRZ8": 1791,
+    "8giNb4JcRNc": 102,
+    "D46UP7ZZdqs": 468,
+    "YMWyYhfkYh8": 1299,
+    "iO3abIgk54g": 588,
+    "iV30FQkMz6Y": 189
    }
   }
  ]
