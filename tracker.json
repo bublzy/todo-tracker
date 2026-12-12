@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 115,
-  "updated": "2026-12-12T19:47:18.636Z",
+  "updated": "2026-12-12T19:47:22.555Z",
   "tasks": [
     {
       "id": 1,
@@ -4089,7 +4089,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 20,
+      "progress": 40,
       "steps": [
         {
           "text": "Разбор референса",
@@ -4097,7 +4097,7 @@
         },
         {
           "text": "Сценарий и озвучка",
-          "done": false
+          "done": true
         },
         {
           "text": "Графика 8 этапов",
@@ -4114,7 +4114,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-12T19:28:00.879Z",
-      "updated": "2026-12-12T19:47:18.635Z",
+      "updated": "2026-12-12T19:47:22.553Z",
       "started": "2026-12-12T19:28:00.879Z",
       "completed": null
     }
@@ -9983,6 +9983,14 @@
       "actor": "claude",
       "msg": "Разбор референса",
       "progress": 20
+    },
+    {
+      "ts": "2026-12-12T19:47:22.553Z",
+      "task": 114,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и озвучка",
+      "progress": 40
     }
   ]
 }
