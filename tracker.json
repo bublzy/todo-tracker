@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 113,
-  "updated": "2026-12-12T15:25:27.918Z",
+  "updated": "2026-12-12T15:27:59.916Z",
   "tasks": [
     {
       "id": 1,
@@ -3995,7 +3995,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 43,
+      "progress": 57,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -4011,7 +4011,7 @@
         },
         {
           "text": "Проверка кадров",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер через Edge",
@@ -4028,7 +4028,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-12T15:22:16.916Z",
-      "updated": "2026-12-12T15:25:27.917Z",
+      "updated": "2026-12-12T15:27:59.915Z",
       "started": "2026-12-12T15:22:16.916Z",
       "completed": null
     }
@@ -9736,6 +9736,14 @@
       "actor": "claude",
       "msg": "Анимация клипа snow",
       "progress": 43
+    },
+    {
+      "ts": "2026-12-12T15:27:59.915Z",
+      "task": 112,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Проверка кадров",
+      "progress": 57
     }
   ]
 }
