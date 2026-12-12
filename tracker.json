@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 115,
-  "updated": "2026-12-12T19:47:33.773Z",
+  "updated": "2026-12-12T19:47:37.505Z",
   "tasks": [
     {
       "id": 1,
@@ -4088,7 +4088,7 @@
         "reels"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 80,
       "steps": [
         {
@@ -4114,7 +4114,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-12T19:28:00.879Z",
-      "updated": "2026-12-12T19:47:33.772Z",
+      "updated": "2026-12-12T19:47:37.503Z",
       "started": "2026-12-12T19:28:00.879Z",
       "completed": null
     }
@@ -10014,6 +10014,13 @@
       "type": "note",
       "actor": "claude",
       "msg": "Ролик и разбор отправлены; публикация на «Наука — Сегодня» — только по ответу пользователя"
+    },
+    {
+      "ts": "2026-12-12T19:47:37.503Z",
+      "task": 114,
+      "type": "blocked",
+      "actor": "claude",
+      "progress": 80
     }
   ]
 }
