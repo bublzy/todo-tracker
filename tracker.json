@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 113,
-  "updated": "2026-12-12T15:44:25.065Z",
+  "updated": "2026-12-12T15:44:28.767Z",
   "tasks": [
     {
       "id": 1,
@@ -3994,7 +3994,7 @@
         "reels"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 86,
       "steps": [
         {
@@ -4028,7 +4028,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-12T15:22:16.916Z",
-      "updated": "2026-12-12T15:44:25.063Z",
+      "updated": "2026-12-12T15:44:28.765Z",
       "started": "2026-12-12T15:22:16.916Z",
       "completed": null
     }
@@ -9759,6 +9759,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Монтаж, музыка, файл для загрузки",
+      "progress": 86
+    },
+    {
+      "ts": "2026-12-12T15:44:28.765Z",
+      "task": 112,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду подтверждения на загрузку",
       "progress": 86
     }
   ]
