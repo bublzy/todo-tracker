@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 117,
-  "updated": "2026-12-13T17:36:12.677Z",
+  "updated": "2026-12-13T17:36:16.480Z",
   "tasks": [
     {
       "id": 1,
@@ -4167,7 +4167,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 33,
+      "progress": 50,
       "steps": [
         {
           "text": "Реплики и озвучка",
@@ -4179,7 +4179,7 @@
         },
         {
           "text": "Анимация и камеры",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер",
@@ -4196,7 +4196,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-13T17:23:42.000Z",
-      "updated": "2026-12-13T17:36:12.673Z",
+      "updated": "2026-12-13T17:36:16.479Z",
       "started": "2026-12-13T17:23:42.000Z",
       "completed": null
     }
@@ -10232,6 +10232,14 @@
       "actor": "claude",
       "msg": "Реквизит — галстуки, портфели, диван",
       "progress": 33
+    },
+    {
+      "ts": "2026-12-13T17:36:16.479Z",
+      "task": 116,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Анимация и камеры — клип work, 64 с",
+      "progress": 50
     }
   ]
 }
