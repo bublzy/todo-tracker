@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 117,
-  "updated": "2026-12-13T20:36:30.186Z",
+  "updated": "2026-12-13T20:36:34.015Z",
   "tasks": [
     {
       "id": 1,
@@ -4166,7 +4166,7 @@
         "reels"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -4200,9 +4200,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-13T17:23:42.000Z",
-      "updated": "2026-12-13T20:36:30.185Z",
+      "updated": "2026-12-13T20:36:34.015Z",
       "started": "2026-12-13T17:23:42.000Z",
-      "completed": null
+      "completed": "2026-12-13T20:36:34.014Z"
     }
   ],
   "events": [
@@ -10315,6 +10315,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Отправка",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-13T20:36:34.015Z",
+      "task": 116,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликовано на Funny Stuff Zone: youtube.com/shorts/5CU-kxnUx3g (1:04)",
       "progress": 100
     }
   ]
