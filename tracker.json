@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 117,
-  "updated": "2026-12-13T20:34:11.560Z",
+  "updated": "2026-12-13T20:36:30.186Z",
   "tasks": [
     {
       "id": 1,
@@ -4167,7 +4167,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 86,
+      "progress": 100,
       "steps": [
         {
           "text": "Реплики и озвучка",
@@ -4191,7 +4191,7 @@
         },
         {
           "text": "Отправка",
-          "done": false
+          "done": true
         },
         {
           "text": "Правки: галстуки, портфели, концовка без голоса",
@@ -4200,7 +4200,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-13T17:23:42.000Z",
-      "updated": "2026-12-13T20:34:11.559Z",
+      "updated": "2026-12-13T20:36:30.185Z",
       "started": "2026-12-13T17:23:42.000Z",
       "completed": null
     }
@@ -10308,6 +10308,14 @@
       "actor": "claude",
       "msg": "Загрузка на Funny Stuff Zone",
       "progress": 86
+    },
+    {
+      "ts": "2026-12-13T20:36:30.185Z",
+      "task": 116,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Отправка",
+      "progress": 100
     }
   ]
 }
