@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 116,
-  "updated": "2026-12-13T15:18:29.100Z",
+  "updated": "2026-12-13T15:18:32.673Z",
   "tasks": [
     {
       "id": 1,
@@ -4128,7 +4128,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 40,
+      "progress": 60,
       "steps": [
         {
           "text": "Сценарий",
@@ -4140,7 +4140,7 @@
         },
         {
           "text": "Графика",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер и звук",
@@ -4153,7 +4153,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-13T14:17:00.479Z",
-      "updated": "2026-12-13T15:18:29.098Z",
+      "updated": "2026-12-13T15:18:32.672Z",
       "started": "2026-12-13T14:17:00.479Z",
       "completed": null
     }
@@ -10106,6 +10106,14 @@
       "actor": "claude",
       "msg": "Озвучка",
       "progress": 40
+    },
+    {
+      "ts": "2026-12-13T15:18:32.672Z",
+      "task": 115,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Графика",
+      "progress": 60
     }
   ]
 }
