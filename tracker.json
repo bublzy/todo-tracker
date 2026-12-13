@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 116,
-  "updated": "2026-12-13T16:46:29.416Z",
+  "nextId": 117,
+  "updated": "2026-12-13T17:23:42.001Z",
   "tasks": [
     {
       "id": 1,
@@ -4156,6 +4156,49 @@
       "updated": "2026-12-13T16:46:29.416Z",
       "started": "2026-12-13T14:17:00.479Z",
       "completed": "2026-12-13T16:46:29.414Z"
+    },
+    {
+      "id": 116,
+      "title": "Котики: Cats Went to Work (~65 с)",
+      "description": "3D-рилс для Funny Stuff Zone: коты ушли на работу, вечером предъявляют хозяину",
+      "project": "cat-3d",
+      "tags": [
+        "reels"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Реплики и озвучка",
+          "done": false
+        },
+        {
+          "text": "Реквизит",
+          "done": false
+        },
+        {
+          "text": "Анимация и камеры",
+          "done": false
+        },
+        {
+          "text": "Рендер",
+          "done": false
+        },
+        {
+          "text": "Монтаж и звук",
+          "done": false
+        },
+        {
+          "text": "Отправка",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-13T17:23:42.000Z",
+      "updated": "2026-12-13T17:23:42.001Z",
+      "started": "2026-12-13T17:23:42.000Z",
+      "completed": null
     }
   ],
   "events": [
@@ -10159,6 +10202,20 @@
       "actor": "claude",
       "msg": "Опубликовано: youtube.com/shorts/1Cl7bDr4AZA",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-13T17:23:42.001Z",
+      "task": 116,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-13T17:23:42.001Z",
+      "task": 116,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
