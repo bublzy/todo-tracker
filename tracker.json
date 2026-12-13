@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 117,
-  "updated": "2026-12-13T17:36:08.504Z",
+  "updated": "2026-12-13T17:36:12.677Z",
   "tasks": [
     {
       "id": 1,
@@ -4167,7 +4167,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 17,
+      "progress": 33,
       "steps": [
         {
           "text": "Реплики и озвучка",
@@ -4175,7 +4175,7 @@
         },
         {
           "text": "Реквизит",
-          "done": false
+          "done": true
         },
         {
           "text": "Анимация и камеры",
@@ -4196,7 +4196,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-13T17:23:42.000Z",
-      "updated": "2026-12-13T17:36:08.502Z",
+      "updated": "2026-12-13T17:36:12.673Z",
       "started": "2026-12-13T17:23:42.000Z",
       "completed": null
     }
@@ -10224,6 +10224,14 @@
       "actor": "claude",
       "msg": "Реплики и озвучка — Brian/Ana, обход сбоев edge-tts",
       "progress": 17
+    },
+    {
+      "ts": "2026-12-13T17:36:12.673Z",
+      "task": 116,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Реквизит — галстуки, портфели, диван",
+      "progress": 33
     }
   ]
 }
