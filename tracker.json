@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 117,
-  "updated": "2026-12-13T20:12:20.323Z",
+  "updated": "2026-12-13T20:12:25.255Z",
   "tasks": [
     {
       "id": 1,
@@ -4166,7 +4166,7 @@
         "reels"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 86,
       "steps": [
         {
@@ -4200,7 +4200,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-13T17:23:42.000Z",
-      "updated": "2026-12-13T20:12:20.321Z",
+      "updated": "2026-12-13T20:12:25.254Z",
       "started": "2026-12-13T17:23:42.000Z",
       "completed": null
     }
@@ -10291,6 +10291,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Правки: галстуки, портфели, концовка без голоса — галстуки с воротником, портфели в зубах/падают, концовка без голоса",
+      "progress": 86
+    },
+    {
+      "ts": "2026-12-13T20:12:25.254Z",
+      "task": 116,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду решения о загрузке на Funny Stuff Zone (v2)",
       "progress": 86
     }
   ]
