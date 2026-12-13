@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 116,
-  "updated": "2026-12-13T15:18:40.309Z",
+  "updated": "2026-12-13T15:18:44.157Z",
   "tasks": [
     {
       "id": 1,
@@ -4127,7 +4127,7 @@
         "reels"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 80,
       "steps": [
         {
@@ -4153,7 +4153,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-13T14:17:00.479Z",
-      "updated": "2026-12-13T15:18:40.308Z",
+      "updated": "2026-12-13T15:18:44.156Z",
       "started": "2026-12-13T14:17:00.479Z",
       "completed": null
     }
@@ -10129,6 +10129,13 @@
       "type": "note",
       "actor": "claude",
       "msg": "Ролик отправлен; публикация только по ответу пользователя"
+    },
+    {
+      "ts": "2026-12-13T15:18:44.156Z",
+      "task": 115,
+      "type": "blocked",
+      "actor": "claude",
+      "progress": 80
     }
   ]
 }
