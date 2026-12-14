@@ -1,25 +1,35 @@
 {
  "version": 1,
- "updated": "2026-12-13T07:33:11.880Z",
+ "updated": "2026-12-14T00:53:12.103Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Наука — Сегодня",
   "handle": "@nauka_segodnya",
   "thumb": "https://yt3.ggpht.com/MmES2ASsEcXsLTQuDSViNJcd49it6v0j2kMBZAyvlfRE8BfeD0TLo6Ot8AlqkP_fJadxqEPu=s240-c-k-c0x00ffffff-no-rj",
-  "views": 1372,
-  "channelViews": 1011,
-  "subs": 1,
+  "views": 2604,
+  "channelViews": 1408,
+  "subs": 2,
   "hiddenSubs": false,
-  "videos": 3
+  "videos": 4
  },
  "videos": [
+  {
+   "id": "1Cl7bDr4AZA",
+   "title": "Как камень становится банкой газировки #shorts",
+   "published": "2026-12-13T16:46:08Z",
+   "duration": 101,
+   "thumb": "https://i.ytimg.com/vi/1Cl7bDr4AZA/mqdefault.jpg",
+   "views": 1183,
+   "likes": 11,
+   "comments": 0
+  },
   {
    "id": "swZW4oqivxE",
    "title": "Как песок становится процессором #shorts",
    "published": "2026-12-12T19:54:54Z",
    "duration": 79,
    "thumb": "https://i.ytimg.com/vi/swZW4oqivxE/mqdefault.jpg",
-   "views": 1210,
+   "views": 1259,
    "likes": 27,
    "comments": 1
   },
@@ -163,61 +173,6 @@
    "v": {
     "O0FypmBZ7E4": 16,
     "udKb8RWEOgM": 142
-   }
-  },
-  {
-   "ts": "2026-11-29T07:24:05.725Z",
-   "views": 158,
-   "channelViews": 156,
-   "subs": 1,
-   "videos": 2,
-   "v": {
-    "O0FypmBZ7E4": 16,
-    "udKb8RWEOgM": 142
-   }
-  },
-  {
-   "ts": "2026-11-29T09:59:56.299Z",
-   "views": 158,
-   "channelViews": 158,
-   "subs": 1,
-   "videos": 2,
-   "v": {
-    "O0FypmBZ7E4": 16,
-    "udKb8RWEOgM": 142
-   }
-  },
-  {
-   "ts": "2026-11-29T13:10:09.192Z",
-   "views": 158,
-   "channelViews": 158,
-   "subs": 1,
-   "videos": 2,
-   "v": {
-    "O0FypmBZ7E4": 16,
-    "udKb8RWEOgM": 142
-   }
-  },
-  {
-   "ts": "2026-11-29T15:55:29.478Z",
-   "views": 159,
-   "channelViews": 158,
-   "subs": 1,
-   "videos": 2,
-   "v": {
-    "O0FypmBZ7E4": 16,
-    "udKb8RWEOgM": 143
-   }
-  },
-  {
-   "ts": "2026-11-29T19:02:23.182Z",
-   "views": 159,
-   "channelViews": 158,
-   "subs": 1,
-   "videos": 2,
-   "v": {
-    "O0FypmBZ7E4": 16,
-    "udKb8RWEOgM": 143
    }
   },
   {
@@ -888,6 +843,19 @@
    "videos": 3,
    "v": {
     "swZW4oqivxE": 1210,
+    "O0FypmBZ7E4": 16,
+    "udKb8RWEOgM": 146
+   }
+  },
+  {
+   "ts": "2026-12-14T00:53:12.103Z",
+   "views": 2604,
+   "channelViews": 1408,
+   "subs": 2,
+   "videos": 4,
+   "v": {
+    "1Cl7bDr4AZA": 1183,
+    "swZW4oqivxE": 1259,
     "O0FypmBZ7E4": 16,
     "udKb8RWEOgM": 146
    }
