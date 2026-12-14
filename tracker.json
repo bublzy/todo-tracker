@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 118,
-  "updated": "2026-12-14T19:13:20.713Z",
+  "updated": "2026-12-14T19:16:52.838Z",
   "tasks": [
     {
       "id": 1,
@@ -4212,7 +4212,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 80,
+      "progress": 100,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -4232,12 +4232,12 @@
         },
         {
           "text": "Публикация",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-14T18:39:07.119Z",
-      "updated": "2026-12-14T19:13:20.711Z",
+      "updated": "2026-12-14T19:16:52.836Z",
       "started": "2026-12-14T18:39:07.119Z",
       "completed": null
     }
@@ -10423,6 +10423,14 @@
       "actor": "claude",
       "msg": "Загрузка на «Наука — Сегодня»",
       "progress": 80
+    },
+    {
+      "ts": "2026-12-14T19:16:52.836Z",
+      "task": 117,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Публикация",
+      "progress": 100
     }
   ]
 }
