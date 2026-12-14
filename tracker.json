@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 118,
-  "updated": "2026-12-14T19:16:56.754Z",
+  "nextId": 119,
+  "updated": "2026-12-14T19:28:19.202Z",
   "tasks": [
     {
       "id": 1,
@@ -4240,6 +4240,43 @@
       "updated": "2026-12-14T19:16:56.754Z",
       "started": "2026-12-14T18:39:07.119Z",
       "completed": "2026-12-14T19:16:56.753Z"
+    },
+    {
+      "id": 118,
+      "title": "Котики: Dear Santa (~60 с)",
+      "description": "Коты диктуют письмо Санте (отсылки к старым роликам), ночью коробка, утром спят в ней",
+      "project": "cat-3d",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Реплики и озвучка",
+          "done": false
+        },
+        {
+          "text": "Анимация и камеры",
+          "done": false
+        },
+        {
+          "text": "Рендер",
+          "done": false
+        },
+        {
+          "text": "Монтаж и звук",
+          "done": false
+        },
+        {
+          "text": "Отправка",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-14T19:28:19.200Z",
+      "updated": "2026-12-14T19:28:19.202Z",
+      "started": "2026-12-14T19:28:19.200Z",
+      "completed": null
     }
   ],
   "events": [
@@ -10439,6 +10476,20 @@
       "actor": "claude",
       "msg": "Опубликовано на «Наука — Сегодня»: youtube.com/shorts/NIMKbOUHFgI (1:49)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-14T19:28:19.202Z",
+      "task": 118,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-14T19:28:19.202Z",
+      "task": 118,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
