@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 119,
-  "updated": "2026-12-14T20:16:38.208Z",
+  "updated": "2026-12-14T20:20:07.541Z",
   "tasks": [
     {
       "id": 1,
@@ -4249,7 +4249,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 80,
+      "progress": 100,
       "steps": [
         {
           "text": "Реплики и озвучка",
@@ -4269,12 +4269,12 @@
         },
         {
           "text": "Отправка",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-14T19:28:19.200Z",
-      "updated": "2026-12-14T20:16:38.206Z",
+      "updated": "2026-12-14T20:20:07.540Z",
       "started": "2026-12-14T19:28:19.200Z",
       "completed": null
     }
@@ -10545,6 +10545,14 @@
       "actor": "claude",
       "msg": "Загрузка на Funny Stuff Zone",
       "progress": 80
+    },
+    {
+      "ts": "2026-12-14T20:20:07.540Z",
+      "task": 118,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Отправка",
+      "progress": 100
     }
   ]
 }
