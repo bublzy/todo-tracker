@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 118,
-  "updated": "2026-12-14T19:08:50.641Z",
+  "updated": "2026-12-14T19:08:54.358Z",
   "tasks": [
     {
       "id": 1,
@@ -4211,7 +4211,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 80,
       "steps": [
         {
@@ -4237,7 +4237,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-14T18:39:07.119Z",
-      "updated": "2026-12-14T19:08:50.640Z",
+      "updated": "2026-12-14T19:08:54.357Z",
       "started": "2026-12-14T18:39:07.119Z",
       "completed": null
     }
@@ -10406,6 +10406,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Отправка — 1:49, 9.4 МБ, −16 LUFS",
+      "progress": 80
+    },
+    {
+      "ts": "2026-12-14T19:08:54.357Z",
+      "task": 117,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду решения о загрузке на «Наука — Сегодня»",
       "progress": 80
     }
   ]
