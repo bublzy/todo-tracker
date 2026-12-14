@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 119,
-  "updated": "2026-12-14T19:42:45.470Z",
+  "updated": "2026-12-14T19:56:46.118Z",
   "tasks": [
     {
       "id": 1,
@@ -4249,7 +4249,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 20,
+      "progress": 40,
       "steps": [
         {
           "text": "Реплики и озвучка",
@@ -4257,7 +4257,7 @@
         },
         {
           "text": "Анимация и камеры",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер",
@@ -4274,7 +4274,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-14T19:28:19.200Z",
-      "updated": "2026-12-14T19:42:45.468Z",
+      "updated": "2026-12-14T19:56:46.117Z",
       "started": "2026-12-14T19:28:19.200Z",
       "completed": null
     }
@@ -10505,6 +10505,14 @@
       "type": "note",
       "actor": "claude",
       "msg": "Озвучка и анимация готовы, идёт рендер 3D (31.6 с)"
+    },
+    {
+      "ts": "2026-12-14T19:56:46.117Z",
+      "task": 118,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Анимация и камеры",
+      "progress": 40
     }
   ]
 }
