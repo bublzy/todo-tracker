@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 119,
-  "updated": "2026-12-14T20:20:07.541Z",
+  "updated": "2026-12-14T20:20:12.953Z",
   "tasks": [
     {
       "id": 1,
@@ -4248,7 +4248,7 @@
       "project": "cat-3d",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -4274,9 +4274,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-14T19:28:19.200Z",
-      "updated": "2026-12-14T20:20:07.540Z",
+      "updated": "2026-12-14T20:20:12.953Z",
       "started": "2026-12-14T19:28:19.200Z",
-      "completed": null
+      "completed": "2026-12-14T20:20:12.951Z"
     }
   ],
   "events": [
@@ -10552,6 +10552,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Отправка",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-14T20:20:12.953Z",
+      "task": 118,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликовано на Funny Stuff Zone: youtube.com/shorts/H_pxoMEH8D4 (32 с)",
       "progress": 100
     }
   ]
