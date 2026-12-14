@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 119,
-  "updated": "2026-12-14T19:28:19.202Z",
+  "updated": "2026-12-14T19:31:40.312Z",
   "tasks": [
     {
       "id": 1,
@@ -4249,11 +4249,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Реплики и озвучка",
-          "done": false
+          "done": true
         },
         {
           "text": "Анимация и камеры",
@@ -4274,7 +4274,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-14T19:28:19.200Z",
-      "updated": "2026-12-14T19:28:19.202Z",
+      "updated": "2026-12-14T19:31:40.311Z",
       "started": "2026-12-14T19:28:19.200Z",
       "completed": null
     }
@@ -10490,6 +10490,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-14T19:31:40.311Z",
+      "task": 118,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Реплики и озвучка",
+      "progress": 20
     }
   ]
 }
