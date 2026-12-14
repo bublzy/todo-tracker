@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 117,
-  "updated": "2026-12-13T20:36:34.015Z",
+  "nextId": 118,
+  "updated": "2026-12-14T18:39:07.120Z",
   "tasks": [
     {
       "id": 1,
@@ -4203,6 +4203,43 @@
       "updated": "2026-12-13T20:36:34.015Z",
       "started": "2026-12-13T17:23:42.000Z",
       "completed": "2026-12-13T20:36:34.014Z"
+    },
+    {
+      "id": 117,
+      "title": "Наука: Как воздух становится хлебом",
+      "description": "Short «Как X становится Y»: процесс Габера–Боша",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и озвучка",
+          "done": false
+        },
+        {
+          "text": "Сцены этапов",
+          "done": false
+        },
+        {
+          "text": "Сборка и звук",
+          "done": false
+        },
+        {
+          "text": "Отправка",
+          "done": false
+        },
+        {
+          "text": "Публикация",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-14T18:39:07.119Z",
+      "updated": "2026-12-14T18:39:07.120Z",
+      "started": "2026-12-14T18:39:07.119Z",
+      "completed": null
     }
   ],
   "events": [
@@ -10324,6 +10361,20 @@
       "actor": "claude",
       "msg": "Опубликовано на Funny Stuff Zone: youtube.com/shorts/5CU-kxnUx3g (1:04)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-14T18:39:07.120Z",
+      "task": 117,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-14T18:39:07.120Z",
+      "task": 117,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
