@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 120,
-  "updated": "2026-12-15T21:00:25.986Z",
+  "nextId": 121,
+  "updated": "2026-12-15T21:00:29.968Z",
   "tasks": [
     {
       "id": 1,
@@ -4314,6 +4314,43 @@
       "updated": "2026-12-15T21:00:25.986Z",
       "started": "2026-12-15T20:06:56.220Z",
       "completed": "2026-12-15T21:00:25.984Z"
+    },
+    {
+      "id": 120,
+      "title": "Котики: Шеф-критики (~55 с)",
+      "description": "Хозяин готовит праздничный ужин, коты-жюри с табличками; сосиска 10/10. Больше смен кадра, длиннее",
+      "project": "cat-3d",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Реплики и озвучка",
+          "done": false
+        },
+        {
+          "text": "Анимация и камеры",
+          "done": false
+        },
+        {
+          "text": "Рендер",
+          "done": false
+        },
+        {
+          "text": "Монтаж и звук",
+          "done": false
+        },
+        {
+          "text": "Отправка",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-15T21:00:29.967Z",
+      "updated": "2026-12-15T21:00:29.968Z",
+      "started": "2026-12-15T21:00:29.967Z",
+      "completed": null
     }
   ],
   "events": [
@@ -10676,6 +10713,20 @@
       "actor": "claude",
       "msg": "Опубликовано на «Наука — Сегодня»: youtube.com/shorts/NTTxBq9iUZM (1:51)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-15T21:00:29.968Z",
+      "task": 120,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-15T21:00:29.968Z",
+      "task": 120,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
