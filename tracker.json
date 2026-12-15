@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 121,
-  "updated": "2026-12-15T21:34:38.241Z",
+  "updated": "2026-12-15T21:34:42.220Z",
   "tasks": [
     {
       "id": 1,
@@ -4322,7 +4322,7 @@
       "project": "cat-3d",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 80,
       "steps": [
         {
@@ -4348,7 +4348,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-15T21:00:29.967Z",
-      "updated": "2026-12-15T21:34:38.240Z",
+      "updated": "2026-12-15T21:34:42.219Z",
       "started": "2026-12-15T21:00:29.967Z",
       "completed": null
     }
@@ -10758,6 +10758,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Монтаж и звук",
+      "progress": 80
+    },
+    {
+      "ts": "2026-12-15T21:34:42.219Z",
+      "task": 120,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду решения о загрузке на Funny Stuff Zone",
       "progress": 80
     }
   ]
