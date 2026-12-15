@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 121,
-  "updated": "2026-12-15T21:37:13.113Z",
+  "updated": "2026-12-15T21:37:16.864Z",
   "tasks": [
     {
       "id": 1,
@@ -4322,7 +4322,7 @@
       "project": "cat-3d",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -4348,9 +4348,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-15T21:00:29.967Z",
-      "updated": "2026-12-15T21:37:13.112Z",
+      "updated": "2026-12-15T21:37:16.864Z",
       "started": "2026-12-15T21:00:29.967Z",
-      "completed": null
+      "completed": "2026-12-15T21:37:16.862Z"
     }
   ],
   "events": [
@@ -10781,6 +10781,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Отправка",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-15T21:37:16.864Z",
+      "task": 120,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликовано на Funny Stuff Zone: 51 с, ~33 смены кадра, 4 блюда, таблички оценок, 10/10 за сосиску",
       "progress": 100
     }
   ]
