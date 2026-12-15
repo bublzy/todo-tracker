@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 121,
-  "updated": "2026-12-15T21:09:57.349Z",
+  "updated": "2026-12-15T21:34:34.054Z",
   "tasks": [
     {
       "id": 1,
@@ -4323,7 +4323,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 40,
+      "progress": 60,
       "steps": [
         {
           "text": "Реплики и озвучка",
@@ -4335,7 +4335,7 @@
         },
         {
           "text": "Рендер",
-          "done": false
+          "done": true
         },
         {
           "text": "Монтаж и звук",
@@ -4348,7 +4348,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-15T21:00:29.967Z",
-      "updated": "2026-12-15T21:09:57.348Z",
+      "updated": "2026-12-15T21:34:34.052Z",
       "started": "2026-12-15T21:00:29.967Z",
       "completed": null
     }
@@ -10743,6 +10743,14 @@
       "actor": "claude",
       "msg": "Анимация и камеры",
       "progress": 40
+    },
+    {
+      "ts": "2026-12-15T21:34:34.052Z",
+      "task": 120,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер",
+      "progress": 60
     }
   ]
 }
