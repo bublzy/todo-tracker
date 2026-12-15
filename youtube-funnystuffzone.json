@@ -1,26 +1,36 @@
 {
  "version": 1,
- "updated": "2026-12-14T19:09:22.555Z",
+ "updated": "2026-12-15T15:25:03.187Z",
  "channel": {
   "id": "UC-Q84K0dxrXnFin06qiCadw",
   "title": "Funny Stuff Zone",
   "handle": "@funnystuffzone",
   "thumb": "https://yt3.ggpht.com/2GNYUVKty_D9bnlkRawu8YaN5gs-_s5CSB1S9u8PNSoyGZkcuMbE_5N2OAc9IXSvtxht5bjqtw=s240-c-k-c0x00ffffff-no-rj",
-  "views": 37694,
-  "channelViews": 37316,
+  "views": 39038,
+  "channelViews": 37775,
   "subs": 31,
   "hiddenSubs": false,
-  "videos": 26
+  "videos": 27
  },
  "videos": [
+  {
+   "id": "H_pxoMEH8D4",
+   "title": "My cats wrote a letter to Santa. Santa delivered. 🎅📦🐱🐱 #shorts",
+   "published": "2026-12-14T20:19:36Z",
+   "duration": 32,
+   "thumb": "https://i.ytimg.com/vi/H_pxoMEH8D4/mqdefault.jpg",
+   "views": 1042,
+   "likes": 12,
+   "comments": 0
+  },
   {
    "id": "5CU-kxnUx3g",
    "title": "My cats got jobs. Now they're judging me. 💼🐱🐱 #shorts",
    "published": "2026-12-13T20:36:21Z",
    "duration": 65,
    "thumb": "https://i.ytimg.com/vi/5CU-kxnUx3g/mqdefault.jpg",
-   "views": 1024,
-   "likes": 18,
+   "views": 1152,
+   "likes": 19,
    "comments": 0
   },
   {
@@ -29,8 +39,8 @@
    "published": "2026-12-12T19:09:51Z",
    "duration": 62,
    "thumb": "https://i.ytimg.com/vi/rty1ZSbz44o/mqdefault.jpg",
-   "views": 1309,
-   "likes": 18,
+   "views": 1325,
+   "likes": 20,
    "comments": 0
   },
   {
@@ -39,7 +49,7 @@
    "published": "2026-12-12T16:22:12Z",
    "duration": 31,
    "thumb": "https://i.ytimg.com/vi/eFuwuOQIG68/mqdefault.jpg",
-   "views": 2468,
+   "views": 2490,
    "likes": 15,
    "comments": 0
   },
@@ -49,8 +59,8 @@
    "published": "2026-12-11T20:49:39Z",
    "duration": 22,
    "thumb": "https://i.ytimg.com/vi/6gvGWZafwbQ/mqdefault.jpg",
-   "views": 1541,
-   "likes": 18,
+   "views": 1589,
+   "likes": 19,
    "comments": 0
   },
   {
@@ -59,7 +69,7 @@
    "published": "2026-12-10T20:19:25Z",
    "duration": 22,
    "thumb": "https://i.ytimg.com/vi/NQJ24Zow2Yk/mqdefault.jpg",
-   "views": 6791,
+   "views": 6798,
    "likes": 35,
    "comments": 0
   },
@@ -69,8 +79,8 @@
    "published": "2026-12-09T22:33:33Z",
    "duration": 22,
    "thumb": "https://i.ytimg.com/vi/wQ9LfB2jsO8/mqdefault.jpg",
-   "views": 1836,
-   "likes": 21,
+   "views": 1842,
+   "likes": 22,
    "comments": 0
   },
   {
@@ -79,7 +89,7 @@
    "published": "2026-12-08T10:36:17Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/XPjQAT0drjo/mqdefault.jpg",
-   "views": 1310,
+   "views": 1316,
    "likes": 8,
    "comments": 1
   },
@@ -89,7 +99,7 @@
    "published": "2026-12-07T17:38:43Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/57Jgw9oC1JQ/mqdefault.jpg",
-   "views": 1331,
+   "views": 1336,
    "likes": 16,
    "comments": 0
   },
@@ -99,7 +109,7 @@
    "published": "2026-12-06T20:40:13Z",
    "duration": 25,
    "thumb": "https://i.ytimg.com/vi/NishSw-SEXY/mqdefault.jpg",
-   "views": 1400,
+   "views": 1403,
    "likes": 11,
    "comments": 0
   },
@@ -109,8 +119,8 @@
    "published": "2026-12-06T11:28:48Z",
    "duration": 23,
    "thumb": "https://i.ytimg.com/vi/qd3S3_CDY_c/mqdefault.jpg",
-   "views": 1414,
-   "likes": 10,
+   "views": 1417,
+   "likes": 11,
    "comments": 0
   },
   {
@@ -119,7 +129,7 @@
    "published": "2026-12-04T21:37:31Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/ezlXwG6e8EY/mqdefault.jpg",
-   "views": 1562,
+   "views": 1565,
    "likes": 8,
    "comments": 0
   },
@@ -129,7 +139,7 @@
    "published": "2026-12-03T21:09:48Z",
    "duration": 24,
    "thumb": "https://i.ytimg.com/vi/70fv_8OvYDY/mqdefault.jpg",
-   "views": 1246,
+   "views": 1251,
    "likes": 5,
    "comments": 0
   },
@@ -139,7 +149,7 @@
    "published": "2026-12-03T20:18:56Z",
    "duration": 22,
    "thumb": "https://i.ytimg.com/vi/wND6wbj6mco/mqdefault.jpg",
-   "views": 1237,
+   "views": 1241,
    "likes": 6,
    "comments": 0
   },
@@ -149,7 +159,7 @@
    "published": "2026-11-30T21:35:07Z",
    "duration": 22,
    "thumb": "https://i.ytimg.com/vi/hS5mW7M5BcE/mqdefault.jpg",
-   "views": 1048,
+   "views": 1057,
    "likes": 10,
    "comments": 0
   },
@@ -159,7 +169,7 @@
    "published": "2026-11-29T21:56:32Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/4ChpvL_c7xg/mqdefault.jpg",
-   "views": 1429,
+   "views": 1436,
    "likes": 8,
    "comments": 0
   },
@@ -169,7 +179,7 @@
    "published": "2026-11-29T21:18:09Z",
    "duration": 21,
    "thumb": "https://i.ytimg.com/vi/hl6CAmkn8d0/mqdefault.jpg",
-   "views": 1115,
+   "views": 1117,
    "likes": 7,
    "comments": 0
   },
@@ -179,8 +189,8 @@
    "published": "2026-11-28T21:30:14Z",
    "duration": 19,
    "thumb": "https://i.ytimg.com/vi/fjvZl3e1lyU/mqdefault.jpg",
-   "views": 1353,
-   "likes": 13,
+   "views": 1356,
+   "likes": 14,
    "comments": 0
   },
   {
@@ -189,7 +199,7 @@
    "published": "2026-11-28T19:03:28Z",
    "duration": 16,
    "thumb": "https://i.ytimg.com/vi/EaaN-XyWKqQ/mqdefault.jpg",
-   "views": 1264,
+   "views": 1267,
    "likes": 6,
    "comments": 0
   },
@@ -199,7 +209,7 @@
    "published": "2026-11-27T21:59:11Z",
    "duration": 18,
    "thumb": "https://i.ytimg.com/vi/xty-Tzt_CMY/mqdefault.jpg",
-   "views": 1254,
+   "views": 1257,
    "likes": 10,
    "comments": 1
   },
@@ -209,7 +219,7 @@
    "published": "2026-11-27T20:39:30Z",
    "duration": 25,
    "thumb": "https://i.ytimg.com/vi/kMQzECSr5rg/mqdefault.jpg",
-   "views": 1303,
+   "views": 1308,
    "likes": 17,
    "comments": 0
   },
@@ -219,7 +229,7 @@
    "published": "2026-11-26T16:09:36Z",
    "duration": 27,
    "thumb": "https://i.ytimg.com/vi/qMrqO7zsRZ8/mqdefault.jpg",
-   "views": 1800,
+   "views": 1803,
    "likes": 25,
    "comments": 1
   },
@@ -229,7 +239,7 @@
    "published": "2026-11-23T18:55:13Z",
    "duration": 33,
    "thumb": "https://i.ytimg.com/vi/8giNb4JcRNc/mqdefault.jpg",
-   "views": 105,
+   "views": 107,
    "likes": 2,
    "comments": 0
   },
@@ -239,7 +249,7 @@
    "published": "2026-11-22T22:00:37Z",
    "duration": 31,
    "thumb": "https://i.ytimg.com/vi/D46UP7ZZdqs/mqdefault.jpg",
-   "views": 469,
+   "views": 472,
    "likes": 8,
    "comments": 0
   },
@@ -249,7 +259,7 @@
    "published": "2026-11-21T20:49:46Z",
    "duration": 29,
    "thumb": "https://i.ytimg.com/vi/YMWyYhfkYh8/mqdefault.jpg",
-   "views": 1300,
+   "views": 1303,
    "likes": 24,
    "comments": 1
   },
@@ -259,7 +269,7 @@
    "published": "2026-11-21T19:24:00Z",
    "duration": 34,
    "thumb": "https://i.ytimg.com/vi/iO3abIgk54g/mqdefault.jpg",
-   "views": 591,
+   "views": 593,
    "likes": 8,
    "comments": 0
   },
@@ -269,7 +279,7 @@
    "published": "2026-11-19T20:38:14Z",
    "duration": 31,
    "thumb": "https://i.ytimg.com/vi/iV30FQkMz6Y/mqdefault.jpg",
-   "views": 194,
+   "views": 195,
    "likes": 5,
    "comments": 0
   }
@@ -402,48 +412,6 @@
    }
   },
   {
-   "ts": "2026-11-30T16:14:59.713Z",
-   "views": 11402,
-   "channelViews": 9010,
-   "subs": 10,
-   "videos": 12,
-   "v": {
-    "4ChpvL_c7xg": 1251,
-    "hl6CAmkn8d0": 752,
-    "fjvZl3e1lyU": 1333,
-    "EaaN-XyWKqQ": 1241,
-    "xty-Tzt_CMY": 1214,
-    "kMQzECSr5rg": 1249,
-    "qMrqO7zsRZ8": 1760,
-    "8giNb4JcRNc": 85,
-    "D46UP7ZZdqs": 458,
-    "YMWyYhfkYh8": 1293,
-    "iO3abIgk54g": 582,
-    "iV30FQkMz6Y": 184
-   }
-  },
-  {
-   "ts": "2026-11-30T19:16:27.550Z",
-   "views": 11515,
-   "channelViews": 9010,
-   "subs": 10,
-   "videos": 12,
-   "v": {
-    "4ChpvL_c7xg": 1269,
-    "hl6CAmkn8d0": 847,
-    "fjvZl3e1lyU": 1331,
-    "EaaN-XyWKqQ": 1239,
-    "xty-Tzt_CMY": 1214,
-    "kMQzECSr5rg": 1249,
-    "qMrqO7zsRZ8": 1764,
-    "8giNb4JcRNc": 85,
-    "D46UP7ZZdqs": 458,
-    "YMWyYhfkYh8": 1293,
-    "iO3abIgk54g": 582,
-    "iV30FQkMz6Y": 184
-   }
-  },
-  {
    "ts": "2026-11-30T22:09:20.566Z",
    "views": 11582,
    "channelViews": 11051,
@@ -460,94 +428,6 @@
     "qMrqO7zsRZ8": 1769,
     "8giNb4JcRNc": 85,
     "D46UP7ZZdqs": 458,
-    "YMWyYhfkYh8": 1293,
-    "iO3abIgk54g": 582,
-    "iV30FQkMz6Y": 184
-   }
-  },
-  {
-   "ts": "2026-12-01T01:56:23.646Z",
-   "views": 11893,
-   "channelViews": 11051,
-   "subs": 10,
-   "videos": 13,
-   "v": {
-    "hS5mW7M5BcE": 311,
-    "4ChpvL_c7xg": 1290,
-    "hl6CAmkn8d0": 884,
-    "fjvZl3e1lyU": 1331,
-    "EaaN-XyWKqQ": 1240,
-    "xty-Tzt_CMY": 1215,
-    "kMQzECSr5rg": 1251,
-    "qMrqO7zsRZ8": 1769,
-    "8giNb4JcRNc": 85,
-    "D46UP7ZZdqs": 458,
-    "YMWyYhfkYh8": 1293,
-    "iO3abIgk54g": 582,
-    "iV30FQkMz6Y": 184
-   }
-  },
-  {
-   "ts": "2026-12-01T05:13:09.643Z",
-   "views": 11936,
-   "channelViews": 11051,
-   "subs": 11,
-   "videos": 13,
-   "v": {
-    "hS5mW7M5BcE": 313,
-    "4ChpvL_c7xg": 1302,
-    "hl6CAmkn8d0": 906,
-    "fjvZl3e1lyU": 1332,
-    "EaaN-XyWKqQ": 1240,
-    "xty-Tzt_CMY": 1214,
-    "kMQzECSr5rg": 1258,
-    "qMrqO7zsRZ8": 1769,
-    "8giNb4JcRNc": 85,
-    "D46UP7ZZdqs": 458,
-    "YMWyYhfkYh8": 1293,
-    "iO3abIgk54g": 582,
-    "iV30FQkMz6Y": 184
-   }
-  },
-  {
-   "ts": "2026-12-01T08:35:28.326Z",
-   "views": 11971,
-   "channelViews": 11563,
-   "subs": 12,
-   "videos": 13,
-   "v": {
-    "hS5mW7M5BcE": 314,
-    "4ChpvL_c7xg": 1317,
-    "hl6CAmkn8d0": 925,
-    "fjvZl3e1lyU": 1332,
-    "EaaN-XyWKqQ": 1240,
-    "xty-Tzt_CMY": 1214,
-    "kMQzECSr5rg": 1258,
-    "qMrqO7zsRZ8": 1769,
-    "8giNb4JcRNc": 85,
-    "D46UP7ZZdqs": 458,
-    "YMWyYhfkYh8": 1293,
-    "iO3abIgk54g": 582,
-    "iV30FQkMz6Y": 184
-   }
-  },
-  {
-   "ts": "2026-12-01T11:24:04.846Z",
-   "views": 12033,
-   "channelViews": 11563,
-   "subs": 12,
-   "videos": 13,
-   "v": {
-    "hS5mW7M5BcE": 315,
-    "4ChpvL_c7xg": 1323,
-    "hl6CAmkn8d0": 974,
-    "fjvZl3e1lyU": 1332,
-    "EaaN-XyWKqQ": 1240,
-    "xty-Tzt_CMY": 1219,
-    "kMQzECSr5rg": 1258,
-    "qMrqO7zsRZ8": 1769,
-    "8giNb4JcRNc": 85,
-    "D46UP7ZZdqs": 459,
     "YMWyYhfkYh8": 1293,
     "iO3abIgk54g": 582,
     "iV30FQkMz6Y": 184
@@ -1816,6 +1696,42 @@
     "YMWyYhfkYh8": 1300,
     "iO3abIgk54g": 591,
     "iV30FQkMz6Y": 194
+   }
+  },
+  {
+   "ts": "2026-12-15T15:25:03.187Z",
+   "views": 39038,
+   "channelViews": 37775,
+   "subs": 31,
+   "videos": 27,
+   "v": {
+    "H_pxoMEH8D4": 1042,
+    "5CU-kxnUx3g": 1152,
+    "rty1ZSbz44o": 1325,
+    "eFuwuOQIG68": 2490,
+    "6gvGWZafwbQ": 1589,
+    "NQJ24Zow2Yk": 6798,
+    "wQ9LfB2jsO8": 1842,
+    "XPjQAT0drjo": 1316,
+    "57Jgw9oC1JQ": 1336,
+    "NishSw-SEXY": 1403,
+    "qd3S3_CDY_c": 1417,
+    "ezlXwG6e8EY": 1565,
+    "70fv_8OvYDY": 1251,
+    "wND6wbj6mco": 1241,
+    "hS5mW7M5BcE": 1057,
+    "4ChpvL_c7xg": 1436,
+    "hl6CAmkn8d0": 1117,
+    "fjvZl3e1lyU": 1356,
+    "EaaN-XyWKqQ": 1267,
+    "xty-Tzt_CMY": 1257,
+    "kMQzECSr5rg": 1308,
+    "qMrqO7zsRZ8": 1803,
+    "8giNb4JcRNc": 107,
+    "D46UP7ZZdqs": 472,
+    "YMWyYhfkYh8": 1303,
+    "iO3abIgk54g": 593,
+    "iV30FQkMz6Y": 195
    }
   }
  ]
