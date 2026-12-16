@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 122,
-  "updated": "2026-12-16T19:27:34.390Z",
+  "updated": "2026-12-16T19:31:40.859Z",
   "tasks": [
     {
       "id": 1,
@@ -4359,7 +4359,7 @@
       "project": "sand-to-phone",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 80,
       "steps": [
         {
@@ -4385,7 +4385,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-16T19:04:52.217Z",
-      "updated": "2026-12-16T19:27:34.389Z",
+      "updated": "2026-12-16T19:31:40.858Z",
       "started": "2026-12-16T19:04:52.217Z",
       "completed": null
     }
@@ -10880,6 +10880,13 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "Жду решения о загрузке на Наука — Сегодня",
+      "progress": 80
+    },
+    {
+      "ts": "2026-12-16T19:31:40.858Z",
+      "task": 121,
+      "type": "started",
+      "actor": "claude",
       "progress": 80
     }
   ]
