@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 122,
-  "updated": "2026-12-16T19:31:48.788Z",
+  "nextId": 123,
+  "updated": "2026-12-16T19:36:29.172Z",
   "tasks": [
     {
       "id": 1,
@@ -4388,6 +4388,43 @@
       "updated": "2026-12-16T19:31:48.788Z",
       "started": "2026-12-16T19:04:52.217Z",
       "completed": "2026-12-16T19:31:48.786Z"
+    },
+    {
+      "id": 122,
+      "title": "Котики: Видеозвонок маме",
+      "description": "",
+      "project": "cat-3d",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Реплики и озвучка",
+          "done": false
+        },
+        {
+          "text": "Анимация и камеры",
+          "done": false
+        },
+        {
+          "text": "Рендер",
+          "done": false
+        },
+        {
+          "text": "Монтаж и звук",
+          "done": false
+        },
+        {
+          "text": "Отправка",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-16T19:36:29.170Z",
+      "updated": "2026-12-16T19:36:29.172Z",
+      "started": "2026-12-16T19:36:29.170Z",
+      "completed": null
     }
   ],
   "events": [
@@ -10904,6 +10941,20 @@
       "actor": "claude",
       "msg": "Опубликовано на «Наука — Сегодня»: 1:47, 8 этапов от карьера до барабанной перепонки",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-16T19:36:29.172Z",
+      "task": 122,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-16T19:36:29.172Z",
+      "task": 122,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
