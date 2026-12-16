@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 122,
-  "updated": "2026-12-16T19:04:52.221Z",
+  "updated": "2026-12-16T19:27:18.523Z",
   "tasks": [
     {
       "id": 1,
@@ -4360,11 +4360,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Сценарий и озвучка",
-          "done": false
+          "done": true
         },
         {
           "text": "Этапы",
@@ -4385,7 +4385,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-16T19:04:52.217Z",
-      "updated": "2026-12-16T19:04:52.221Z",
+      "updated": "2026-12-16T19:27:18.521Z",
       "started": "2026-12-16T19:04:52.217Z",
       "completed": null
     }
@@ -10841,6 +10841,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-16T19:27:18.521Z",
+      "task": 121,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и озвучка",
+      "progress": 20
     }
   ]
 }
