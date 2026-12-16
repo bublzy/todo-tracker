@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 123,
-  "updated": "2026-12-16T20:54:10.439Z",
+  "updated": "2026-12-16T20:54:14.450Z",
   "tasks": [
     {
       "id": 1,
@@ -4396,7 +4396,7 @@
       "project": "cat-3d",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -4422,9 +4422,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-16T19:36:29.170Z",
-      "updated": "2026-12-16T20:54:10.437Z",
+      "updated": "2026-12-16T20:54:14.450Z",
       "started": "2026-12-16T19:36:29.170Z",
-      "completed": null
+      "completed": "2026-12-16T20:54:14.448Z"
     }
   ],
   "events": [
@@ -11024,6 +11024,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Отправка",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-16T20:54:14.450Z",
+      "task": 122,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликовано на Funny Stuff Zone: 49,5 с, ролик в виде видеозвонка; котов развели в кадре",
       "progress": 100
     }
   ]
