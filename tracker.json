@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 121,
-  "updated": "2026-12-15T21:37:16.864Z",
+  "nextId": 122,
+  "updated": "2026-12-16T19:04:52.221Z",
   "tasks": [
     {
       "id": 1,
@@ -4351,6 +4351,43 @@
       "updated": "2026-12-15T21:37:16.864Z",
       "started": "2026-12-15T21:00:29.967Z",
       "completed": "2026-12-15T21:37:16.862Z"
+    },
+    {
+      "id": 121,
+      "title": "Наука: Как руда становится звуком в наушниках",
+      "description": "",
+      "project": "sand-to-phone",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и озвучка",
+          "done": false
+        },
+        {
+          "text": "Этапы",
+          "done": false
+        },
+        {
+          "text": "HUD и звук",
+          "done": false
+        },
+        {
+          "text": "Сборка",
+          "done": false
+        },
+        {
+          "text": "Отправка",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-16T19:04:52.217Z",
+      "updated": "2026-12-16T19:04:52.221Z",
+      "started": "2026-12-16T19:04:52.217Z",
+      "completed": null
     }
   ],
   "events": [
@@ -10790,6 +10827,20 @@
       "actor": "claude",
       "msg": "Опубликовано на Funny Stuff Zone: 51 с, ~33 смены кадра, 4 блюда, таблички оценок, 10/10 за сосиску",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-16T19:04:52.221Z",
+      "task": 121,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-16T19:04:52.221Z",
+      "task": 121,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
