@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 122,
-  "updated": "2026-12-16T19:31:44.982Z",
+  "updated": "2026-12-16T19:31:48.788Z",
   "tasks": [
     {
       "id": 1,
@@ -4359,7 +4359,7 @@
       "project": "sand-to-phone",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -4385,9 +4385,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-16T19:04:52.217Z",
-      "updated": "2026-12-16T19:31:44.980Z",
+      "updated": "2026-12-16T19:31:48.788Z",
       "started": "2026-12-16T19:04:52.217Z",
-      "completed": null
+      "completed": "2026-12-16T19:31:48.786Z"
     }
   ],
   "events": [
@@ -10895,6 +10895,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Отправка",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-16T19:31:48.788Z",
+      "task": 121,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликовано на «Наука — Сегодня»: 1:47, 8 этапов от карьера до барабанной перепонки",
       "progress": 100
     }
   ]
