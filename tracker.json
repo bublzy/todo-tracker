@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 123,
-  "updated": "2026-12-16T20:54:06.617Z",
+  "updated": "2026-12-16T20:54:10.439Z",
   "tasks": [
     {
       "id": 1,
@@ -4397,7 +4397,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 80,
+      "progress": 100,
       "steps": [
         {
           "text": "Реплики и озвучка",
@@ -4417,12 +4417,12 @@
         },
         {
           "text": "Отправка",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-16T19:36:29.170Z",
-      "updated": "2026-12-16T20:54:06.616Z",
+      "updated": "2026-12-16T20:54:10.437Z",
       "started": "2026-12-16T19:36:29.170Z",
       "completed": null
     }
@@ -11017,6 +11017,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 80
+    },
+    {
+      "ts": "2026-12-16T20:54:10.437Z",
+      "task": 122,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Отправка",
+      "progress": 100
     }
   ]
 }
