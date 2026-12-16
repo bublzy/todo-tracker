@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 123,
-  "updated": "2026-12-16T20:22:15.739Z",
+  "updated": "2026-12-16T20:35:30.172Z",
   "tasks": [
     {
       "id": 1,
@@ -4396,7 +4396,7 @@
       "project": "cat-3d",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 80,
       "steps": [
         {
@@ -4422,7 +4422,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-16T19:36:29.170Z",
-      "updated": "2026-12-16T20:22:15.738Z",
+      "updated": "2026-12-16T20:35:30.171Z",
       "started": "2026-12-16T19:36:29.170Z",
       "completed": null
     }
@@ -11001,6 +11001,14 @@
       "task": 122,
       "type": "started",
       "actor": "claude",
+      "progress": 80
+    },
+    {
+      "ts": "2026-12-16T20:35:30.171Z",
+      "task": 122,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Котов развели; жду решения о загрузке",
       "progress": 80
     }
   ]
