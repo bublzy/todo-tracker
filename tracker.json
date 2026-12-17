@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 124,
-  "updated": "2026-12-17T17:31:52.767Z",
+  "updated": "2026-12-17T17:34:04.203Z",
   "tasks": [
     {
       "id": 1,
@@ -4433,8 +4433,8 @@
       "project": "shrink",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
-      "progress": 83,
+      "status": "doing",
+      "progress": 100,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -4458,12 +4458,12 @@
         },
         {
           "text": "Отправка",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-17T17:10:37.944Z",
-      "updated": "2026-12-17T17:31:52.766Z",
+      "updated": "2026-12-17T17:34:04.201Z",
       "started": "2026-12-17T17:10:37.944Z",
       "completed": null
     }
@@ -11136,6 +11136,14 @@
       "actor": "claude",
       "msg": "Жду решения о загрузке на Наука — Сегодня",
       "progress": 83
+    },
+    {
+      "ts": "2026-12-17T17:34:04.201Z",
+      "task": 123,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Отправка",
+      "progress": 100
     }
   ]
 }
