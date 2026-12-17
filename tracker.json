@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 125,
-  "updated": "2026-12-17T18:22:34.933Z",
+  "updated": "2026-12-17T18:22:38.693Z",
   "tasks": [
     {
       "id": 1,
@@ -4475,7 +4475,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 43,
+      "progress": 57,
       "steps": [
         {
           "text": "Сценарий",
@@ -4491,7 +4491,7 @@
         },
         {
           "text": "Анимация и камеры",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер",
@@ -4508,7 +4508,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-17T18:04:16.968Z",
-      "updated": "2026-12-17T18:22:34.931Z",
+      "updated": "2026-12-17T18:22:38.692Z",
       "started": "2026-12-17T18:04:16.968Z",
       "completed": null
     }
@@ -11235,6 +11235,14 @@
       "actor": "claude",
       "msg": "Домик в шейдере",
       "progress": 43
+    },
+    {
+      "ts": "2026-12-17T18:22:38.692Z",
+      "task": 124,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Анимация и камеры",
+      "progress": 57
     }
   ]
 }
