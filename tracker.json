@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 126,
-  "updated": "2026-12-17T19:55:56.846Z",
+  "nextId": 127,
+  "updated": "2026-12-17T20:02:01.274Z",
   "tasks": [
     {
       "id": 1,
@@ -4548,6 +4548,47 @@
       "updated": "2026-12-17T19:55:56.846Z",
       "started": "2026-12-17T18:47:17.717Z",
       "completed": "2026-12-17T19:55:56.845Z"
+    },
+    {
+      "id": 126,
+      "title": "3D-тест: база на полюсе (Blender)",
+      "description": "",
+      "project": "north-pole-3d",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Blender и GPU",
+          "done": false
+        },
+        {
+          "text": "Сцена",
+          "done": false
+        },
+        {
+          "text": "Анимация и камеры",
+          "done": false
+        },
+        {
+          "text": "Пробные кадры",
+          "done": false
+        },
+        {
+          "text": "Рендер и звук",
+          "done": false
+        },
+        {
+          "text": "Отправка",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-17T20:02:01.272Z",
+      "updated": "2026-12-17T20:02:01.274Z",
+      "started": "2026-12-17T20:02:01.272Z",
+      "completed": null
     }
   ],
   "events": [
@@ -11427,6 +11468,20 @@
       "actor": "claude",
       "msg": "Опубликовано на «Наука — Сегодня»: youtube.com/shorts/N3a-_tpbg0E (2:00, 8 этапов, 38 смен кадра)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-17T20:02:01.274Z",
+      "task": 126,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-17T20:02:01.274Z",
+      "task": 126,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
