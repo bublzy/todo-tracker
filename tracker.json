@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 123,
-  "updated": "2026-12-16T20:54:14.450Z",
+  "nextId": 124,
+  "updated": "2026-12-17T17:10:37.946Z",
   "tasks": [
     {
       "id": 1,
@@ -4425,6 +4425,47 @@
       "updated": "2026-12-16T20:54:14.450Z",
       "started": "2026-12-16T19:36:29.170Z",
       "completed": "2026-12-16T20:54:14.448Z"
+    },
+    {
+      "id": 123,
+      "title": "Наука: Уменьшаемся до кварка",
+      "description": "",
+      "project": "shrink",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и озвучка",
+          "done": false
+        },
+        {
+          "text": "Зум-переходы",
+          "done": false
+        },
+        {
+          "text": "Сцены",
+          "done": false
+        },
+        {
+          "text": "HUD и звук",
+          "done": false
+        },
+        {
+          "text": "Сборка",
+          "done": false
+        },
+        {
+          "text": "Отправка",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-17T17:10:37.944Z",
+      "updated": "2026-12-17T17:10:37.946Z",
+      "started": "2026-12-17T17:10:37.944Z",
+      "completed": null
     }
   ],
   "events": [
@@ -11033,6 +11074,20 @@
       "actor": "claude",
       "msg": "Опубликовано на Funny Stuff Zone: 49,5 с, ролик в виде видеозвонка; котов развели в кадре",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-17T17:10:37.946Z",
+      "task": 123,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-17T17:10:37.946Z",
+      "task": 123,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
