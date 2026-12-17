@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 124,
-  "updated": "2026-12-17T17:34:04.203Z",
+  "updated": "2026-12-17T17:34:08.017Z",
   "tasks": [
     {
       "id": 1,
@@ -4433,7 +4433,7 @@
       "project": "shrink",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -4463,9 +4463,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-17T17:10:37.944Z",
-      "updated": "2026-12-17T17:34:04.201Z",
+      "updated": "2026-12-17T17:34:08.017Z",
       "started": "2026-12-17T17:10:37.944Z",
-      "completed": null
+      "completed": "2026-12-17T17:34:08.015Z"
     }
   ],
   "events": [
@@ -11143,6 +11143,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Отправка",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-17T17:34:08.017Z",
+      "task": 123,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликовано на Наука — Сегодня: youtube.com/shorts/D6aQmsFkQMs (1:48, зум ладонь → протон)",
       "progress": 100
     }
   ]
