@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 126,
-  "updated": "2026-12-17T18:48:41.355Z",
+  "updated": "2026-12-17T19:03:12.286Z",
   "tasks": [
     {
       "id": 1,
@@ -4520,11 +4520,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Сценарий и озвучка",
-          "done": false
+          "done": true
         },
         {
           "text": "База и этапы",
@@ -4545,7 +4545,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-17T18:47:17.717Z",
-      "updated": "2026-12-17T18:47:17.718Z",
+      "updated": "2026-12-17T19:03:12.285Z",
       "started": "2026-12-17T18:47:17.717Z",
       "completed": null
     }
@@ -11356,6 +11356,14 @@
       "actor": "claude",
       "msg": "Опубликовано на Funny Stuff Zone: youtube.com/shorts/ALlpbqKhWY8 (46 с, домик из 6 апгрейдов)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-17T19:03:12.285Z",
+      "task": 125,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и озвучка",
+      "progress": 20
     }
   ]
 }
