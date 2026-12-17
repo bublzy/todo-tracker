@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 126,
-  "updated": "2026-12-17T19:28:22.734Z",
+  "updated": "2026-12-17T19:28:26.812Z",
   "tasks": [
     {
       "id": 1,
@@ -4520,7 +4520,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 40,
+      "progress": 60,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -4532,7 +4532,7 @@
         },
         {
           "text": "HUD и звук",
-          "done": false
+          "done": true
         },
         {
           "text": "Сборка",
@@ -4545,7 +4545,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-17T18:47:17.717Z",
-      "updated": "2026-12-17T19:28:22.732Z",
+      "updated": "2026-12-17T19:28:26.810Z",
       "started": "2026-12-17T18:47:17.717Z",
       "completed": null
     }
@@ -11380,6 +11380,14 @@
       "actor": "claude",
       "msg": "База и этапы",
       "progress": 40
+    },
+    {
+      "ts": "2026-12-17T19:28:26.810Z",
+      "task": 125,
+      "type": "step",
+      "actor": "claude",
+      "msg": "HUD и звук",
+      "progress": 60
     }
   ]
 }
