@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 127,
-  "updated": "2026-12-17T20:32:46.620Z",
+  "updated": "2026-12-17T20:32:50.541Z",
   "tasks": [
     {
       "id": 1,
@@ -4556,7 +4556,7 @@
       "project": "north-pole-3d",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 100,
       "steps": [
         {
@@ -4586,7 +4586,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-17T20:02:01.272Z",
-      "updated": "2026-12-17T20:32:46.618Z",
+      "updated": "2026-12-17T20:32:50.538Z",
       "started": "2026-12-17T20:02:01.272Z",
       "completed": null
     }
@@ -11529,6 +11529,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Отправка",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-17T20:32:50.538Z",
+      "task": 126,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Тест отправлен, жду отзыв по виду",
       "progress": 100
     }
   ]
