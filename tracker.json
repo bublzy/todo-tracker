@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 124,
-  "updated": "2026-12-17T17:31:48.783Z",
+  "updated": "2026-12-17T17:31:52.767Z",
   "tasks": [
     {
       "id": 1,
@@ -4433,7 +4433,7 @@
       "project": "shrink",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 83,
       "steps": [
         {
@@ -4463,7 +4463,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-17T17:10:37.944Z",
-      "updated": "2026-12-17T17:31:48.781Z",
+      "updated": "2026-12-17T17:31:52.766Z",
       "started": "2026-12-17T17:10:37.944Z",
       "completed": null
     }
@@ -11127,6 +11127,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Сборка",
+      "progress": 83
+    },
+    {
+      "ts": "2026-12-17T17:31:52.766Z",
+      "task": 123,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду решения о загрузке на Наука — Сегодня",
       "progress": 83
     }
   ]
