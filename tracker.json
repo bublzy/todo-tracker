@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 126,
-  "updated": "2026-12-17T19:54:09.449Z",
+  "updated": "2026-12-17T19:55:56.846Z",
   "tasks": [
     {
       "id": 1,
@@ -4519,7 +4519,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -4545,9 +4545,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-17T18:47:17.717Z",
-      "updated": "2026-12-17T19:54:09.447Z",
+      "updated": "2026-12-17T19:55:56.846Z",
       "started": "2026-12-17T18:47:17.717Z",
-      "completed": null
+      "completed": "2026-12-17T19:55:56.845Z"
     }
   ],
   "events": [
@@ -11418,6 +11418,14 @@
       "task": 125,
       "type": "started",
       "actor": "claude",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-17T19:55:56.846Z",
+      "task": 125,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликовано на «Наука — Сегодня»: youtube.com/shorts/N3a-_tpbg0E (2:00, 8 этапов, 38 смен кадра)",
       "progress": 100
     }
   ]
