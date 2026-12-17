@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 124,
-  "updated": "2026-12-17T17:30:02.237Z",
+  "updated": "2026-12-17T17:30:23.743Z",
   "tasks": [
     {
       "id": 1,
@@ -4434,7 +4434,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 17,
+      "progress": 33,
       "steps": [
         {
           "text": "Сценарий и озвучка",
@@ -4442,7 +4442,7 @@
         },
         {
           "text": "Зум-переходы",
-          "done": false
+          "done": true
         },
         {
           "text": "Сцены",
@@ -4463,7 +4463,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-17T17:10:37.944Z",
-      "updated": "2026-12-17T17:30:02.232Z",
+      "updated": "2026-12-17T17:30:23.738Z",
       "started": "2026-12-17T17:10:37.944Z",
       "completed": null
     }
@@ -11096,6 +11096,14 @@
       "actor": "claude",
       "msg": "Сценарий и озвучка",
       "progress": 17
+    },
+    {
+      "ts": "2026-12-17T17:30:23.738Z",
+      "task": 123,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Зум-переходы",
+      "progress": 33
     }
   ]
 }
