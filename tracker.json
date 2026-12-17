@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 127,
-  "updated": "2026-12-17T20:12:28.779Z",
+  "updated": "2026-12-17T20:32:42.463Z",
   "tasks": [
     {
       "id": 1,
@@ -4557,7 +4557,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 67,
+      "progress": 83,
       "steps": [
         {
           "text": "Blender и GPU",
@@ -4577,7 +4577,7 @@
         },
         {
           "text": "Рендер и звук",
-          "done": false
+          "done": true
         },
         {
           "text": "Отправка",
@@ -4586,7 +4586,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-17T20:02:01.272Z",
-      "updated": "2026-12-17T20:12:28.778Z",
+      "updated": "2026-12-17T20:32:42.462Z",
       "started": "2026-12-17T20:02:01.272Z",
       "completed": null
     }
@@ -11514,6 +11514,14 @@
       "actor": "claude",
       "msg": "Пробные кадры",
       "progress": 67
+    },
+    {
+      "ts": "2026-12-17T20:32:42.462Z",
+      "task": 126,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер и звук",
+      "progress": 83
     }
   ]
 }
