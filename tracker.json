@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 125,
-  "updated": "2026-12-17T18:22:38.693Z",
+  "updated": "2026-12-17T18:41:23.454Z",
   "tasks": [
     {
       "id": 1,
@@ -4475,7 +4475,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 57,
+      "progress": 71,
       "steps": [
         {
           "text": "Сценарий",
@@ -4495,7 +4495,7 @@
         },
         {
           "text": "Рендер",
-          "done": false
+          "done": true
         },
         {
           "text": "Сборка",
@@ -4508,7 +4508,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-17T18:04:16.968Z",
-      "updated": "2026-12-17T18:22:38.692Z",
+      "updated": "2026-12-17T18:41:23.451Z",
       "started": "2026-12-17T18:04:16.968Z",
       "completed": null
     }
@@ -11243,6 +11243,14 @@
       "actor": "claude",
       "msg": "Анимация и камеры",
       "progress": 57
+    },
+    {
+      "ts": "2026-12-17T18:41:23.451Z",
+      "task": 124,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер",
+      "progress": 71
     }
   ]
 }
