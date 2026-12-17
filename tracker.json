@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 127,
-  "updated": "2026-12-17T20:02:01.274Z",
+  "updated": "2026-12-17T20:07:58.474Z",
   "tasks": [
     {
       "id": 1,
@@ -4557,11 +4557,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Blender и GPU",
-          "done": false
+          "done": true
         },
         {
           "text": "Сцена",
@@ -4586,7 +4586,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-17T20:02:01.272Z",
-      "updated": "2026-12-17T20:02:01.274Z",
+      "updated": "2026-12-17T20:07:58.472Z",
       "started": "2026-12-17T20:02:01.272Z",
       "completed": null
     }
@@ -11482,6 +11482,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-17T20:07:58.472Z",
+      "task": 126,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Blender и GPU",
+      "progress": 17
     }
   ]
 }
