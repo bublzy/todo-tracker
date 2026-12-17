@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 124,
-  "updated": "2026-12-17T17:34:08.017Z",
+  "nextId": 125,
+  "updated": "2026-12-17T18:04:16.969Z",
   "tasks": [
     {
       "id": 1,
@@ -4466,6 +4466,51 @@
       "updated": "2026-12-17T17:34:08.017Z",
       "started": "2026-12-17T17:10:37.944Z",
       "completed": "2026-12-17T17:34:08.015Z"
+    },
+    {
+      "id": 124,
+      "title": "Котики: I built my cats a winter house",
+      "description": "",
+      "project": "shrink",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий",
+          "done": false
+        },
+        {
+          "text": "Озвучка",
+          "done": false
+        },
+        {
+          "text": "Домик в шейдере",
+          "done": false
+        },
+        {
+          "text": "Анимация и камеры",
+          "done": false
+        },
+        {
+          "text": "Рендер",
+          "done": false
+        },
+        {
+          "text": "Сборка",
+          "done": false
+        },
+        {
+          "text": "Отправка",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-17T18:04:16.968Z",
+      "updated": "2026-12-17T18:04:16.969Z",
+      "started": "2026-12-17T18:04:16.968Z",
+      "completed": null
     }
   ],
   "events": [
@@ -11152,6 +11197,20 @@
       "actor": "claude",
       "msg": "Опубликовано на Наука — Сегодня: youtube.com/shorts/D6aQmsFkQMs (1:48, зум ладонь → протон)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-17T18:04:16.969Z",
+      "task": 124,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-17T18:04:16.969Z",
+      "task": 124,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
