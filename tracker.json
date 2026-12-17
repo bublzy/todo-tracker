@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 126,
-  "updated": "2026-12-17T18:47:17.718Z",
+  "updated": "2026-12-17T18:47:28.004Z",
   "tasks": [
     {
       "id": 1,
@@ -4474,7 +4474,7 @@
       "project": "shrink",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 86,
       "steps": [
         {
@@ -4508,7 +4508,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-17T18:04:16.968Z",
-      "updated": "2026-12-17T18:45:31.045Z",
+      "updated": "2026-12-17T18:47:28.002Z",
       "started": "2026-12-17T18:04:16.968Z",
       "completed": null
     },
@@ -11333,6 +11333,13 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-17T18:47:28.002Z",
+      "task": 124,
+      "type": "started",
+      "actor": "claude",
+      "progress": 86
     }
   ]
 }
