@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 125,
-  "updated": "2026-12-17T18:41:23.454Z",
+  "updated": "2026-12-17T18:43:40.933Z",
   "tasks": [
     {
       "id": 1,
@@ -4475,7 +4475,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 71,
+      "progress": 86,
       "steps": [
         {
           "text": "Сценарий",
@@ -4499,7 +4499,7 @@
         },
         {
           "text": "Сборка",
-          "done": false
+          "done": true
         },
         {
           "text": "Отправка",
@@ -4508,7 +4508,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-17T18:04:16.968Z",
-      "updated": "2026-12-17T18:41:23.451Z",
+      "updated": "2026-12-17T18:43:40.932Z",
       "started": "2026-12-17T18:04:16.968Z",
       "completed": null
     }
@@ -11251,6 +11251,14 @@
       "actor": "claude",
       "msg": "Рендер",
       "progress": 71
+    },
+    {
+      "ts": "2026-12-17T18:43:40.932Z",
+      "task": 124,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сборка",
+      "progress": 86
     }
   ]
 }
