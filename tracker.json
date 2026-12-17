@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 125,
-  "updated": "2026-12-17T18:45:31.046Z",
+  "nextId": 126,
+  "updated": "2026-12-17T18:47:17.718Z",
   "tasks": [
     {
       "id": 1,
@@ -4510,6 +4510,43 @@
       "created": "2026-12-17T18:04:16.968Z",
       "updated": "2026-12-17T18:45:31.045Z",
       "started": "2026-12-17T18:04:16.968Z",
+      "completed": null
+    },
+    {
+      "id": 125,
+      "title": "Наука: Как выжить на Северном полюсе",
+      "description": "",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и озвучка",
+          "done": false
+        },
+        {
+          "text": "База и этапы",
+          "done": false
+        },
+        {
+          "text": "HUD и звук",
+          "done": false
+        },
+        {
+          "text": "Сборка",
+          "done": false
+        },
+        {
+          "text": "Отправка",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-17T18:47:17.717Z",
+      "updated": "2026-12-17T18:47:17.718Z",
+      "started": "2026-12-17T18:47:17.717Z",
       "completed": null
     }
   ],
@@ -11282,6 +11319,20 @@
       "actor": "claude",
       "msg": "Жду подключения Claude in Chrome для загрузки",
       "progress": 86
+    },
+    {
+      "ts": "2026-12-17T18:47:17.718Z",
+      "task": 125,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-17T18:47:17.718Z",
+      "task": 125,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
