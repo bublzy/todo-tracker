@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 125,
-  "updated": "2026-12-17T18:45:08.008Z",
+  "updated": "2026-12-17T18:45:31.046Z",
   "tasks": [
     {
       "id": 1,
@@ -4474,7 +4474,7 @@
       "project": "shrink",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 86,
       "steps": [
         {
@@ -4508,7 +4508,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-17T18:04:16.968Z",
-      "updated": "2026-12-17T18:45:08.007Z",
+      "updated": "2026-12-17T18:45:31.045Z",
       "started": "2026-12-17T18:04:16.968Z",
       "completed": null
     }
@@ -11273,6 +11273,14 @@
       "task": 124,
       "type": "started",
       "actor": "claude",
+      "progress": 86
+    },
+    {
+      "ts": "2026-12-17T18:45:31.045Z",
+      "task": 124,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду подключения Claude in Chrome для загрузки",
       "progress": 86
     }
   ]
