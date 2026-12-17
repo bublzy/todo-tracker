@@ -1,27 +1,37 @@
 {
  "version": 1,
- "updated": "2026-12-17T17:55:00.950Z",
+ "updated": "2026-12-17T22:02:56.073Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Наука — Сегодня",
   "handle": "@nauka_segodnya",
   "thumb": "https://yt3.ggpht.com/MmES2ASsEcXsLTQuDSViNJcd49it6v0j2kMBZAyvlfRE8BfeD0TLo6Ot8AlqkP_fJadxqEPu=s240-c-k-c0x00ffffff-no-rj",
-  "views": 6739,
+  "views": 8674,
   "channelViews": 6557,
-  "subs": 5,
+  "subs": 9,
   "hiddenSubs": false,
-  "videos": 8
+  "videos": 9
  },
  "videos": [
+  {
+   "id": "N3a-_tpbg0E",
+   "title": "Как выжить на Северном полюсе: строим базу с нуля ❄️ #shorts",
+   "published": "2026-12-17T19:55:32Z",
+   "duration": 120,
+   "thumb": "https://i.ytimg.com/vi/N3a-_tpbg0E/mqdefault.jpg",
+   "views": 837,
+   "likes": 24,
+   "comments": 0
+  },
   {
    "id": "D6aQmsFkQMs",
    "title": "Уменьшаемся до кварка 🔬 #shorts",
    "published": "2026-12-17T17:33:45Z",
    "duration": 109,
    "thumb": "https://i.ytimg.com/vi/D6aQmsFkQMs/mqdefault.jpg",
-   "views": 159,
-   "likes": 2,
-   "comments": 0
+   "views": 1242,
+   "likes": 21,
+   "comments": 1
   },
   {
    "id": "CYRK5N4erCk",
@@ -29,8 +39,8 @@
    "published": "2026-12-16T19:31:30Z",
    "duration": 108,
    "thumb": "https://i.ytimg.com/vi/CYRK5N4erCk/mqdefault.jpg",
-   "views": 1432,
-   "likes": 40,
+   "views": 1444,
+   "likes": 42,
    "comments": 0
   },
   {
@@ -39,8 +49,8 @@
    "published": "2026-12-15T20:59:27Z",
    "duration": 111,
    "thumb": "https://i.ytimg.com/vi/NTTxBq9iUZM/mqdefault.jpg",
-   "views": 1265,
-   "likes": 29,
+   "views": 1267,
+   "likes": 30,
    "comments": 0
   },
   {
@@ -50,7 +60,7 @@
    "duration": 109,
    "thumb": "https://i.ytimg.com/vi/NIMKbOUHFgI/mqdefault.jpg",
    "views": 1211,
-   "likes": 16,
+   "likes": 17,
    "comments": 2
   },
   {
@@ -60,7 +70,7 @@
    "duration": 101,
    "thumb": "https://i.ytimg.com/vi/1Cl7bDr4AZA/mqdefault.jpg",
    "views": 1232,
-   "likes": 11,
+   "likes": 12,
    "comments": 0
   },
   {
@@ -69,8 +79,8 @@
    "published": "2026-12-12T19:54:54Z",
    "duration": 79,
    "thumb": "https://i.ytimg.com/vi/swZW4oqivxE/mqdefault.jpg",
-   "views": 1268,
-   "likes": 27,
+   "views": 1269,
+   "likes": 28,
    "comments": 1
   },
   {
@@ -250,17 +260,6 @@
   },
   {
    "ts": "2026-12-02T22:57:31.634Z",
-   "views": 159,
-   "channelViews": 159,
-   "subs": 1,
-   "videos": 2,
-   "v": {
-    "O0FypmBZ7E4": 16,
-    "udKb8RWEOgM": 143
-   }
-  },
-  {
-   "ts": "2026-12-03T17:11:21.004Z",
    "views": 159,
    "channelViews": 159,
    "subs": 1,
@@ -716,6 +715,24 @@
     "NIMKbOUHFgI": 1211,
     "1Cl7bDr4AZA": 1232,
     "swZW4oqivxE": 1268,
+    "O0FypmBZ7E4": 18,
+    "udKb8RWEOgM": 154
+   }
+  },
+  {
+   "ts": "2026-12-17T22:02:56.073Z",
+   "views": 8674,
+   "channelViews": 6557,
+   "subs": 9,
+   "videos": 9,
+   "v": {
+    "N3a-_tpbg0E": 837,
+    "D6aQmsFkQMs": 1242,
+    "CYRK5N4erCk": 1444,
+    "NTTxBq9iUZM": 1267,
+    "NIMKbOUHFgI": 1211,
+    "1Cl7bDr4AZA": 1232,
+    "swZW4oqivxE": 1269,
     "O0FypmBZ7E4": 18,
     "udKb8RWEOgM": 154
    }
