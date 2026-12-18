@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 128,
-  "updated": "2026-12-18T21:42:53.726Z",
+  "updated": "2026-12-18T21:42:57.781Z",
   "tasks": [
     {
       "id": 1,
@@ -4597,7 +4597,7 @@
       "project": "game",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 83,
       "steps": [
         {
@@ -4627,7 +4627,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-18T19:46:12.941Z",
-      "updated": "2026-12-18T21:42:53.724Z",
+      "updated": "2026-12-18T21:42:57.780Z",
       "started": "2026-12-18T19:46:12.941Z",
       "completed": null
     }
@@ -11640,6 +11640,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Рендер и звук",
+      "progress": 83
+    },
+    {
+      "ts": "2026-12-18T21:42:57.780Z",
+      "task": 127,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Ролик готов (91 с), жду решения о загрузке на канал",
       "progress": 83
     }
   ]
