@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 129,
-  "updated": "2026-12-18T21:51:37.400Z",
+  "updated": "2026-12-18T21:51:45.214Z",
   "tasks": [
     {
       "id": 1,
@@ -4639,11 +4639,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Прочитать AGENTS.md и скилл",
-          "done": false
+          "done": true
         },
         {
           "text": "Выбрать сюжет и стиль",
@@ -4664,7 +4664,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-18T21:51:37.399Z",
-      "updated": "2026-12-18T21:51:37.400Z",
+      "updated": "2026-12-18T21:51:45.213Z",
       "started": "2026-12-18T21:51:37.399Z",
       "completed": null
     }
@@ -11738,6 +11738,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-18T21:51:45.213Z",
+      "task": 128,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Прочитать AGENTS.md и скилл",
+      "progress": 20
     }
   ]
 }
