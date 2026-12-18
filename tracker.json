@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 128,
-  "updated": "2026-12-18T21:48:19.771Z",
+  "updated": "2026-12-18T21:48:23.922Z",
   "tasks": [
     {
       "id": 1,
@@ -4597,7 +4597,7 @@
       "project": "game",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -4627,9 +4627,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-18T19:46:12.941Z",
-      "updated": "2026-12-18T21:48:19.770Z",
+      "updated": "2026-12-18T21:48:23.922Z",
       "started": "2026-12-18T19:46:12.941Z",
-      "completed": null
+      "completed": "2026-12-18T21:48:23.919Z"
     }
   ],
   "events": [
@@ -11678,6 +11678,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Отправка",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-18T21:48:23.922Z",
+      "task": 127,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Ролик «Как выжить на необитаемом острове» (91 с, 3D Blender + Kenney CC0) опубликован на «Наука — Сегодня»: youtube.com/shorts/JUXT36ZD12w",
       "progress": 100
     }
   ]
