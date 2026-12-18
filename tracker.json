@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 129,
-  "updated": "2026-12-18T21:55:23.768Z",
+  "updated": "2026-12-18T21:57:52.915Z",
   "tasks": [
     {
       "id": 1,
@@ -4638,7 +4638,7 @@
       "project": "game",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 20,
       "steps": [
         {
@@ -4664,7 +4664,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-18T21:51:37.399Z",
-      "updated": "2026-12-18T21:55:23.767Z",
+      "updated": "2026-12-18T21:57:52.914Z",
       "started": "2026-12-18T21:51:37.399Z",
       "completed": null
     }
@@ -11768,6 +11768,13 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "Жду выбор стиля и согласие на скачивание компилятора clang (llvm-mingw)",
+      "progress": 20
+    },
+    {
+      "ts": "2026-12-18T21:57:52.914Z",
+      "task": 128,
+      "type": "started",
+      "actor": "claude",
       "progress": 20
     }
   ]
