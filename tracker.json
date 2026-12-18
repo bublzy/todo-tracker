@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 128,
-  "updated": "2026-12-18T19:49:39.242Z",
+  "updated": "2026-12-18T20:21:36.196Z",
   "tasks": [
     {
       "id": 1,
@@ -4598,7 +4598,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 17,
+      "progress": 33,
       "steps": [
         {
           "text": "CC0-модели",
@@ -4606,7 +4606,7 @@
         },
         {
           "text": "Сценарий и озвучка",
-          "done": false
+          "done": true
         },
         {
           "text": "3D-сцены",
@@ -4627,7 +4627,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-18T19:46:12.941Z",
-      "updated": "2026-12-18T19:49:39.241Z",
+      "updated": "2026-12-18T20:21:36.194Z",
       "started": "2026-12-18T19:46:12.941Z",
       "completed": null
     }
@@ -11609,6 +11609,14 @@
       "actor": "claude",
       "msg": "CC0-модели",
       "progress": 17
+    },
+    {
+      "ts": "2026-12-18T20:21:36.194Z",
+      "task": 127,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и озвучка",
+      "progress": 33
     }
   ]
 }
