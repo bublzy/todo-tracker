@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 129,
-  "updated": "2026-12-18T22:35:20.851Z",
+  "updated": "2026-12-18T22:35:24.771Z",
   "tasks": [
     {
       "id": 1,
@@ -4638,7 +4638,7 @@
       "project": "game",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -4664,9 +4664,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-18T21:51:37.399Z",
-      "updated": "2026-12-18T22:35:20.849Z",
+      "updated": "2026-12-18T22:35:24.771Z",
       "started": "2026-12-18T21:51:37.399Z",
-      "completed": null
+      "completed": "2026-12-18T22:35:24.770Z"
     }
   ],
   "events": [
@@ -11815,6 +11815,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Проверка и сдача — Опубликовано и проверено (Public)",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-18T22:35:24.771Z",
+      "task": 128,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Фильм «Grandma's Scarf» (C++, стиль #419 валяная шерсть, 32 с) опубликован на Funny Stuff Zone: youtube.com/shorts/nzHExwHOebQ. Независимое ревью GPT-6.3-Astra недоступно — не проводилось.",
       "progress": 100
     }
   ]
