@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 127,
-  "updated": "2026-12-18T19:43:09.467Z",
+  "nextId": 128,
+  "updated": "2026-12-18T19:46:12.942Z",
   "tasks": [
     {
       "id": 1,
@@ -4589,6 +4589,47 @@
       "updated": "2026-12-18T19:43:09.467Z",
       "started": "2026-12-17T20:02:01.272Z",
       "completed": "2026-12-18T19:43:09.464Z"
+    },
+    {
+      "id": 127,
+      "title": "3D-ролик: выживание на необитаемом острове",
+      "description": "",
+      "project": "game",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "CC0-модели",
+          "done": false
+        },
+        {
+          "text": "Сценарий и озвучка",
+          "done": false
+        },
+        {
+          "text": "3D-сцены",
+          "done": false
+        },
+        {
+          "text": "Пробные кадры",
+          "done": false
+        },
+        {
+          "text": "Рендер и звук",
+          "done": false
+        },
+        {
+          "text": "Отправка",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-18T19:46:12.941Z",
+      "updated": "2026-12-18T19:46:12.942Z",
+      "started": "2026-12-18T19:46:12.941Z",
+      "completed": null
     }
   ],
   "events": [
@@ -11546,6 +11587,20 @@
       "actor": "claude",
       "msg": "3D-тест готов и отправлен; полный ролик будет на другую тему",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-18T19:46:12.942Z",
+      "task": 127,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-18T19:46:12.942Z",
+      "task": 127,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
