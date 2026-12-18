@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 128,
-  "updated": "2026-12-18T21:45:29.907Z",
+  "updated": "2026-12-18T21:48:19.771Z",
   "tasks": [
     {
       "id": 1,
@@ -4598,7 +4598,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 83,
+      "progress": 100,
       "steps": [
         {
           "text": "CC0-модели",
@@ -4622,12 +4622,12 @@
         },
         {
           "text": "Отправка",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-18T19:46:12.941Z",
-      "updated": "2026-12-18T21:45:29.906Z",
+      "updated": "2026-12-18T21:48:19.770Z",
       "started": "2026-12-18T19:46:12.941Z",
       "completed": null
     }
@@ -11671,6 +11671,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 83
+    },
+    {
+      "ts": "2026-12-18T21:48:19.770Z",
+      "task": 127,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Отправка",
+      "progress": 100
     }
   ]
 }
