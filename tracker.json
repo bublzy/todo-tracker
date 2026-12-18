@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 128,
-  "updated": "2026-12-18T21:48:23.922Z",
+  "nextId": 129,
+  "updated": "2026-12-18T21:51:37.400Z",
   "tasks": [
     {
       "id": 1,
@@ -4630,6 +4630,43 @@
       "updated": "2026-12-18T21:48:23.922Z",
       "started": "2026-12-18T19:46:12.941Z",
       "completed": "2026-12-18T21:48:23.919Z"
+    },
+    {
+      "id": 128,
+      "title": "C++ 3D-фильм по скиллу cpp-3d-styles",
+      "description": "",
+      "project": "game",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Прочитать AGENTS.md и скилл",
+          "done": false
+        },
+        {
+          "text": "Выбрать сюжет и стиль",
+          "done": false
+        },
+        {
+          "text": "Адаптировать C++ и тест в движении",
+          "done": false
+        },
+        {
+          "text": "Рендер, звук, сборка",
+          "done": false
+        },
+        {
+          "text": "Проверка и сдача",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-18T21:51:37.399Z",
+      "updated": "2026-12-18T21:51:37.400Z",
+      "started": "2026-12-18T21:51:37.399Z",
+      "completed": null
     }
   ],
   "events": [
@@ -11687,6 +11724,20 @@
       "actor": "claude",
       "msg": "Ролик «Как выжить на необитаемом острове» (91 с, 3D Blender + Kenney CC0) опубликован на «Наука — Сегодня»: youtube.com/shorts/JUXT36ZD12w",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-18T21:51:37.400Z",
+      "task": 128,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-18T21:51:37.400Z",
+      "task": 128,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
