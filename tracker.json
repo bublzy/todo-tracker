@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 129,
-  "updated": "2026-12-18T21:51:49.099Z",
+  "updated": "2026-12-18T21:53:38.103Z",
   "tasks": [
     {
       "id": 1,
@@ -4638,7 +4638,7 @@
       "project": "game",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 20,
       "steps": [
         {
@@ -4664,7 +4664,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-18T21:51:37.399Z",
-      "updated": "2026-12-18T21:51:49.098Z",
+      "updated": "2026-12-18T21:53:38.102Z",
       "started": "2026-12-18T21:51:37.399Z",
       "completed": null
     }
@@ -11753,6 +11753,13 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "Жду сюжет фильма и согласие на скачивание репозитория",
+      "progress": 20
+    },
+    {
+      "ts": "2026-12-18T21:53:38.102Z",
+      "task": 128,
+      "type": "started",
+      "actor": "claude",
       "progress": 20
     }
   ]
