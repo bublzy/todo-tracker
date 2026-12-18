@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 128,
-  "updated": "2026-12-18T20:21:44.851Z",
+  "updated": "2026-12-18T21:42:53.726Z",
   "tasks": [
     {
       "id": 1,
@@ -4598,7 +4598,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 67,
+      "progress": 83,
       "steps": [
         {
           "text": "CC0-модели",
@@ -4618,7 +4618,7 @@
         },
         {
           "text": "Рендер и звук",
-          "done": false
+          "done": true
         },
         {
           "text": "Отправка",
@@ -4627,7 +4627,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-18T19:46:12.941Z",
-      "updated": "2026-12-18T20:21:44.850Z",
+      "updated": "2026-12-18T21:42:53.724Z",
       "started": "2026-12-18T19:46:12.941Z",
       "completed": null
     }
@@ -11633,6 +11633,14 @@
       "actor": "claude",
       "msg": "Пробные кадры",
       "progress": 67
+    },
+    {
+      "ts": "2026-12-18T21:42:53.724Z",
+      "task": 127,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер и звук",
+      "progress": 83
     }
   ]
 }
