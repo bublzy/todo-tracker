@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 128,
-  "updated": "2026-12-18T21:43:52.190Z",
+  "updated": "2026-12-18T21:44:36.836Z",
   "tasks": [
     {
       "id": 1,
@@ -4597,7 +4597,7 @@
       "project": "game",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 83,
       "steps": [
         {
@@ -4627,7 +4627,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-18T19:46:12.941Z",
-      "updated": "2026-12-18T21:43:52.189Z",
+      "updated": "2026-12-18T21:44:36.834Z",
       "started": "2026-12-18T19:46:12.941Z",
       "completed": null
     }
@@ -11655,6 +11655,14 @@
       "task": 127,
       "type": "started",
       "actor": "claude",
+      "progress": 83
+    },
+    {
+      "ts": "2026-12-18T21:44:36.834Z",
+      "task": 127,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду: переподключить расширение Claude в Chrome для загрузки на YouTube",
       "progress": 83
     }
   ]
