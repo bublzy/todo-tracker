@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 129,
-  "updated": "2026-12-18T21:51:45.214Z",
+  "updated": "2026-12-18T21:51:49.099Z",
   "tasks": [
     {
       "id": 1,
@@ -4638,7 +4638,7 @@
       "project": "game",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 20,
       "steps": [
         {
@@ -4664,7 +4664,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-18T21:51:37.399Z",
-      "updated": "2026-12-18T21:51:45.213Z",
+      "updated": "2026-12-18T21:51:49.098Z",
       "started": "2026-12-18T21:51:37.399Z",
       "completed": null
     }
@@ -11745,6 +11745,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Прочитать AGENTS.md и скилл",
+      "progress": 20
+    },
+    {
+      "ts": "2026-12-18T21:51:49.098Z",
+      "task": 128,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду сюжет фильма и согласие на скачивание репозитория",
       "progress": 20
     }
   ]
