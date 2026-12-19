@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 131,
-  "updated": "2026-12-19T15:27:14.887Z",
+  "updated": "2026-12-19T15:27:18.580Z",
   "tasks": [
     {
       "id": 1,
@@ -4712,7 +4712,7 @@
       "project": "cpp-3d-styles",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -4734,9 +4734,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T15:07:29.940Z",
-      "updated": "2026-12-19T15:27:14.885Z",
+      "updated": "2026-12-19T15:27:18.580Z",
       "started": "2026-12-19T15:07:29.940Z",
-      "completed": null
+      "completed": "2026-12-19T15:27:18.579Z"
     }
   ],
   "events": [
@@ -12079,6 +12079,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Предложить стиль и идеи",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-19T15:27:18.580Z",
+      "task": 130,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Выбран стиль #238 «прозрачный корпус»; предложены темы: холодильник, двигатель, дыхание, реактивный двигатель, орган",
       "progress": 100
     }
   ]
