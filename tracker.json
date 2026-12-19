@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 130,
-  "updated": "2026-12-19T14:36:59.551Z",
+  "updated": "2026-12-19T14:42:12.637Z",
   "tasks": [
     {
       "id": 1,
@@ -4675,7 +4675,7 @@
       "project": "game",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 80,
       "steps": [
         {
@@ -4701,7 +4701,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T14:01:56.913Z",
-      "updated": "2026-12-19T14:36:59.550Z",
+      "updated": "2026-12-19T14:42:12.636Z",
       "started": "2026-12-19T14:01:56.913Z",
       "completed": null
     }
@@ -11944,6 +11944,14 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "Жду ок на загрузку в Funny Stuff Zone",
+      "progress": 80
+    },
+    {
+      "ts": "2026-12-19T14:42:12.636Z",
+      "task": 129,
+      "type": "started",
+      "actor": "claude",
+      "msg": "Правка: глаза смотрят вразнобой",
       "progress": 80
     }
   ]
