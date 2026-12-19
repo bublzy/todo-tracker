@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 132,
-  "updated": "2026-12-19T17:04:52.063Z",
+  "updated": "2026-12-19T17:04:55.732Z",
   "tasks": [
     {
       "id": 1,
@@ -4745,7 +4745,7 @@
       "project": "cpp-3d-styles",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -4775,9 +4775,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T15:27:58.346Z",
-      "updated": "2026-12-19T17:04:52.062Z",
+      "updated": "2026-12-19T17:04:55.732Z",
       "started": "2026-12-19T15:27:58.346Z",
-      "completed": null
+      "completed": "2026-12-19T17:04:55.731Z"
     }
   ],
   "events": [
@@ -12225,6 +12225,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Сдача и загрузка",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-19T17:04:55.732Z",
+      "task": 131,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликовано на «Наука — Сегодня»: youtube.com/shorts/-mp6HpckGAw (1:25, стиль #238, исходник в fridge_source.zip)",
       "progress": 100
     }
   ]
