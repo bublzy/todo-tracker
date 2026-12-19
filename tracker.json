@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 129,
-  "updated": "2026-12-18T22:35:24.771Z",
+  "nextId": 130,
+  "updated": "2026-12-19T14:01:56.915Z",
   "tasks": [
     {
       "id": 1,
@@ -4667,6 +4667,43 @@
       "updated": "2026-12-18T22:35:24.771Z",
       "started": "2026-12-18T21:51:37.399Z",
       "completed": "2026-12-18T22:35:24.770Z"
+    },
+    {
+      "id": 129,
+      "title": "Котики со шарфом в стиле #518 «пушистый мех»",
+      "description": "Переделать фильм Grandma's Scarf в стиле cpp-3d-styles #518 (groomed fur)",
+      "project": "game",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Разобрать движок #518",
+          "done": false
+        },
+        {
+          "text": "Коты и комната в стиле меха",
+          "done": false
+        },
+        {
+          "text": "Тест в движении",
+          "done": false
+        },
+        {
+          "text": "Рендер, звук, сборка",
+          "done": false
+        },
+        {
+          "text": "Сдача и загрузка",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-19T14:01:56.913Z",
+      "updated": "2026-12-19T14:01:56.915Z",
+      "started": "2026-12-19T14:01:56.913Z",
+      "completed": null
     }
   ],
   "events": [
@@ -11824,6 +11861,20 @@
       "actor": "claude",
       "msg": "Фильм «Grandma's Scarf» (C++, стиль #419 валяная шерсть, 32 с) опубликован на Funny Stuff Zone: youtube.com/shorts/nzHExwHOebQ. Независимое ревью GPT-6.3-Astra недоступно — не проводилось.",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-19T14:01:56.915Z",
+      "task": 129,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-19T14:01:56.915Z",
+      "task": 129,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
