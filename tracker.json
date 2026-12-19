@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 132,
-  "updated": "2026-12-19T17:04:55.732Z",
+  "nextId": 133,
+  "updated": "2026-12-19T20:20:34.916Z",
   "tasks": [
     {
       "id": 1,
@@ -4778,6 +4778,46 @@
       "updated": "2026-12-19T17:04:55.732Z",
       "started": "2026-12-19T15:27:58.346Z",
       "completed": "2026-12-19T17:04:55.731Z"
+    },
+    {
+      "id": 132,
+      "title": "«Resolutions for the human» — котики Funny Stuff Zone",
+      "description": "Продолжение «Новогодних обещаний»: коты пишут новогодние обещания за хозяина и следят за выполнением",
+      "project": "reels",
+      "tags": [
+        "funnystuffzone",
+        "cat-3d"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и реплики",
+          "done": false
+        },
+        {
+          "text": "Озвучка",
+          "done": false
+        },
+        {
+          "text": "Анимация и рендер",
+          "done": false
+        },
+        {
+          "text": "Сборка ролика",
+          "done": false
+        },
+        {
+          "text": "Сдача и загрузка",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-19T20:20:34.915Z",
+      "updated": "2026-12-19T20:20:34.916Z",
+      "started": "2026-12-19T20:20:34.915Z",
+      "completed": null
     }
   ],
   "events": [
@@ -12234,6 +12274,20 @@
       "actor": "claude",
       "msg": "Опубликовано на «Наука — Сегодня»: youtube.com/shorts/-mp6HpckGAw (1:25, стиль #238, исходник в fridge_source.zip)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-19T20:20:34.916Z",
+      "task": 132,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-19T20:20:34.916Z",
+      "task": 132,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
