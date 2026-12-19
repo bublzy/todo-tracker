@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-19T19:06:23.514Z",
+ "updated": "2026-12-19T23:51:45.374Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Наука — Сегодня",
   "handle": "@nauka_segodnya",
   "thumb": "https://yt3.ggpht.com/MmES2ASsEcXsLTQuDSViNJcd49it6v0j2kMBZAyvlfRE8BfeD0TLo6Ot8AlqkP_fJadxqEPu=s240-c-k-c0x00ffffff-no-rj",
-  "views": 11453,
+  "views": 11490,
   "channelViews": 10581,
   "subs": 12,
   "hiddenSubs": false,
@@ -19,8 +19,8 @@
    "published": "2026-12-19T17:04:27Z",
    "duration": 85,
    "thumb": "https://i.ytimg.com/vi/-mp6HpckGAw/mqdefault.jpg",
-   "views": 852,
-   "likes": 21,
+   "views": 885,
+   "likes": 19,
    "comments": 1
   },
   {
@@ -29,7 +29,7 @@
    "published": "2026-12-18T21:47:54Z",
    "duration": 92,
    "thumb": "https://i.ytimg.com/vi/JUXT36ZD12w/mqdefault.jpg",
-   "views": 1338,
+   "views": 1339,
    "likes": 32,
    "comments": 0
   },
@@ -49,7 +49,7 @@
    "published": "2026-12-17T17:33:45Z",
    "duration": 109,
    "thumb": "https://i.ytimg.com/vi/D6aQmsFkQMs/mqdefault.jpg",
-   "views": 1342,
+   "views": 1344,
    "likes": 21,
    "comments": 1
   },
@@ -59,7 +59,7 @@
    "published": "2026-12-16T19:31:30Z",
    "duration": 108,
    "thumb": "https://i.ytimg.com/vi/CYRK5N4erCk/mqdefault.jpg",
-   "views": 1480,
+   "views": 1481,
    "likes": 44,
    "comments": 0
   },
@@ -302,17 +302,6 @@
   },
   {
    "ts": "2026-12-04T21:59:49.193Z",
-   "views": 159,
-   "channelViews": 159,
-   "subs": 1,
-   "videos": 2,
-   "v": {
-    "O0FypmBZ7E4": 16,
-    "udKb8RWEOgM": 143
-   }
-  },
-  {
-   "ts": "2026-12-05T13:15:04.882Z",
    "views": 159,
    "channelViews": 159,
    "subs": 1,
@@ -748,6 +737,26 @@
     "N3a-_tpbg0E": 1254,
     "D6aQmsFkQMs": 1342,
     "CYRK5N4erCk": 1480,
+    "NTTxBq9iUZM": 1278,
+    "NIMKbOUHFgI": 1215,
+    "1Cl7bDr4AZA": 1235,
+    "swZW4oqivxE": 1283,
+    "O0FypmBZ7E4": 20,
+    "udKb8RWEOgM": 156
+   }
+  },
+  {
+   "ts": "2026-12-19T23:51:45.374Z",
+   "views": 11490,
+   "channelViews": 10581,
+   "subs": 12,
+   "videos": 11,
+   "v": {
+    "-mp6HpckGAw": 885,
+    "JUXT36ZD12w": 1339,
+    "N3a-_tpbg0E": 1254,
+    "D6aQmsFkQMs": 1344,
+    "CYRK5N4erCk": 1481,
     "NTTxBq9iUZM": 1278,
     "NIMKbOUHFgI": 1215,
     "1Cl7bDr4AZA": 1235,
