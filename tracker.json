@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 130,
-  "updated": "2026-12-19T15:02:50.098Z",
+  "updated": "2026-12-19T15:03:14.922Z",
   "tasks": [
     {
       "id": 1,
@@ -4675,7 +4675,7 @@
       "project": "game",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -4701,9 +4701,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T14:01:56.913Z",
-      "updated": "2026-12-19T15:02:50.097Z",
+      "updated": "2026-12-19T15:03:14.922Z",
       "started": "2026-12-19T14:01:56.913Z",
-      "completed": null
+      "completed": "2026-12-19T15:03:14.921Z"
     }
   ],
   "events": [
@@ -11976,6 +11976,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Сдача и загрузка",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-19T15:03:14.922Z",
+      "task": 129,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликовано на Funny Stuff Zone: youtube.com/shorts/ajbdOO-zVrY (Public), 32 с, стиль #518, глаза поправлены",
       "progress": 100
     }
   ]
