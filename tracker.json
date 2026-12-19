@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 130,
-  "updated": "2026-12-19T14:42:12.637Z",
+  "updated": "2026-12-19T14:56:46.287Z",
   "tasks": [
     {
       "id": 1,
@@ -4675,7 +4675,7 @@
       "project": "game",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 80,
       "steps": [
         {
@@ -4701,7 +4701,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T14:01:56.913Z",
-      "updated": "2026-12-19T14:42:12.636Z",
+      "updated": "2026-12-19T14:56:46.286Z",
       "started": "2026-12-19T14:01:56.913Z",
       "completed": null
     }
@@ -11952,6 +11952,14 @@
       "type": "started",
       "actor": "claude",
       "msg": "Правка: глаза смотрят вразнобой",
+      "progress": 80
+    },
+    {
+      "ts": "2026-12-19T14:56:46.286Z",
+      "task": 129,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Глаза исправлены, жду ок на загрузку",
       "progress": 80
     }
   ]
