@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 131,
-  "updated": "2026-12-19T15:07:29.942Z",
+  "updated": "2026-12-19T15:08:37.690Z",
   "tasks": [
     {
       "id": 1,
@@ -4713,11 +4713,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 25,
       "steps": [
         {
           "text": "Просмотреть каталог",
-          "done": false
+          "done": true
         },
         {
           "text": "Отобрать стили под науку",
@@ -4734,7 +4734,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T15:07:29.940Z",
-      "updated": "2026-12-19T15:07:29.942Z",
+      "updated": "2026-12-19T15:08:37.689Z",
       "started": "2026-12-19T15:07:29.940Z",
       "completed": null
     }
@@ -12032,6 +12032,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-19T15:08:37.689Z",
+      "task": 130,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Просмотреть каталог",
+      "progress": 25
     }
   ]
 }
