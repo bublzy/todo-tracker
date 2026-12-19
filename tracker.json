@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 130,
-  "updated": "2026-12-19T14:25:38.883Z",
+  "updated": "2026-12-19T14:25:43.297Z",
   "tasks": [
     {
       "id": 1,
@@ -4676,7 +4676,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 40,
+      "progress": 60,
       "steps": [
         {
           "text": "Разобрать движок #518",
@@ -4688,7 +4688,7 @@
         },
         {
           "text": "Тест в движении",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер, звук, сборка",
@@ -4701,7 +4701,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T14:01:56.913Z",
-      "updated": "2026-12-19T14:25:38.882Z",
+      "updated": "2026-12-19T14:25:43.295Z",
       "started": "2026-12-19T14:01:56.913Z",
       "completed": null
     }
@@ -11921,6 +11921,14 @@
       "actor": "claude",
       "msg": "Коты и комната в стиле меха",
       "progress": 40
+    },
+    {
+      "ts": "2026-12-19T14:25:43.295Z",
+      "task": 129,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Тест в движении",
+      "progress": 60
     }
   ]
 }
