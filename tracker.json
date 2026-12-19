@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 133,
-  "updated": "2026-12-19T20:50:30.878Z",
+  "updated": "2026-12-19T20:58:26.317Z",
   "tasks": [
     {
       "id": 1,
@@ -4789,7 +4789,7 @@
         "cat-3d"
       ],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 80,
       "steps": [
         {
@@ -4815,7 +4815,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T20:20:34.915Z",
-      "updated": "2026-12-19T20:50:30.876Z",
+      "updated": "2026-12-19T20:58:26.315Z",
       "started": "2026-12-19T20:20:34.915Z",
       "completed": null
     }
@@ -12334,6 +12334,14 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "Жду решения о загрузке",
+      "progress": 80
+    },
+    {
+      "ts": "2026-12-19T20:58:26.315Z",
+      "task": 132,
+      "type": "started",
+      "actor": "claude",
+      "msg": "Переделка в стиле #518 (пушистый мех) по просьбе пользователя",
       "progress": 80
     }
   ]
