@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 131,
-  "updated": "2026-12-19T15:08:37.690Z",
+  "updated": "2026-12-19T15:08:41.427Z",
   "tasks": [
     {
       "id": 1,
@@ -4713,7 +4713,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 25,
+      "progress": 50,
       "steps": [
         {
           "text": "Просмотреть каталог",
@@ -4721,7 +4721,7 @@
         },
         {
           "text": "Отобрать стили под науку",
-          "done": false
+          "done": true
         },
         {
           "text": "Лист референсов",
@@ -4734,7 +4734,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T15:07:29.940Z",
-      "updated": "2026-12-19T15:08:37.689Z",
+      "updated": "2026-12-19T15:08:41.426Z",
       "started": "2026-12-19T15:07:29.940Z",
       "completed": null
     }
@@ -12040,6 +12040,14 @@
       "actor": "claude",
       "msg": "Просмотреть каталог",
       "progress": 25
+    },
+    {
+      "ts": "2026-12-19T15:08:41.426Z",
+      "task": 130,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Отобрать стили под науку",
+      "progress": 50
     }
   ]
 }
