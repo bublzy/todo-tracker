@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 130,
-  "updated": "2026-12-19T14:56:46.287Z",
+  "updated": "2026-12-19T15:00:27.197Z",
   "tasks": [
     {
       "id": 1,
@@ -4675,7 +4675,7 @@
       "project": "game",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 80,
       "steps": [
         {
@@ -4701,7 +4701,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T14:01:56.913Z",
-      "updated": "2026-12-19T14:56:46.286Z",
+      "updated": "2026-12-19T15:00:27.195Z",
       "started": "2026-12-19T14:01:56.913Z",
       "completed": null
     }
@@ -11960,6 +11960,14 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "Глаза исправлены, жду ок на загрузку",
+      "progress": 80
+    },
+    {
+      "ts": "2026-12-19T15:00:27.195Z",
+      "task": 129,
+      "type": "started",
+      "actor": "claude",
+      "msg": "Загрузка на Funny Stuff Zone",
       "progress": 80
     }
   ]
