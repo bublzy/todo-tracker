@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 130,
-  "updated": "2026-12-19T15:03:14.922Z",
+  "nextId": 131,
+  "updated": "2026-12-19T15:07:29.942Z",
   "tasks": [
     {
       "id": 1,
@@ -4704,6 +4704,39 @@
       "updated": "2026-12-19T15:03:14.922Z",
       "started": "2026-12-19T14:01:56.913Z",
       "completed": "2026-12-19T15:03:14.921Z"
+    },
+    {
+      "id": 130,
+      "title": "Стиль cpp-3d-styles для «Наука — Сегодня»",
+      "description": "",
+      "project": "cpp-3d-styles",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Просмотреть каталог",
+          "done": false
+        },
+        {
+          "text": "Отобрать стили под науку",
+          "done": false
+        },
+        {
+          "text": "Лист референсов",
+          "done": false
+        },
+        {
+          "text": "Предложить стиль и идеи",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-19T15:07:29.940Z",
+      "updated": "2026-12-19T15:07:29.942Z",
+      "started": "2026-12-19T15:07:29.940Z",
+      "completed": null
     }
   ],
   "events": [
@@ -11985,6 +12018,20 @@
       "actor": "claude",
       "msg": "Опубликовано на Funny Stuff Zone: youtube.com/shorts/ajbdOO-zVrY (Public), 32 с, стиль #518, глаза поправлены",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-19T15:07:29.942Z",
+      "task": 130,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-19T15:07:29.942Z",
+      "task": 130,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
