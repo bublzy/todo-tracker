@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 130,
-  "updated": "2026-12-19T14:07:38.924Z",
+  "updated": "2026-12-19T14:07:42.670Z",
   "tasks": [
     {
       "id": 1,
@@ -4675,7 +4675,7 @@
       "project": "game",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 20,
       "steps": [
         {
@@ -4701,7 +4701,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T14:01:56.913Z",
-      "updated": "2026-12-19T14:07:38.922Z",
+      "updated": "2026-12-19T14:07:42.668Z",
       "started": "2026-12-19T14:01:56.913Z",
       "completed": null
     }
@@ -11905,6 +11905,14 @@
       "type": "edited",
       "actor": "claude",
       "msg": "изменено: название"
+    },
+    {
+      "ts": "2026-12-19T14:07:42.668Z",
+      "task": 129,
+      "type": "started",
+      "actor": "claude",
+      "msg": "Выбрана идея «Первый снег»",
+      "progress": 20
     }
   ]
 }
