@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 130,
-  "updated": "2026-12-19T14:36:55.491Z",
+  "updated": "2026-12-19T14:36:59.551Z",
   "tasks": [
     {
       "id": 1,
@@ -4675,7 +4675,7 @@
       "project": "game",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 80,
       "steps": [
         {
@@ -4701,7 +4701,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T14:01:56.913Z",
-      "updated": "2026-12-19T14:36:55.489Z",
+      "updated": "2026-12-19T14:36:59.550Z",
       "started": "2026-12-19T14:01:56.913Z",
       "completed": null
     }
@@ -11936,6 +11936,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Рендер, звук, сборка",
+      "progress": 80
+    },
+    {
+      "ts": "2026-12-19T14:36:59.550Z",
+      "task": 129,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду ок на загрузку в Funny Stuff Zone",
       "progress": 80
     }
   ]
