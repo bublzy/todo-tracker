@@ -1,13 +1,13 @@
 {
  "version": 1,
- "updated": "2026-12-19T09:10:21.654Z",
+ "updated": "2026-12-19T14:58:40.216Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Наука — Сегодня",
   "handle": "@nauka_segodnya",
   "thumb": "https://yt3.ggpht.com/MmES2ASsEcXsLTQuDSViNJcd49it6v0j2kMBZAyvlfRE8BfeD0TLo6Ot8AlqkP_fJadxqEPu=s240-c-k-c0x00ffffff-no-rj",
-  "views": 10572,
-  "channelViews": 9236,
+  "views": 10580,
+  "channelViews": 10581,
   "subs": 10,
   "hiddenSubs": false,
   "videos": 10
@@ -19,7 +19,7 @@
    "published": "2026-12-18T21:47:54Z",
    "duration": 92,
    "thumb": "https://i.ytimg.com/vi/JUXT36ZD12w/mqdefault.jpg",
-   "views": 1322,
+   "views": 1325,
    "likes": 32,
    "comments": 0
   },
@@ -39,7 +39,7 @@
    "published": "2026-12-17T17:33:45Z",
    "duration": 109,
    "thumb": "https://i.ytimg.com/vi/D6aQmsFkQMs/mqdefault.jpg",
-   "views": 1333,
+   "views": 1338,
    "likes": 21,
    "comments": 1
   },
@@ -292,28 +292,6 @@
   },
   {
    "ts": "2026-12-04T21:59:49.193Z",
-   "views": 159,
-   "channelViews": 159,
-   "subs": 1,
-   "videos": 2,
-   "v": {
-    "O0FypmBZ7E4": 16,
-    "udKb8RWEOgM": 143
-   }
-  },
-  {
-   "ts": "2026-12-05T07:24:06.401Z",
-   "views": 159,
-   "channelViews": 159,
-   "subs": 1,
-   "videos": 2,
-   "v": {
-    "O0FypmBZ7E4": 16,
-    "udKb8RWEOgM": 143
-   }
-  },
-  {
-   "ts": "2026-12-05T10:03:53.545Z",
    "views": 159,
    "channelViews": 159,
    "subs": 1,
@@ -720,6 +698,25 @@
     "JUXT36ZD12w": 1322,
     "N3a-_tpbg0E": 1254,
     "D6aQmsFkQMs": 1333,
+    "CYRK5N4erCk": 1480,
+    "NTTxBq9iUZM": 1275,
+    "NIMKbOUHFgI": 1215,
+    "1Cl7bDr4AZA": 1235,
+    "swZW4oqivxE": 1282,
+    "O0FypmBZ7E4": 20,
+    "udKb8RWEOgM": 156
+   }
+  },
+  {
+   "ts": "2026-12-19T14:58:40.216Z",
+   "views": 10580,
+   "channelViews": 10581,
+   "subs": 10,
+   "videos": 10,
+   "v": {
+    "JUXT36ZD12w": 1325,
+    "N3a-_tpbg0E": 1254,
+    "D6aQmsFkQMs": 1338,
     "CYRK5N4erCk": 1480,
     "NTTxBq9iUZM": 1275,
     "NIMKbOUHFgI": 1215,
