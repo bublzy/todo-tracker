@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 132,
-  "updated": "2026-12-19T16:36:22.387Z",
+  "updated": "2026-12-19T16:41:24.272Z",
   "tasks": [
     {
       "id": 1,
@@ -4746,7 +4746,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 33,
+      "progress": 50,
       "steps": [
         {
           "text": "Разобрать #238 и конвейер",
@@ -4758,7 +4758,7 @@
         },
         {
           "text": "Холодильник в C++",
-          "done": false
+          "done": true
         },
         {
           "text": "Тест и рендер",
@@ -4775,7 +4775,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T15:27:58.346Z",
-      "updated": "2026-12-19T16:36:22.386Z",
+      "updated": "2026-12-19T16:41:24.270Z",
       "started": "2026-12-19T15:27:58.346Z",
       "completed": null
     }
@@ -12166,6 +12166,14 @@
       "actor": "claude",
       "msg": "Сценарий и озвучка",
       "progress": 33
+    },
+    {
+      "ts": "2026-12-19T16:41:24.270Z",
+      "task": 131,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Холодильник в C++",
+      "progress": 50
     }
   ]
 }
