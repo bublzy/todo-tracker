@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 130,
-  "updated": "2026-12-19T14:07:42.670Z",
+  "updated": "2026-12-19T14:25:38.883Z",
   "tasks": [
     {
       "id": 1,
@@ -4676,7 +4676,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 20,
+      "progress": 40,
       "steps": [
         {
           "text": "Разобрать движок #518",
@@ -4684,7 +4684,7 @@
         },
         {
           "text": "Коты и комната в стиле меха",
-          "done": false
+          "done": true
         },
         {
           "text": "Тест в движении",
@@ -4701,7 +4701,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T14:01:56.913Z",
-      "updated": "2026-12-19T14:07:42.668Z",
+      "updated": "2026-12-19T14:25:38.882Z",
       "started": "2026-12-19T14:01:56.913Z",
       "completed": null
     }
@@ -11913,6 +11913,14 @@
       "actor": "claude",
       "msg": "Выбрана идея «Первый снег»",
       "progress": 20
+    },
+    {
+      "ts": "2026-12-19T14:25:38.882Z",
+      "task": 129,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Коты и комната в стиле меха",
+      "progress": 40
     }
   ]
 }
