@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 131,
-  "updated": "2026-12-19T15:27:04.521Z",
+  "updated": "2026-12-19T15:27:14.887Z",
   "tasks": [
     {
       "id": 1,
@@ -4713,7 +4713,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 75,
+      "progress": 100,
       "steps": [
         {
           "text": "Просмотреть каталог",
@@ -4729,12 +4729,12 @@
         },
         {
           "text": "Предложить стиль и идеи",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-19T15:07:29.940Z",
-      "updated": "2026-12-19T15:27:04.519Z",
+      "updated": "2026-12-19T15:27:14.885Z",
       "started": "2026-12-19T15:07:29.940Z",
       "completed": null
     }
@@ -12072,6 +12072,14 @@
       "actor": "claude",
       "msg": "Выбран стиль #238",
       "progress": 75
+    },
+    {
+      "ts": "2026-12-19T15:27:14.885Z",
+      "task": 130,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Предложить стиль и идеи",
+      "progress": 100
     }
   ]
 }
