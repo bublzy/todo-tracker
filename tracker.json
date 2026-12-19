@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 131,
-  "updated": "2026-12-19T15:27:18.580Z",
+  "nextId": 132,
+  "updated": "2026-12-19T15:27:58.348Z",
   "tasks": [
     {
       "id": 1,
@@ -4737,6 +4737,47 @@
       "updated": "2026-12-19T15:27:18.580Z",
       "started": "2026-12-19T15:07:29.940Z",
       "completed": "2026-12-19T15:27:18.579Z"
+    },
+    {
+      "id": 131,
+      "title": "«Как работает холодильник» в стиле #238 — Наука Сегодня",
+      "description": "",
+      "project": "cpp-3d-styles",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Разобрать #238 и конвейер",
+          "done": false
+        },
+        {
+          "text": "Сценарий и озвучка",
+          "done": false
+        },
+        {
+          "text": "Холодильник в C++",
+          "done": false
+        },
+        {
+          "text": "Тест и рендер",
+          "done": false
+        },
+        {
+          "text": "Сборка",
+          "done": false
+        },
+        {
+          "text": "Сдача и загрузка",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-19T15:27:58.346Z",
+      "updated": "2026-12-19T15:27:58.348Z",
+      "started": "2026-12-19T15:27:58.346Z",
+      "completed": null
     }
   ],
   "events": [
@@ -12088,6 +12129,20 @@
       "actor": "claude",
       "msg": "Выбран стиль #238 «прозрачный корпус»; предложены темы: холодильник, двигатель, дыхание, реактивный двигатель, орган",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-19T15:27:58.348Z",
+      "task": 131,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-19T15:27:58.348Z",
+      "task": 131,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
