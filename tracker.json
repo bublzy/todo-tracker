@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 132,
-  "updated": "2026-12-19T16:58:00.357Z",
+  "updated": "2026-12-19T16:58:04.373Z",
   "tasks": [
     {
       "id": 1,
@@ -4746,7 +4746,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 67,
+      "progress": 83,
       "steps": [
         {
           "text": "Разобрать #238 и конвейер",
@@ -4766,7 +4766,7 @@
         },
         {
           "text": "Сборка",
-          "done": false
+          "done": true
         },
         {
           "text": "Сдача и загрузка",
@@ -4775,7 +4775,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T15:27:58.346Z",
-      "updated": "2026-12-19T16:58:00.355Z",
+      "updated": "2026-12-19T16:58:04.372Z",
       "started": "2026-12-19T15:27:58.346Z",
       "completed": null
     }
@@ -12189,6 +12189,14 @@
       "actor": "claude",
       "msg": "Тест и рендер",
       "progress": 67
+    },
+    {
+      "ts": "2026-12-19T16:58:04.372Z",
+      "task": 131,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сборка",
+      "progress": 83
     }
   ]
 }
