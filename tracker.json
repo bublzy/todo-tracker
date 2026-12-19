@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 133,
-  "updated": "2026-12-19T20:50:27.212Z",
+  "updated": "2026-12-19T20:50:30.878Z",
   "tasks": [
     {
       "id": 1,
@@ -4789,7 +4789,7 @@
         "cat-3d"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 80,
       "steps": [
         {
@@ -4815,7 +4815,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T20:20:34.915Z",
-      "updated": "2026-12-19T20:50:27.211Z",
+      "updated": "2026-12-19T20:50:30.876Z",
       "started": "2026-12-19T20:20:34.915Z",
       "completed": null
     }
@@ -12327,6 +12327,14 @@
       "type": "note",
       "actor": "claude",
       "msg": "Ролик собран (37 с, 8,1 МБ, −16 LUFS) и отправлен. Жду решения о загрузке на Funny Stuff Zone."
+    },
+    {
+      "ts": "2026-12-19T20:50:30.876Z",
+      "task": 132,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду решения о загрузке",
+      "progress": 80
     }
   ]
 }
