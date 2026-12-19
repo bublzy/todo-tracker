@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 133,
-  "updated": "2026-12-19T20:30:52.631Z",
+  "updated": "2026-12-19T20:46:56.287Z",
   "tasks": [
     {
       "id": 1,
@@ -4790,7 +4790,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 40,
+      "progress": 60,
       "steps": [
         {
           "text": "Сценарий и реплики",
@@ -4802,7 +4802,7 @@
         },
         {
           "text": "Анимация и рендер",
-          "done": false
+          "done": true
         },
         {
           "text": "Сборка ролика",
@@ -4815,7 +4815,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T20:20:34.915Z",
-      "updated": "2026-12-19T20:30:52.629Z",
+      "updated": "2026-12-19T20:46:56.286Z",
       "started": "2026-12-19T20:20:34.915Z",
       "completed": null
     }
@@ -12304,6 +12304,14 @@
       "actor": "claude",
       "msg": "Озвучка",
       "progress": 40
+    },
+    {
+      "ts": "2026-12-19T20:46:56.286Z",
+      "task": 132,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Анимация и рендер",
+      "progress": 60
     }
   ]
 }
