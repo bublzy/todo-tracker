@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 132,
-  "updated": "2026-12-19T16:58:08.105Z",
+  "updated": "2026-12-19T16:58:11.872Z",
   "tasks": [
     {
       "id": 1,
@@ -4745,7 +4745,7 @@
       "project": "cpp-3d-styles",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 83,
       "steps": [
         {
@@ -4775,7 +4775,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T15:27:58.346Z",
-      "updated": "2026-12-19T16:58:08.104Z",
+      "updated": "2026-12-19T16:58:11.871Z",
       "started": "2026-12-19T15:27:58.346Z",
       "completed": null
     }
@@ -12204,6 +12204,13 @@
       "type": "note",
       "actor": "claude",
       "msg": "Ролик собран (1:25, 9 МБ, −16 LUFS), отправлен. Жду решения о загрузке на «Наука — Сегодня»."
+    },
+    {
+      "ts": "2026-12-19T16:58:11.871Z",
+      "task": 131,
+      "type": "blocked",
+      "actor": "claude",
+      "progress": 83
     }
   ]
 }
