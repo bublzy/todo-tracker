@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 132,
-  "updated": "2026-12-19T16:36:08.863Z",
+  "updated": "2026-12-19T16:36:18.704Z",
   "tasks": [
     {
       "id": 1,
@@ -4746,11 +4746,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Разобрать #238 и конвейер",
-          "done": false
+          "done": true
         },
         {
           "text": "Сценарий и озвучка",
@@ -4775,7 +4775,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T15:27:58.346Z",
-      "updated": "2026-12-19T16:36:08.861Z",
+      "updated": "2026-12-19T16:36:18.703Z",
       "started": "2026-12-19T15:27:58.346Z",
       "completed": null
     }
@@ -12150,6 +12150,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-19T16:36:18.703Z",
+      "task": 131,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Разобрать #238 и конвейер",
+      "progress": 17
     }
   ]
 }
