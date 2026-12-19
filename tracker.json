@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 133,
-  "updated": "2026-12-19T21:14:35.838Z",
+  "updated": "2026-12-19T22:05:11.388Z",
   "tasks": [
     {
       "id": 1,
@@ -4789,8 +4789,8 @@
         "cat-3d"
       ],
       "priority": "normal",
-      "status": "doing",
-      "progress": 80,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Сценарий и реплики",
@@ -4810,14 +4810,14 @@
         },
         {
           "text": "Сдача и загрузка",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-19T20:20:34.915Z",
-      "updated": "2026-12-19T21:14:35.837Z",
+      "updated": "2026-12-19T22:05:11.388Z",
       "started": "2026-12-19T20:20:34.915Z",
-      "completed": null
+      "completed": "2026-12-19T22:05:11.387Z"
     }
   ],
   "events": [
@@ -12350,6 +12350,14 @@
       "type": "note",
       "actor": "claude",
       "msg": "Стиль #518: оба кота в пушистом мехе (полосатый кот, белая кошка с шапочкой), голоса вариант A (детские). Идёт рендер 898 кадров 1080x1920."
+    },
+    {
+      "ts": "2026-12-19T22:05:11.388Z",
+      "task": 132,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Переделано в стиле #518: оба кота в пушистом мехе, детские голоса, 37 с. Опубликовано на Funny Stuff Zone: https://youtube.com/shorts/Gk-n235Th6w",
+      "progress": 100
     }
   ]
 }
