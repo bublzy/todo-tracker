@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 132,
-  "updated": "2026-12-19T16:58:11.872Z",
+  "updated": "2026-12-19T17:02:54.141Z",
   "tasks": [
     {
       "id": 1,
@@ -4745,7 +4745,7 @@
       "project": "cpp-3d-styles",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 83,
       "steps": [
         {
@@ -4775,7 +4775,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T15:27:58.346Z",
-      "updated": "2026-12-19T16:58:11.871Z",
+      "updated": "2026-12-19T17:02:54.140Z",
       "started": "2026-12-19T15:27:58.346Z",
       "completed": null
     }
@@ -12209,6 +12209,13 @@
       "ts": "2026-12-19T16:58:11.871Z",
       "task": 131,
       "type": "blocked",
+      "actor": "claude",
+      "progress": 83
+    },
+    {
+      "ts": "2026-12-19T17:02:54.140Z",
+      "task": 131,
+      "type": "started",
       "actor": "claude",
       "progress": 83
     }
