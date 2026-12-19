@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 130,
-  "updated": "2026-12-19T14:25:43.297Z",
+  "updated": "2026-12-19T14:36:55.491Z",
   "tasks": [
     {
       "id": 1,
@@ -4676,7 +4676,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 60,
+      "progress": 80,
       "steps": [
         {
           "text": "Разобрать движок #518",
@@ -4692,7 +4692,7 @@
         },
         {
           "text": "Рендер, звук, сборка",
-          "done": false
+          "done": true
         },
         {
           "text": "Сдача и загрузка",
@@ -4701,7 +4701,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-19T14:01:56.913Z",
-      "updated": "2026-12-19T14:25:43.295Z",
+      "updated": "2026-12-19T14:36:55.489Z",
       "started": "2026-12-19T14:01:56.913Z",
       "completed": null
     }
@@ -11929,6 +11929,14 @@
       "actor": "claude",
       "msg": "Тест в движении",
       "progress": 60
+    },
+    {
+      "ts": "2026-12-19T14:36:55.489Z",
+      "task": 129,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер, звук, сборка",
+      "progress": 80
     }
   ]
 }
