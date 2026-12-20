@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 134,
-  "updated": "2026-12-20T08:58:34.280Z",
+  "updated": "2026-12-20T09:00:41.669Z",
   "tasks": [
     {
       "id": 1,
@@ -4830,7 +4830,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 17,
+      "progress": 33,
       "steps": [
         {
           "text": "Правила формата",
@@ -4838,7 +4838,7 @@
         },
         {
           "text": "Настройки каналов",
-          "done": false
+          "done": true
         },
         {
           "text": "Название и адрес",
@@ -4859,7 +4859,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-20T08:58:21.403Z",
-      "updated": "2026-12-20T08:58:34.279Z",
+      "updated": "2026-12-20T09:00:41.668Z",
       "started": "2026-12-20T08:58:21.403Z",
       "completed": null
     }
@@ -12424,6 +12424,14 @@
       "actor": "claude",
       "msg": "Правила формата",
       "progress": 17
+    },
+    {
+      "ts": "2026-12-20T09:00:41.668Z",
+      "task": 133,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Настройки каналов",
+      "progress": 33
     }
   ]
 }
