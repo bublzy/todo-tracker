@@ -1,26 +1,36 @@
 {
  "version": 1,
- "updated": "2026-12-20T04:56:52.274Z",
+ "updated": "2026-12-20T12:11:01.184Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
-  "title": "Наука — Сегодня",
-  "handle": "@nauka_segodnya",
-  "thumb": "https://yt3.ggpht.com/MmES2ASsEcXsLTQuDSViNJcd49it6v0j2kMBZAyvlfRE8BfeD0TLo6Ot8AlqkP_fJadxqEPu=s240-c-k-c0x00ffffff-no-rj",
-  "views": 11902,
-  "channelViews": 10581,
-  "subs": 12,
+  "title": "Interesting Now",
+  "handle": "@interestingnowshorts",
+  "thumb": "https://yt3.ggpht.com/QhyQxQJZCWbn_LQDqZShnPMUZAFKtW4NH4CbnH9OGG4mElvumk8MfMbTgRCnGok36XMl75rb=s240-c-k-c0x00ffffff-no-rj",
+  "views": 12783,
+  "channelViews": 11881,
+  "subs": 11,
   "hiddenSubs": false,
-  "videos": 11
+  "videos": 12
  },
  "videos": [
+  {
+   "id": "pNeP1eF9DsY",
+   "title": "These headphones delete noise… with MORE noise 🎧 #shorts",
+   "published": "2026-12-20T09:26:51Z",
+   "duration": 24,
+   "thumb": "https://i.ytimg.com/vi/pNeP1eF9DsY/mqdefault.jpg",
+   "views": 866,
+   "likes": 6,
+   "comments": 0
+  },
   {
    "id": "-mp6HpckGAw",
    "title": "Как работает холодильник: он не делает холод, а выкачивает тепло 🧊🔥 #shorts",
    "published": "2026-12-19T17:04:27Z",
    "duration": 85,
    "thumb": "https://i.ytimg.com/vi/-mp6HpckGAw/mqdefault.jpg",
-   "views": 1289,
-   "likes": 19,
+   "views": 1297,
+   "likes": 18,
    "comments": 1
   },
   {
@@ -29,7 +39,7 @@
    "published": "2026-12-18T21:47:54Z",
    "duration": 92,
    "thumb": "https://i.ytimg.com/vi/JUXT36ZD12w/mqdefault.jpg",
-   "views": 1342,
+   "views": 1344,
    "likes": 32,
    "comments": 0
   },
@@ -39,7 +49,7 @@
    "published": "2026-12-17T19:55:32Z",
    "duration": 120,
    "thumb": "https://i.ytimg.com/vi/N3a-_tpbg0E/mqdefault.jpg",
-   "views": 1255,
+   "views": 1256,
    "likes": 24,
    "comments": 0
   },
@@ -59,7 +69,7 @@
    "published": "2026-12-16T19:31:30Z",
    "duration": 108,
    "thumb": "https://i.ytimg.com/vi/CYRK5N4erCk/mqdefault.jpg",
-   "views": 1481,
+   "views": 1483,
    "likes": 44,
    "comments": 0
   },
@@ -89,7 +99,7 @@
    "published": "2026-12-13T16:46:08Z",
    "duration": 101,
    "thumb": "https://i.ytimg.com/vi/1Cl7bDr4AZA/mqdefault.jpg",
-   "views": 1235,
+   "views": 1237,
    "likes": 12,
    "comments": 0
   },
@@ -780,6 +790,27 @@
     "NTTxBq9iUZM": 1281,
     "NIMKbOUHFgI": 1215,
     "1Cl7bDr4AZA": 1235,
+    "swZW4oqivxE": 1283,
+    "O0FypmBZ7E4": 20,
+    "udKb8RWEOgM": 156
+   }
+  },
+  {
+   "ts": "2026-12-20T12:11:01.184Z",
+   "views": 12783,
+   "channelViews": 11881,
+   "subs": 11,
+   "videos": 12,
+   "v": {
+    "pNeP1eF9DsY": 866,
+    "-mp6HpckGAw": 1297,
+    "JUXT36ZD12w": 1344,
+    "N3a-_tpbg0E": 1256,
+    "D6aQmsFkQMs": 1345,
+    "CYRK5N4erCk": 1483,
+    "NTTxBq9iUZM": 1281,
+    "NIMKbOUHFgI": 1215,
+    "1Cl7bDr4AZA": 1237,
     "swZW4oqivxE": 1283,
     "O0FypmBZ7E4": 20,
     "udKb8RWEOgM": 156
