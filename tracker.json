@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 134,
-  "updated": "2026-12-20T09:02:10.937Z",
+  "updated": "2026-12-20T09:05:25.649Z",
   "tasks": [
     {
       "id": 1,
@@ -4830,7 +4830,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 33,
+      "progress": 50,
       "steps": [
         {
           "text": "Правила формата",
@@ -4842,7 +4842,7 @@
         },
         {
           "text": "Название и адрес",
-          "done": false
+          "done": true
         },
         {
           "text": "Научный канал на английский",
@@ -4859,7 +4859,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-20T08:58:21.403Z",
-      "updated": "2026-12-20T09:02:10.936Z",
+      "updated": "2026-12-20T09:05:25.648Z",
       "started": "2026-12-20T08:58:21.403Z",
       "completed": null
     }
@@ -12448,6 +12448,14 @@
       "actor": "claude",
       "msg": "Выбрано: Interesting Now, новый адрес, новое оформление",
       "progress": 33
+    },
+    {
+      "ts": "2026-12-20T09:05:25.648Z",
+      "task": 133,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Название и адрес",
+      "progress": 50
     }
   ]
 }
