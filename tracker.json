@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 135,
-  "updated": "2026-12-20T09:25:26.339Z",
+  "updated": "2026-12-20T09:27:21.308Z",
   "tasks": [
     {
       "id": 1,
@@ -4874,7 +4874,7 @@
         "interesting-now"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -4900,9 +4900,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-20T09:11:07.880Z",
-      "updated": "2026-12-20T09:25:26.338Z",
+      "updated": "2026-12-20T09:27:21.308Z",
       "started": "2026-12-20T09:11:07.880Z",
-      "completed": null
+      "completed": "2026-12-20T09:27:21.307Z"
     }
   ],
   "events": [
@@ -12611,6 +12611,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Отправка и вопрос про загрузку — Пользователь сказал выложить",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-20T09:27:21.308Z",
+      "task": 134,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликован на Interesting Now: youtube.com/shorts/pNeP1eF9DsY (23 с, луп). Смотрим удержание; дальше ролики по 31 с.",
       "progress": 100
     }
   ]
