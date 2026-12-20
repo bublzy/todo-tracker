@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 134,
-  "updated": "2026-12-20T09:00:41.669Z",
+  "updated": "2026-12-20T09:00:45.407Z",
   "tasks": [
     {
       "id": 1,
@@ -4829,7 +4829,7 @@
         "shorts"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 33,
       "steps": [
         {
@@ -4859,7 +4859,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-20T08:58:21.403Z",
-      "updated": "2026-12-20T09:00:41.668Z",
+      "updated": "2026-12-20T09:00:45.406Z",
       "started": "2026-12-20T08:58:21.403Z",
       "completed": null
     }
@@ -12431,6 +12431,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Настройки каналов",
+      "progress": 33
+    },
+    {
+      "ts": "2026-12-20T09:00:45.406Z",
+      "task": 133,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду выбора нового названия и адреса научного канала",
       "progress": 33
     }
   ]
