@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 134,
-  "updated": "2026-12-20T09:07:34.475Z",
+  "nextId": 135,
+  "updated": "2026-12-20T09:11:07.882Z",
   "tasks": [
     {
       "id": 1,
@@ -4862,6 +4862,47 @@
       "updated": "2026-12-20T09:07:34.475Z",
       "started": "2026-12-20T08:58:21.403Z",
       "completed": "2026-12-20T09:07:34.474Z"
+    },
+    {
+      "id": 134,
+      "title": "Interesting Now: шумодав за 25 секунд (луп)",
+      "description": "Первый англоязычный 25-секундный шортс в новом формате: цепляющая фраза в начале, конец перетекает в начало",
+      "project": "reels",
+      "tags": [
+        "youtube",
+        "shorts",
+        "interesting-now"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий с лупом",
+          "done": false
+        },
+        {
+          "text": "Английская озвучка",
+          "done": false
+        },
+        {
+          "text": "Графика и анимация",
+          "done": false
+        },
+        {
+          "text": "Сборка и проверка",
+          "done": false
+        },
+        {
+          "text": "Отправка и вопрос про загрузку",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-20T09:11:07.880Z",
+      "updated": "2026-12-20T09:11:07.882Z",
+      "started": "2026-12-20T09:11:07.880Z",
+      "completed": null
     }
   ],
   "events": [
@@ -12488,6 +12529,20 @@
       "actor": "claude",
       "msg": "Формат: ~25 с, затягивающие диалоги/пояснения, затравка на старте + луп. Научный канал теперь Interesting Now (@interestingnowshorts), английский, новое оформление; Funny Stuff Zone — английский по умолчанию.",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-20T09:11:07.882Z",
+      "task": 134,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-20T09:11:07.882Z",
+      "task": 134,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
