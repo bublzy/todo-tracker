@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 136,
-  "updated": "2026-12-20T09:27:25.338Z",
+  "updated": "2026-12-20T09:42:11.129Z",
   "tasks": [
     {
       "id": 1,
@@ -4916,11 +4916,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Идея с лупом",
-          "done": false
+          "done": true
         },
         {
           "text": "Сценарий и голоса",
@@ -4941,7 +4941,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-20T09:27:25.337Z",
-      "updated": "2026-12-20T09:27:25.338Z",
+      "updated": "2026-12-20T09:42:11.127Z",
       "started": "2026-12-20T09:27:25.337Z",
       "completed": null
     }
@@ -12675,6 +12675,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-20T09:42:11.127Z",
+      "task": 135,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Идея с лупом — «Кто разбил?»: допрос над разбитой кружкой, в конце кот роняет новую — и снова «OKAY. WHO DID IT?»",
+      "progress": 20
     }
   ]
 }
