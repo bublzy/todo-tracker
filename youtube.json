@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-19T23:51:45.374Z",
+ "updated": "2026-12-20T04:56:52.274Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Наука — Сегодня",
   "handle": "@nauka_segodnya",
   "thumb": "https://yt3.ggpht.com/MmES2ASsEcXsLTQuDSViNJcd49it6v0j2kMBZAyvlfRE8BfeD0TLo6Ot8AlqkP_fJadxqEPu=s240-c-k-c0x00ffffff-no-rj",
-  "views": 11490,
+  "views": 11902,
   "channelViews": 10581,
   "subs": 12,
   "hiddenSubs": false,
@@ -19,7 +19,7 @@
    "published": "2026-12-19T17:04:27Z",
    "duration": 85,
    "thumb": "https://i.ytimg.com/vi/-mp6HpckGAw/mqdefault.jpg",
-   "views": 885,
+   "views": 1289,
    "likes": 19,
    "comments": 1
   },
@@ -29,7 +29,7 @@
    "published": "2026-12-18T21:47:54Z",
    "duration": 92,
    "thumb": "https://i.ytimg.com/vi/JUXT36ZD12w/mqdefault.jpg",
-   "views": 1339,
+   "views": 1342,
    "likes": 32,
    "comments": 0
   },
@@ -39,7 +39,7 @@
    "published": "2026-12-17T19:55:32Z",
    "duration": 120,
    "thumb": "https://i.ytimg.com/vi/N3a-_tpbg0E/mqdefault.jpg",
-   "views": 1254,
+   "views": 1255,
    "likes": 24,
    "comments": 0
   },
@@ -49,7 +49,7 @@
    "published": "2026-12-17T17:33:45Z",
    "duration": 109,
    "thumb": "https://i.ytimg.com/vi/D6aQmsFkQMs/mqdefault.jpg",
-   "views": 1344,
+   "views": 1345,
    "likes": 21,
    "comments": 1
   },
@@ -69,7 +69,7 @@
    "published": "2026-12-15T20:59:27Z",
    "duration": 111,
    "thumb": "https://i.ytimg.com/vi/NTTxBq9iUZM/mqdefault.jpg",
-   "views": 1278,
+   "views": 1281,
    "likes": 30,
    "comments": 0
   },
@@ -758,6 +758,26 @@
     "D6aQmsFkQMs": 1344,
     "CYRK5N4erCk": 1481,
     "NTTxBq9iUZM": 1278,
+    "NIMKbOUHFgI": 1215,
+    "1Cl7bDr4AZA": 1235,
+    "swZW4oqivxE": 1283,
+    "O0FypmBZ7E4": 20,
+    "udKb8RWEOgM": 156
+   }
+  },
+  {
+   "ts": "2026-12-20T04:56:52.274Z",
+   "views": 11902,
+   "channelViews": 10581,
+   "subs": 12,
+   "videos": 11,
+   "v": {
+    "-mp6HpckGAw": 1289,
+    "JUXT36ZD12w": 1342,
+    "N3a-_tpbg0E": 1255,
+    "D6aQmsFkQMs": 1345,
+    "CYRK5N4erCk": 1481,
+    "NTTxBq9iUZM": 1281,
     "NIMKbOUHFgI": 1215,
     "1Cl7bDr4AZA": 1235,
     "swZW4oqivxE": 1283,
