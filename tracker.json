@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 133,
-  "updated": "2026-12-19T22:05:11.388Z",
+  "nextId": 134,
+  "updated": "2026-12-20T08:58:21.405Z",
   "tasks": [
     {
       "id": 1,
@@ -4818,6 +4818,50 @@
       "updated": "2026-12-19T22:05:11.388Z",
       "started": "2026-12-19T20:20:34.915Z",
       "completed": "2026-12-19T22:05:11.387Z"
+    },
+    {
+      "id": 133,
+      "title": "Новый формат шортсов и английские каналы",
+      "description": "25-секундные шортсы с затягивающими диалогами/пояснениями и затравкой на старте; научный канал переименовать и перевести на английский, Funny Stuff Zone тоже на английский",
+      "project": "reels",
+      "tags": [
+        "youtube",
+        "shorts"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Правила формата",
+          "done": false
+        },
+        {
+          "text": "Настройки каналов",
+          "done": false
+        },
+        {
+          "text": "Название и адрес",
+          "done": false
+        },
+        {
+          "text": "Научный канал на английский",
+          "done": false
+        },
+        {
+          "text": "Funny Stuff Zone на английский",
+          "done": false
+        },
+        {
+          "text": "Проверка",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-20T08:58:21.403Z",
+      "updated": "2026-12-20T08:58:21.405Z",
+      "started": "2026-12-20T08:58:21.403Z",
+      "completed": null
     }
   ],
   "events": [
@@ -12358,6 +12402,20 @@
       "actor": "claude",
       "msg": "Переделано в стиле #518: оба кота в пушистом мехе, детские голоса, 37 с. Опубликовано на Funny Stuff Zone: https://youtube.com/shorts/Gk-n235Th6w",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-20T08:58:21.405Z",
+      "task": 133,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-20T08:58:21.405Z",
+      "task": 133,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
