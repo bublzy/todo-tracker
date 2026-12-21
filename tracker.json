@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 137,
-  "updated": "2026-12-21T08:42:39.759Z",
+  "updated": "2026-12-21T08:42:43.447Z",
   "tasks": [
     {
       "id": 1,
@@ -4956,7 +4956,7 @@
         "interesting-now"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 80,
       "steps": [
         {
@@ -4982,7 +4982,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-21T08:28:42.482Z",
-      "updated": "2026-12-21T08:42:39.758Z",
+      "updated": "2026-12-21T08:42:43.446Z",
       "started": "2026-12-21T08:28:42.482Z",
       "completed": null
     }
@@ -12824,6 +12824,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Рендер и проверка — 31,0 с, −16,1 LUFS, 7,5 МБ, стык лупа чистый",
+      "progress": 80
+    },
+    {
+      "ts": "2026-12-21T08:42:43.446Z",
+      "task": 136,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду ответа, загружать ли ролик",
       "progress": 80
     }
   ]
