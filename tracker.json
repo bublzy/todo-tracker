@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 137,
-  "updated": "2026-12-21T08:28:42.484Z",
+  "updated": "2026-12-21T08:31:03.167Z",
   "tasks": [
     {
       "id": 1,
@@ -4957,11 +4957,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Сценарий с лупом",
-          "done": false
+          "done": true
         },
         {
           "text": "Английская озвучка",
@@ -4982,7 +4982,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-21T08:28:42.482Z",
-      "updated": "2026-12-21T08:28:42.484Z",
+      "updated": "2026-12-21T08:31:03.165Z",
       "started": "2026-12-21T08:28:42.482Z",
       "completed": null
     }
@@ -12793,6 +12793,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-21T08:31:03.165Z",
+      "task": 136,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий с лупом — 10 реплик, последняя «So, technically…» переходит в первую",
+      "progress": 20
     }
   ]
 }
