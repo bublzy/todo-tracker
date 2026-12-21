@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 139,
-  "updated": "2026-12-21T10:47:53.541Z",
+  "updated": "2026-12-21T11:16:11.758Z",
   "tasks": [
     {
       "id": 1,
@@ -5027,7 +5027,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 17,
+      "progress": 33,
       "steps": [
         {
           "text": "Выбрать стиль и идею",
@@ -5035,7 +5035,7 @@
         },
         {
           "text": "Реплики и озвучка 31 с",
-          "done": false
+          "done": true
         },
         {
           "text": "Сцены в новом стиле",
@@ -5056,7 +5056,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-21T10:33:19.835Z",
-      "updated": "2026-12-21T10:47:53.539Z",
+      "updated": "2026-12-21T11:16:11.755Z",
       "started": "2026-12-21T10:33:19.835Z",
       "completed": null
     }
@@ -13028,6 +13028,14 @@
       "actor": "claude",
       "msg": "Выбрать стиль и идею",
       "progress": 17
+    },
+    {
+      "ts": "2026-12-21T11:16:11.755Z",
+      "task": 138,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Реплики и озвучка 31 с",
+      "progress": 33
     }
   ]
 }
