@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 139,
-  "updated": "2026-12-21T19:42:32.796Z",
+  "updated": "2026-12-21T19:54:50.877Z",
   "tasks": [
     {
       "id": 1,
@@ -5026,7 +5026,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 83,
       "steps": [
         {
@@ -5056,7 +5056,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-21T10:33:19.835Z",
-      "updated": "2026-12-21T19:42:32.795Z",
+      "updated": "2026-12-21T19:54:50.876Z",
       "started": "2026-12-21T10:33:19.835Z",
       "completed": null
     }
@@ -13089,6 +13089,14 @@
       "type": "note",
       "actor": "claude",
       "msg": "Правка: головы котов заходят друг в друга (HE BREATHED и др.) — раздвигаю котов, перерендер"
+    },
+    {
+      "ts": "2026-12-21T19:54:50.876Z",
+      "task": 138,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Головы котов больше не сливаются; новая версия отправлена. Жду ответа, загружать ли на Funny Stuff Zone",
+      "progress": 83
     }
   ]
 }
