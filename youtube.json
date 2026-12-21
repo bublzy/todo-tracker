@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-20T21:34:51.141Z",
+ "updated": "2026-12-21T05:36:59.771Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Interesting Now",
   "handle": "@interestingnowshorts",
   "thumb": "https://yt3.ggpht.com/QhyQxQJZCWbn_LQDqZShnPMUZAFKtW4NH4CbnH9OGG4mElvumk8MfMbTgRCnGok36XMl75rb=s240-c-k-c0x00ffffff-no-rj",
-  "views": 13180,
+  "views": 13202,
   "channelViews": 11917,
   "subs": 11,
   "hiddenSubs": false,
@@ -19,7 +19,7 @@
    "published": "2026-12-20T09:26:51Z",
    "duration": 24,
    "thumb": "https://i.ytimg.com/vi/pNeP1eF9DsY/mqdefault.jpg",
-   "views": 1222,
+   "views": 1235,
    "likes": 6,
    "comments": 0
   },
@@ -29,7 +29,7 @@
    "published": "2026-12-19T17:04:27Z",
    "duration": 85,
    "thumb": "https://i.ytimg.com/vi/-mp6HpckGAw/mqdefault.jpg",
-   "views": 1306,
+   "views": 1307,
    "likes": 18,
    "comments": 1
   },
@@ -39,8 +39,8 @@
    "published": "2026-12-18T21:47:54Z",
    "duration": 92,
    "thumb": "https://i.ytimg.com/vi/JUXT36ZD12w/mqdefault.jpg",
-   "views": 1362,
-   "likes": 33,
+   "views": 1365,
+   "likes": 32,
    "comments": 0
   },
   {
@@ -49,7 +49,7 @@
    "published": "2026-12-17T19:55:32Z",
    "duration": 120,
    "thumb": "https://i.ytimg.com/vi/N3a-_tpbg0E/mqdefault.jpg",
-   "views": 1260,
+   "views": 1261,
    "likes": 24,
    "comments": 0
   },
@@ -59,7 +59,7 @@
    "published": "2026-12-17T17:33:45Z",
    "duration": 109,
    "thumb": "https://i.ytimg.com/vi/D6aQmsFkQMs/mqdefault.jpg",
-   "views": 1352,
+   "views": 1356,
    "likes": 21,
    "comments": 1
   },
@@ -838,6 +838,27 @@
     "JUXT36ZD12w": 1362,
     "N3a-_tpbg0E": 1260,
     "D6aQmsFkQMs": 1352,
+    "CYRK5N4erCk": 1485,
+    "NTTxBq9iUZM": 1281,
+    "NIMKbOUHFgI": 1215,
+    "1Cl7bDr4AZA": 1238,
+    "swZW4oqivxE": 1283,
+    "O0FypmBZ7E4": 20,
+    "udKb8RWEOgM": 156
+   }
+  },
+  {
+   "ts": "2026-12-21T05:36:59.771Z",
+   "views": 13202,
+   "channelViews": 11917,
+   "subs": 11,
+   "videos": 12,
+   "v": {
+    "pNeP1eF9DsY": 1235,
+    "-mp6HpckGAw": 1307,
+    "JUXT36ZD12w": 1365,
+    "N3a-_tpbg0E": 1261,
+    "D6aQmsFkQMs": 1356,
     "CYRK5N4erCk": 1485,
     "NTTxBq9iUZM": 1281,
     "NIMKbOUHFgI": 1215,
