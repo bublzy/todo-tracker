@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 137,
-  "updated": "2026-12-21T10:21:36.860Z",
+  "nextId": 138,
+  "updated": "2026-12-21T10:26:03.229Z",
   "tasks": [
     {
       "id": 1,
@@ -4985,6 +4985,27 @@
       "updated": "2026-12-21T10:21:36.860Z",
       "started": "2026-12-21T08:28:42.482Z",
       "completed": "2026-12-21T10:21:36.858Z"
+    },
+    {
+      "id": 137,
+      "title": "Interesting Now: убрать строку про 25 секунд из баннера и описания Пересобрать баннер без строки Загрузить баннер и поправить описание в Studio Проверить на странице канала",
+      "description": "",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Найти исходник баннера и описание канала",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-21T10:26:03.227Z",
+      "updated": "2026-12-21T10:26:03.229Z",
+      "started": "2026-12-21T10:26:03.227Z",
+      "completed": null
     }
   ],
   "events": [
@@ -12856,6 +12877,20 @@
       "actor": "claude",
       "msg": "Опубликован на Interesting Now: youtube.com/shorts/uJwlJ9RxLMY (31 с, луп, Public без ограничений)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-21T10:26:03.229Z",
+      "task": 137,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-21T10:26:03.229Z",
+      "task": 137,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
