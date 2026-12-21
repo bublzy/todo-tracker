@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 138,
-  "updated": "2026-12-21T10:28:24.812Z",
+  "nextId": 139,
+  "updated": "2026-12-21T10:33:19.837Z",
   "tasks": [
     {
       "id": 1,
@@ -5018,6 +5018,47 @@
       "updated": "2026-12-21T10:28:24.812Z",
       "started": "2026-12-21T10:26:03.227Z",
       "completed": "2026-12-21T10:28:24.811Z"
+    },
+    {
+      "id": 138,
+      "title": "Funny Stuff Zone: котики в новом стиле (31 с, луп)",
+      "description": "",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Выбрать стиль и идею",
+          "done": false
+        },
+        {
+          "text": "Реплики и озвучка 31 с",
+          "done": false
+        },
+        {
+          "text": "Сцены в новом стиле",
+          "done": false
+        },
+        {
+          "text": "Рендер кадров",
+          "done": false
+        },
+        {
+          "text": "Подписи, звук, проверка лупа",
+          "done": false
+        },
+        {
+          "text": "Отправка и вопрос про загрузку",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-21T10:33:19.835Z",
+      "updated": "2026-12-21T10:33:19.837Z",
+      "started": "2026-12-21T10:33:19.835Z",
+      "completed": null
     }
   ],
   "events": [
@@ -12950,6 +12991,20 @@
       "actor": "claude",
       "msg": "Строка про 25 секунд убрана из баннера и описания Interesting Now, проверено на странице канала",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-21T10:33:19.837Z",
+      "task": 138,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-21T10:33:19.837Z",
+      "task": 138,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
