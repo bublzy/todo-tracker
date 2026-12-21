@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 138,
-  "updated": "2026-12-21T10:26:31.065Z",
+  "updated": "2026-12-21T10:28:24.812Z",
   "tasks": [
     {
       "id": 1,
@@ -4993,8 +4993,8 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 25,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Найти исходник баннера и описание канала",
@@ -5002,22 +5002,22 @@
         },
         {
           "text": "Пересобрать баннер без строки",
-          "done": false
+          "done": true
         },
         {
           "text": "Загрузить баннер и поправить описание в Studio",
-          "done": false
+          "done": true
         },
         {
           "text": "Проверить на странице канала",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-21T10:26:03.227Z",
-      "updated": "2026-12-21T10:26:31.064Z",
+      "updated": "2026-12-21T10:28:24.812Z",
       "started": "2026-12-21T10:26:03.227Z",
-      "completed": null
+      "completed": "2026-12-21T10:28:24.811Z"
     }
   ],
   "events": [
@@ -12942,6 +12942,14 @@
       "actor": "claude",
       "msg": "Найти исходник баннера и описание канала",
       "progress": 25
+    },
+    {
+      "ts": "2026-12-21T10:28:24.812Z",
+      "task": 137,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Строка про 25 секунд убрана из баннера и описания Interesting Now, проверено на странице канала",
+      "progress": 100
     }
   ]
 }
