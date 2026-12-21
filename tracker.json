@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 137,
-  "updated": "2026-12-21T08:31:07.201Z",
+  "updated": "2026-12-21T08:42:35.567Z",
   "tasks": [
     {
       "id": 1,
@@ -4957,7 +4957,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 40,
+      "progress": 60,
       "steps": [
         {
           "text": "Сценарий с лупом",
@@ -4969,7 +4969,7 @@
         },
         {
           "text": "Графика",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер и проверка",
@@ -4982,7 +4982,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-21T08:28:42.482Z",
-      "updated": "2026-12-21T08:31:07.199Z",
+      "updated": "2026-12-21T08:42:35.566Z",
       "started": "2026-12-21T08:28:42.482Z",
       "completed": null
     }
@@ -12809,6 +12809,14 @@
       "actor": "claude",
       "msg": "Английская озвучка — AndrewNeural, 31,0 с",
       "progress": 40
+    },
+    {
+      "ts": "2026-12-21T08:42:35.566Z",
+      "task": 136,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Графика — Мозаика Байера, дорисовка и муар считаются по-настоящему",
+      "progress": 60
     }
   ]
 }
