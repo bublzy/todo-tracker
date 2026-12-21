@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 139,
-  "updated": "2026-12-21T10:47:49.852Z",
+  "updated": "2026-12-21T10:47:53.541Z",
   "tasks": [
     {
       "id": 1,
@@ -5027,11 +5027,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Выбрать стиль и идею",
-          "done": false
+          "done": true
         },
         {
           "text": "Реплики и озвучка 31 с",
@@ -5056,7 +5056,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-21T10:33:19.835Z",
-      "updated": "2026-12-21T10:47:49.850Z",
+      "updated": "2026-12-21T10:47:53.539Z",
       "started": "2026-12-21T10:33:19.835Z",
       "completed": null
     }
@@ -13020,6 +13020,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-21T10:47:53.539Z",
+      "task": 138,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Выбрать стиль и идею",
+      "progress": 17
     }
   ]
 }
