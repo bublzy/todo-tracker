@@ -1,13 +1,13 @@
 {
  "version": 1,
- "updated": "2026-12-21T15:13:46.692Z",
+ "updated": "2026-12-21T22:38:23.602Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Interesting Now",
   "handle": "@interestingnowshorts",
   "thumb": "https://yt3.ggpht.com/QhyQxQJZCWbn_LQDqZShnPMUZAFKtW4NH4CbnH9OGG4mElvumk8MfMbTgRCnGok36XMl75rb=s240-c-k-c0x00ffffff-no-rj",
-  "views": 13492,
-  "channelViews": 13198,
+  "views": 13671,
+  "channelViews": 13211,
   "subs": 11,
   "hiddenSubs": false,
   "videos": 13
@@ -19,8 +19,8 @@
    "published": "2026-12-21T10:20:33Z",
    "duration": 32,
    "thumb": "https://i.ytimg.com/vi/uJwlJ9RxLMY/mqdefault.jpg",
-   "views": 271,
-   "likes": 5,
+   "views": 422,
+   "likes": 6,
    "comments": 0
   },
   {
@@ -29,7 +29,7 @@
    "published": "2026-12-20T09:26:51Z",
    "duration": 24,
    "thumb": "https://i.ytimg.com/vi/pNeP1eF9DsY/mqdefault.jpg",
-   "views": 1246,
+   "views": 1250,
    "likes": 6,
    "comments": 0
   },
@@ -39,7 +39,7 @@
    "published": "2026-12-19T17:04:27Z",
    "duration": 85,
    "thumb": "https://i.ytimg.com/vi/-mp6HpckGAw/mqdefault.jpg",
-   "views": 1308,
+   "views": 1312,
    "likes": 18,
    "comments": 1
   },
@@ -49,7 +49,7 @@
    "published": "2026-12-18T21:47:54Z",
    "duration": 92,
    "thumb": "https://i.ytimg.com/vi/JUXT36ZD12w/mqdefault.jpg",
-   "views": 1367,
+   "views": 1386,
    "likes": 32,
    "comments": 0
   },
@@ -79,7 +79,7 @@
    "published": "2026-12-16T19:31:30Z",
    "duration": 108,
    "thumb": "https://i.ytimg.com/vi/CYRK5N4erCk/mqdefault.jpg",
-   "views": 1485,
+   "views": 1486,
    "likes": 44,
    "comments": 0
   },
@@ -881,6 +881,28 @@
     "N3a-_tpbg0E": 1261,
     "D6aQmsFkQMs": 1357,
     "CYRK5N4erCk": 1485,
+    "NTTxBq9iUZM": 1284,
+    "NIMKbOUHFgI": 1215,
+    "1Cl7bDr4AZA": 1238,
+    "swZW4oqivxE": 1284,
+    "O0FypmBZ7E4": 20,
+    "udKb8RWEOgM": 156
+   }
+  },
+  {
+   "ts": "2026-12-21T22:38:23.602Z",
+   "views": 13671,
+   "channelViews": 13211,
+   "subs": 11,
+   "videos": 13,
+   "v": {
+    "uJwlJ9RxLMY": 422,
+    "pNeP1eF9DsY": 1250,
+    "-mp6HpckGAw": 1312,
+    "JUXT36ZD12w": 1386,
+    "N3a-_tpbg0E": 1261,
+    "D6aQmsFkQMs": 1357,
+    "CYRK5N4erCk": 1486,
     "NTTxBq9iUZM": 1284,
     "NIMKbOUHFgI": 1215,
     "1Cl7bDr4AZA": 1238,
