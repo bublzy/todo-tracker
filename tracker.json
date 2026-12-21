@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 136,
-  "updated": "2026-12-20T10:45:50.726Z",
+  "nextId": 137,
+  "updated": "2026-12-21T08:28:42.484Z",
   "tasks": [
     {
       "id": 1,
@@ -4944,6 +4944,47 @@
       "updated": "2026-12-20T10:45:50.726Z",
       "started": "2026-12-20T09:27:25.337Z",
       "completed": "2026-12-20T10:45:50.724Z"
+    },
+    {
+      "id": 136,
+      "title": "Interesting Now: камера в телефоне (31 с, луп)",
+      "description": "Почему две трети каждого фото дорисованы: фильтр Байера, дорисовка цветов, муар, склейка кадров",
+      "project": "reels",
+      "tags": [
+        "youtube",
+        "shorts",
+        "interesting-now"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий с лупом",
+          "done": false
+        },
+        {
+          "text": "Английская озвучка",
+          "done": false
+        },
+        {
+          "text": "Графика",
+          "done": false
+        },
+        {
+          "text": "Рендер и проверка",
+          "done": false
+        },
+        {
+          "text": "Отправка и вопрос про загрузку",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-21T08:28:42.482Z",
+      "updated": "2026-12-21T08:28:42.484Z",
+      "started": "2026-12-21T08:28:42.482Z",
+      "completed": null
     }
   ],
   "events": [
@@ -12738,6 +12779,20 @@
       "actor": "claude",
       "msg": "Опубликован на Funny Stuff Zone: youtube.com/shorts/n_veaoNEuMU (31 с, луп, Public, без ограничений).",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-21T08:28:42.484Z",
+      "task": 136,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-21T08:28:42.484Z",
+      "task": 136,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
