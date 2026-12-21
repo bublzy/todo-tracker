@@ -1,25 +1,35 @@
 {
  "version": 1,
- "updated": "2026-12-21T05:36:59.771Z",
+ "updated": "2026-12-21T15:13:46.692Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Interesting Now",
   "handle": "@interestingnowshorts",
   "thumb": "https://yt3.ggpht.com/QhyQxQJZCWbn_LQDqZShnPMUZAFKtW4NH4CbnH9OGG4mElvumk8MfMbTgRCnGok36XMl75rb=s240-c-k-c0x00ffffff-no-rj",
-  "views": 13202,
-  "channelViews": 11917,
+  "views": 13492,
+  "channelViews": 13198,
   "subs": 11,
   "hiddenSubs": false,
-  "videos": 12
+  "videos": 13
  },
  "videos": [
+  {
+   "id": "uJwlJ9RxLMY",
+   "title": "Two thirds of every photo you take is made up 📷 #shorts",
+   "published": "2026-12-21T10:20:33Z",
+   "duration": 32,
+   "thumb": "https://i.ytimg.com/vi/uJwlJ9RxLMY/mqdefault.jpg",
+   "views": 271,
+   "likes": 5,
+   "comments": 0
+  },
   {
    "id": "pNeP1eF9DsY",
    "title": "These headphones delete noise… with MORE noise 🎧 #shorts",
    "published": "2026-12-20T09:26:51Z",
    "duration": 24,
    "thumb": "https://i.ytimg.com/vi/pNeP1eF9DsY/mqdefault.jpg",
-   "views": 1235,
+   "views": 1246,
    "likes": 6,
    "comments": 0
   },
@@ -29,7 +39,7 @@
    "published": "2026-12-19T17:04:27Z",
    "duration": 85,
    "thumb": "https://i.ytimg.com/vi/-mp6HpckGAw/mqdefault.jpg",
-   "views": 1307,
+   "views": 1308,
    "likes": 18,
    "comments": 1
   },
@@ -39,7 +49,7 @@
    "published": "2026-12-18T21:47:54Z",
    "duration": 92,
    "thumb": "https://i.ytimg.com/vi/JUXT36ZD12w/mqdefault.jpg",
-   "views": 1365,
+   "views": 1367,
    "likes": 32,
    "comments": 0
   },
@@ -59,7 +69,7 @@
    "published": "2026-12-17T17:33:45Z",
    "duration": 109,
    "thumb": "https://i.ytimg.com/vi/D6aQmsFkQMs/mqdefault.jpg",
-   "views": 1356,
+   "views": 1357,
    "likes": 21,
    "comments": 1
   },
@@ -79,7 +89,7 @@
    "published": "2026-12-15T20:59:27Z",
    "duration": 111,
    "thumb": "https://i.ytimg.com/vi/NTTxBq9iUZM/mqdefault.jpg",
-   "views": 1281,
+   "views": 1284,
    "likes": 30,
    "comments": 0
   },
@@ -109,7 +119,7 @@
    "published": "2026-12-12T19:54:54Z",
    "duration": 79,
    "thumb": "https://i.ytimg.com/vi/swZW4oqivxE/mqdefault.jpg",
-   "views": 1283,
+   "views": 1284,
    "likes": 28,
    "comments": 2
   },
@@ -334,17 +344,6 @@
   },
   {
    "ts": "2026-12-06T17:51:21.377Z",
-   "views": 159,
-   "channelViews": 159,
-   "subs": 1,
-   "videos": 2,
-   "v": {
-    "O0FypmBZ7E4": 16,
-    "udKb8RWEOgM": 143
-   }
-  },
-  {
-   "ts": "2026-12-07T00:12:09.841Z",
    "views": 159,
    "channelViews": 159,
    "subs": 1,
@@ -864,6 +863,28 @@
     "NIMKbOUHFgI": 1215,
     "1Cl7bDr4AZA": 1238,
     "swZW4oqivxE": 1283,
+    "O0FypmBZ7E4": 20,
+    "udKb8RWEOgM": 156
+   }
+  },
+  {
+   "ts": "2026-12-21T15:13:46.692Z",
+   "views": 13492,
+   "channelViews": 13198,
+   "subs": 11,
+   "videos": 13,
+   "v": {
+    "uJwlJ9RxLMY": 271,
+    "pNeP1eF9DsY": 1246,
+    "-mp6HpckGAw": 1308,
+    "JUXT36ZD12w": 1367,
+    "N3a-_tpbg0E": 1261,
+    "D6aQmsFkQMs": 1357,
+    "CYRK5N4erCk": 1485,
+    "NTTxBq9iUZM": 1284,
+    "NIMKbOUHFgI": 1215,
+    "1Cl7bDr4AZA": 1238,
+    "swZW4oqivxE": 1284,
     "O0FypmBZ7E4": 20,
     "udKb8RWEOgM": 156
    }
