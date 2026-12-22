@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 140,
-  "updated": "2026-12-22T19:32:59.343Z",
+  "updated": "2026-12-22T19:36:24.141Z",
   "tasks": [
     {
       "id": 1,
@@ -5068,7 +5068,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 80,
+      "progress": 100,
       "steps": [
         {
           "text": "Выбрать тему",
@@ -5088,12 +5088,12 @@
         },
         {
           "text": "Отправка и вопрос про загрузку",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-22T17:46:27.177Z",
-      "updated": "2026-12-22T19:32:59.342Z",
+      "updated": "2026-12-22T19:36:24.139Z",
       "started": "2026-12-22T17:46:27.177Z",
       "completed": null
     }
@@ -13233,6 +13233,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 80
+    },
+    {
+      "ts": "2026-12-22T19:36:24.139Z",
+      "task": 139,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Отправка и вопрос про загрузку",
+      "progress": 100
     }
   ]
 }
