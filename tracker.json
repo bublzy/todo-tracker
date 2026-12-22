@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 143,
-  "updated": "2026-12-22T21:57:25.306Z",
+  "updated": "2026-12-22T21:57:29.983Z",
   "tasks": [
     {
       "id": 1,
@@ -5189,7 +5189,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 67,
+      "progress": 83,
       "steps": [
         {
           "text": "Сценарий и голоса",
@@ -5209,7 +5209,7 @@
         },
         {
           "text": "Подписи, звук, луп",
-          "done": false
+          "done": true
         },
         {
           "text": "Отправка и вопрос про загрузку",
@@ -5218,7 +5218,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-22T21:30:45.097Z",
-      "updated": "2026-12-22T21:57:25.303Z",
+      "updated": "2026-12-22T21:57:29.979Z",
       "started": "2026-12-22T21:30:45.097Z",
       "completed": null
     }
@@ -13627,6 +13627,14 @@
       "actor": "claude",
       "msg": "Полный рендер",
       "progress": 67
+    },
+    {
+      "ts": "2026-12-22T21:57:29.979Z",
+      "task": 142,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Подписи, звук, луп",
+      "progress": 83
     }
   ]
 }
