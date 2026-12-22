@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 142,
-  "updated": "2026-12-22T20:50:01.715Z",
+  "updated": "2026-12-22T20:50:06.054Z",
   "tasks": [
     {
       "id": 1,
@@ -5149,11 +5149,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Выбрать тему",
-          "done": false
+          "done": true
         },
         {
           "text": "Проверить факты, сценарий и озвучка 61 с",
@@ -5174,7 +5174,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-22T20:38:27.396Z",
-      "updated": "2026-12-22T20:50:01.713Z",
+      "updated": "2026-12-22T20:50:06.053Z",
       "started": "2026-12-22T20:38:27.396Z",
       "completed": null
     }
@@ -13445,6 +13445,14 @@
       "actor": "claude",
       "msg": "Тема: 61 секунда в твоём теле",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-22T20:50:06.053Z",
+      "task": 141,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Выбрать тему",
+      "progress": 20
     }
   ]
 }
