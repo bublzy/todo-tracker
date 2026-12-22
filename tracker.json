@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 140,
-  "updated": "2026-12-22T18:01:13.240Z",
+  "updated": "2026-12-22T18:01:17.380Z",
   "tasks": [
     {
       "id": 1,
@@ -5067,7 +5067,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 80,
       "steps": [
         {
@@ -5093,7 +5093,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-22T17:46:27.177Z",
-      "updated": "2026-12-22T18:01:13.238Z",
+      "updated": "2026-12-22T18:01:17.378Z",
       "started": "2026-12-22T17:46:27.177Z",
       "completed": null
     }
@@ -13217,6 +13217,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Рендер, звук, проверка лупа",
+      "progress": 80
+    },
+    {
+      "ts": "2026-12-22T18:01:17.378Z",
+      "task": 139,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Ролик готов (31 с, луп, -16 LUFS). Жду ответа, загружать ли на Interesting Now",
       "progress": 80
     }
   ]
