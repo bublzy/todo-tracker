@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 141,
-  "updated": "2026-12-22T19:59:10.371Z",
+  "updated": "2026-12-22T19:59:15.457Z",
   "tasks": [
     {
       "id": 1,
@@ -5104,7 +5104,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 83,
       "steps": [
         {
@@ -5134,7 +5134,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-22T19:39:33.342Z",
-      "updated": "2026-12-22T19:59:10.370Z",
+      "updated": "2026-12-22T19:59:15.455Z",
       "started": "2026-12-22T19:39:33.342Z",
       "completed": null
     }
@@ -13343,6 +13343,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Подписи, звук, луп",
+      "progress": 83
+    },
+    {
+      "ts": "2026-12-22T19:59:15.455Z",
+      "task": 140,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Ролик готов (31 с, луп, -16 LUFS). Жду ответа, загружать ли на Funny Stuff Zone",
       "progress": 83
     }
   ]
