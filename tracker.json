@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 142,
-  "updated": "2026-12-22T21:21:18.497Z",
+  "updated": "2026-12-22T21:24:57.520Z",
   "tasks": [
     {
       "id": 1,
@@ -5148,7 +5148,7 @@
         "наука"
       ],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 80,
       "steps": [
         {
@@ -5174,7 +5174,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-22T20:38:27.396Z",
-      "updated": "2026-12-22T21:21:18.496Z",
+      "updated": "2026-12-22T21:24:57.518Z",
       "started": "2026-12-22T20:38:27.396Z",
       "completed": null
     }
@@ -13484,6 +13484,14 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "Ролик готов (61 с, луп, -16 LUFS). Жду ответа, загружать ли на Interesting Now",
+      "progress": 80
+    },
+    {
+      "ts": "2026-12-22T21:24:57.518Z",
+      "task": 141,
+      "type": "started",
+      "actor": "claude",
+      "msg": "Получил «да», загружаю",
       "progress": 80
     }
   ]
