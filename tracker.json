@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 142,
-  "updated": "2026-12-22T21:26:49.244Z",
+  "nextId": 143,
+  "updated": "2026-12-22T21:30:45.099Z",
   "tasks": [
     {
       "id": 1,
@@ -5177,6 +5177,50 @@
       "updated": "2026-12-22T21:26:49.244Z",
       "started": "2026-12-22T20:38:27.396Z",
       "completed": "2026-12-22T21:26:49.242Z"
+    },
+    {
+      "id": 142,
+      "title": "Funny Stuff Zone: подарок под ёлкой мяукает (31 с, луп)",
+      "description": "",
+      "project": "reels",
+      "tags": [
+        "youtube",
+        "коты"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и голоса",
+          "done": false
+        },
+        {
+          "text": "Ёлка, подарки и сцены",
+          "done": false
+        },
+        {
+          "text": "Пробные кадры",
+          "done": false
+        },
+        {
+          "text": "Полный рендер",
+          "done": false
+        },
+        {
+          "text": "Подписи, звук, луп",
+          "done": false
+        },
+        {
+          "text": "Отправка и вопрос про загрузку",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-22T21:30:45.097Z",
+      "updated": "2026-12-22T21:30:45.099Z",
+      "started": "2026-12-22T21:30:45.097Z",
+      "completed": null
     }
   ],
   "events": [
@@ -13509,6 +13553,20 @@
       "actor": "claude",
       "msg": "Опубликован на Interesting Now: https://youtube.com/shorts/sSNm3sbkD24 (61 с, луп)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-22T21:30:45.099Z",
+      "task": 142,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-22T21:30:45.099Z",
+      "task": 142,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
