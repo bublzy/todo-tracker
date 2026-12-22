@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 143,
-  "updated": "2026-12-22T21:51:42.142Z",
+  "updated": "2026-12-22T21:51:56.547Z",
   "tasks": [
     {
       "id": 1,
@@ -5189,11 +5189,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Сценарий и голоса",
-          "done": false
+          "done": true
         },
         {
           "text": "Ёлка, подарки и сцены",
@@ -5218,7 +5218,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-22T21:30:45.097Z",
-      "updated": "2026-12-22T21:51:42.110Z",
+      "updated": "2026-12-22T21:51:56.535Z",
       "started": "2026-12-22T21:30:45.097Z",
       "completed": null
     }
@@ -13581,6 +13581,14 @@
       "type": "edited",
       "actor": "claude",
       "msg": "изменено: теги"
+    },
+    {
+      "ts": "2026-12-22T21:51:56.535Z",
+      "task": 142,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и голоса",
+      "progress": 17
     }
   ]
 }
