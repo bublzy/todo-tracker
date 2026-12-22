@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 143,
-  "updated": "2026-12-22T21:57:29.983Z",
+  "updated": "2026-12-22T21:59:03.597Z",
   "tasks": [
     {
       "id": 1,
@@ -5188,7 +5188,7 @@
         "коты"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 83,
       "steps": [
         {
@@ -5218,7 +5218,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-22T21:30:45.097Z",
-      "updated": "2026-12-22T21:57:29.979Z",
+      "updated": "2026-12-22T21:59:03.595Z",
       "started": "2026-12-22T21:30:45.097Z",
       "completed": null
     }
@@ -13634,6 +13634,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Подписи, звук, луп",
+      "progress": 83
+    },
+    {
+      "ts": "2026-12-22T21:59:03.595Z",
+      "task": 142,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Ролик готов и отправлен, жду «да» на загрузку",
       "progress": 83
     }
   ]
