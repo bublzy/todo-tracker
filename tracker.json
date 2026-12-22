@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 141,
-  "updated": "2026-12-22T20:05:52.596Z",
+  "nextId": 142,
+  "updated": "2026-12-22T20:38:27.397Z",
   "tasks": [
     {
       "id": 1,
@@ -5137,6 +5137,46 @@
       "updated": "2026-12-22T20:05:52.596Z",
       "started": "2026-12-22T19:39:33.342Z",
       "completed": "2026-12-22T20:05:52.595Z"
+    },
+    {
+      "id": 141,
+      "title": "Interesting Now: научный шортс на 61 секунду (луп)",
+      "description": "",
+      "project": "reels",
+      "tags": [
+        "youtube",
+        "наука"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Выбрать тему",
+          "done": false
+        },
+        {
+          "text": "Проверить факты, сценарий и озвучка 61 с",
+          "done": false
+        },
+        {
+          "text": "Сцены",
+          "done": false
+        },
+        {
+          "text": "Рендер, звук, проверка лупа",
+          "done": false
+        },
+        {
+          "text": "Отправка и вопрос про загрузку",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-22T20:38:27.396Z",
+      "updated": "2026-12-22T20:38:27.397Z",
+      "started": "2026-12-22T20:38:27.396Z",
+      "completed": null
     }
   ],
   "events": [
@@ -13375,6 +13415,20 @@
       "actor": "claude",
       "msg": "Опубликован на Funny Stuff Zone: https://youtube.com/shorts/PhcpsFKDbbM (31 с, луп)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-22T20:38:27.397Z",
+      "task": 141,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-22T20:38:27.397Z",
+      "task": 141,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
