@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 142,
-  "updated": "2026-12-22T21:01:59.753Z",
+  "updated": "2026-12-22T21:21:13.514Z",
   "tasks": [
     {
       "id": 1,
@@ -5149,7 +5149,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 60,
+      "progress": 80,
       "steps": [
         {
           "text": "Выбрать тему",
@@ -5165,7 +5165,7 @@
         },
         {
           "text": "Рендер, звук, проверка лупа",
-          "done": false
+          "done": true
         },
         {
           "text": "Отправка и вопрос про загрузку",
@@ -5174,7 +5174,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-22T20:38:27.396Z",
-      "updated": "2026-12-22T21:01:59.751Z",
+      "updated": "2026-12-22T21:21:13.512Z",
       "started": "2026-12-22T20:38:27.396Z",
       "completed": null
     }
@@ -13469,6 +13469,14 @@
       "actor": "claude",
       "msg": "Сцены",
       "progress": 60
+    },
+    {
+      "ts": "2026-12-22T21:21:13.512Z",
+      "task": 141,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер, звук, проверка лупа",
+      "progress": 80
     }
   ]
 }
