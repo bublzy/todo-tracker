@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 146,
-  "updated": "2026-12-23T09:55:27.637Z",
+  "nextId": 147,
+  "updated": "2026-12-23T19:30:49.335Z",
   "tasks": [
     {
       "id": 1,
@@ -5335,6 +5335,47 @@
       "updated": "2026-12-23T09:55:27.637Z",
       "started": "2026-12-23T09:48:06.240Z",
       "completed": "2026-12-23T09:55:27.635Z"
+    },
+    {
+      "id": 146,
+      "title": "Funny Stuff Zone: новый ролик с котами на ночь 24.12 (от 60 с, затравка, луп)",
+      "description": "Выход между 00:00 и 02:00 МСК, отложенная публикация",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и реплики",
+          "done": false
+        },
+        {
+          "text": "Голоса",
+          "done": false
+        },
+        {
+          "text": "Сцены и пробные кадры",
+          "done": false
+        },
+        {
+          "text": "Рендер",
+          "done": false
+        },
+        {
+          "text": "Монтаж, звук, проверка",
+          "done": false
+        },
+        {
+          "text": "Поставить на отложенную публикацию",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-23T19:30:49.333Z",
+      "updated": "2026-12-23T19:30:49.335Z",
+      "started": "2026-12-23T19:30:49.333Z",
+      "completed": null
     }
   ],
   "events": [
@@ -13980,6 +14021,20 @@
       "actor": "claude",
       "msg": "Старую версию оставили: просмотры пошли (13 → 70 за полчаса). Новая копия приватная, без расписания",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-23T19:30:49.335Z",
+      "task": 146,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-23T19:30:49.335Z",
+      "task": 146,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
