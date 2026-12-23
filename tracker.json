@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 143,
-  "updated": "2026-12-23T08:40:22.705Z",
+  "updated": "2026-12-23T08:41:52.011Z",
   "tasks": [
     {
       "id": 1,
@@ -5188,7 +5188,7 @@
         "коты"
       ],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 83,
       "steps": [
         {
@@ -5218,7 +5218,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-22T21:30:45.097Z",
-      "updated": "2026-12-23T08:40:22.704Z",
+      "updated": "2026-12-23T08:41:52.010Z",
       "started": "2026-12-22T21:30:45.097Z",
       "completed": null
     }
@@ -13666,6 +13666,14 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "«да» на загрузку есть, Chrome не подключён (список браузеров пуст). Жду подключения",
+      "progress": 83
+    },
+    {
+      "ts": "2026-12-23T08:41:52.010Z",
+      "task": 142,
+      "type": "started",
+      "actor": "claude",
+      "msg": "Chrome подключён, загружаю",
       "progress": 83
     }
   ]
