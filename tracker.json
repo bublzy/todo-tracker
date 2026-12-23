@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 146,
-  "updated": "2026-12-23T09:48:58.722Z",
+  "updated": "2026-12-23T09:49:43.062Z",
   "tasks": [
     {
       "id": 1,
@@ -5315,11 +5315,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 33,
       "steps": [
         {
           "text": "Проверить файл",
-          "done": false
+          "done": true
         },
         {
           "text": "Загрузить заново с отложенной публикацией",
@@ -5332,7 +5332,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-23T09:48:06.240Z",
-      "updated": "2026-12-23T09:48:06.242Z",
+      "updated": "2026-12-23T09:49:43.061Z",
       "started": "2026-12-23T09:48:06.240Z",
       "completed": null
     }
@@ -13940,6 +13940,14 @@
       "actor": "claude",
       "msg": "Стоит на отложенной публикации 24.12, 01:00 МСК: https://youtube.com/shorts/ygWYc-MbY7g",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-23T09:49:43.061Z",
+      "task": 145,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Проверить файл",
+      "progress": 33
     }
   ]
 }
