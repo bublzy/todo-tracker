@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 147,
-  "updated": "2026-12-23T20:13:50.936Z",
+  "updated": "2026-12-23T20:13:54.518Z",
   "tasks": [
     {
       "id": 1,
@@ -5343,7 +5343,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -5373,9 +5373,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-23T19:30:49.333Z",
-      "updated": "2026-12-23T20:13:50.935Z",
+      "updated": "2026-12-23T20:13:54.518Z",
       "started": "2026-12-23T19:30:49.333Z",
-      "completed": null
+      "completed": "2026-12-23T20:13:54.516Z"
     }
   ],
   "events": [
@@ -14082,6 +14082,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Поставить на отложенную публикацию — 24.12, 00:30 МСК",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-23T20:13:54.518Z",
+      "task": 146,
+      "type": "done",
+      "actor": "claude",
+      "msg": "«I have 2 cats. They counted 5.»: 62,5 с, петля. Поставлен на 24.12, 00:30 МСК: https://youtube.com/shorts/_oUloXio0ew",
       "progress": 100
     }
   ]
