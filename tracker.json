@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 143,
-  "updated": "2026-12-23T08:44:50.255Z",
+  "nextId": 144,
+  "updated": "2026-12-23T09:09:35.339Z",
   "tasks": [
     {
       "id": 1,
@@ -5221,6 +5221,50 @@
       "updated": "2026-12-23T08:44:50.255Z",
       "started": "2026-12-22T21:30:45.097Z",
       "completed": "2026-12-23T08:44:50.253Z"
+    },
+    {
+      "id": 143,
+      "title": "Interesting Now: мяч сквозь всю Землю (от 60 с, затравка, луп)",
+      "description": "Научный шортс: мяч падает от полюса до полюса и возвращается. В первом кадре спрятан штамп, который раскрывается в конце",
+      "project": "reels",
+      "tags": [
+        "youtube",
+        "наука"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Факты и сценарий",
+          "done": false
+        },
+        {
+          "text": "Озвучка",
+          "done": false
+        },
+        {
+          "text": "Сцены в 3D",
+          "done": false
+        },
+        {
+          "text": "Пробные кадры и правки",
+          "done": false
+        },
+        {
+          "text": "Рендер, звук, луп",
+          "done": false
+        },
+        {
+          "text": "Отправка и вопрос про загрузку",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-23T09:09:35.338Z",
+      "updated": "2026-12-23T09:09:35.339Z",
+      "started": "2026-12-23T09:09:35.338Z",
+      "completed": null
     }
   ],
   "events": [
@@ -13691,6 +13735,20 @@
       "actor": "claude",
       "msg": "Опубликовано на Funny Stuff Zone: https://youtube.com/shorts/AoWeVDbjj4E (62 с, луп)",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-23T09:09:35.339Z",
+      "task": 143,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-23T09:09:35.339Z",
+      "task": 143,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
