@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 146,
-  "updated": "2026-12-23T09:48:55.235Z",
+  "updated": "2026-12-23T09:48:58.722Z",
   "tasks": [
     {
       "id": 1,
@@ -5232,7 +5232,7 @@
         "наука"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -5262,9 +5262,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-23T09:09:35.338Z",
-      "updated": "2026-12-23T09:48:55.234Z",
+      "updated": "2026-12-23T09:48:58.722Z",
       "started": "2026-12-23T09:09:35.338Z",
-      "completed": null
+      "completed": "2026-12-23T09:48:58.721Z"
     },
     {
       "id": 144,
@@ -13931,6 +13931,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Отправка и вопрос про загрузку",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-23T09:48:58.722Z",
+      "task": 143,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Стоит на отложенной публикации 24.12, 01:00 МСК: https://youtube.com/shorts/ygWYc-MbY7g",
       "progress": 100
     }
   ]
