@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 143,
-  "updated": "2026-12-23T08:38:59.988Z",
+  "updated": "2026-12-23T08:39:15.584Z",
   "tasks": [
     {
       "id": 1,
@@ -5188,7 +5188,7 @@
         "коты"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 83,
       "steps": [
         {
@@ -5218,7 +5218,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-22T21:30:45.097Z",
-      "updated": "2026-12-23T08:38:59.986Z",
+      "updated": "2026-12-23T08:39:15.583Z",
       "started": "2026-12-22T21:30:45.097Z",
       "completed": null
     }
@@ -13650,6 +13650,14 @@
       "type": "started",
       "actor": "claude",
       "msg": "Получил «да», загружаю",
+      "progress": 83
+    },
+    {
+      "ts": "2026-12-23T08:39:15.583Z",
+      "task": 142,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Разрешение на загрузку есть, но расширение Claude в Chrome не подключено. Жду подключения",
       "progress": 83
     }
   ]
