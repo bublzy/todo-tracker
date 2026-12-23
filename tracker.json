@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 143,
-  "updated": "2026-12-23T08:43:27.977Z",
+  "updated": "2026-12-23T08:44:50.255Z",
   "tasks": [
     {
       "id": 1,
@@ -5188,7 +5188,7 @@
         "коты"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -5218,9 +5218,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-22T21:30:45.097Z",
-      "updated": "2026-12-23T08:43:27.975Z",
+      "updated": "2026-12-23T08:44:50.255Z",
       "started": "2026-12-22T21:30:45.097Z",
-      "completed": null
+      "completed": "2026-12-23T08:44:50.253Z"
     }
   ],
   "events": [
@@ -13682,6 +13682,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Отправка и вопрос про загрузку",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-23T08:44:50.255Z",
+      "task": 142,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликовано на Funny Stuff Zone: https://youtube.com/shorts/AoWeVDbjj4E (62 с, луп)",
       "progress": 100
     }
   ]
