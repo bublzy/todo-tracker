@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 145,
-  "updated": "2026-12-23T09:47:25.763Z",
+  "updated": "2026-12-23T09:47:36.051Z",
   "tasks": [
     {
       "id": 1,
@@ -5287,11 +5287,15 @@
         {
           "text": "Удалить старую версию после подтверждения",
           "done": false
+        },
+        {
+          "text": "Проверить файл",
+          "done": false
         }
       ],
       "actor": "claude",
       "created": "2026-12-23T09:47:25.762Z",
-      "updated": "2026-12-23T09:47:25.763Z",
+      "updated": "2026-12-23T09:47:36.050Z",
       "started": "2026-12-23T09:47:25.762Z",
       "completed": null
     }
@@ -13838,6 +13842,14 @@
       "task": 144,
       "type": "started",
       "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-23T09:47:36.050Z",
+      "task": 144,
+      "type": "edited",
+      "actor": "claude",
+      "msg": "добавлен шаг: Проверить файл",
       "progress": 0
     }
   ]
