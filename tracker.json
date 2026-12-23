@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 145,
-  "updated": "2026-12-23T09:47:43.723Z",
+  "updated": "2026-12-23T09:48:02.351Z",
   "tasks": [
     {
       "id": 1,
@@ -5273,7 +5273,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "deleted",
       "progress": 0,
       "steps": [
         {
@@ -5303,7 +5303,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-23T09:47:25.762Z",
-      "updated": "2026-12-23T09:47:43.722Z",
+      "updated": "2026-12-23T09:48:02.350Z",
       "started": "2026-12-23T09:47:25.762Z",
       "completed": null
     }
@@ -13875,6 +13875,12 @@
       "actor": "claude",
       "msg": "добавлен шаг: Удалить старую версию после подтверждения",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-23T09:48:02.350Z",
+      "task": 144,
+      "type": "deleted",
+      "actor": "claude"
     }
   ]
 }
