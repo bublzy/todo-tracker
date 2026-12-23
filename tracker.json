@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 145,
-  "updated": "2026-12-23T09:48:02.351Z",
+  "nextId": 146,
+  "updated": "2026-12-23T09:48:06.242Z",
   "tasks": [
     {
       "id": 1,
@@ -5305,6 +5305,35 @@
       "created": "2026-12-23T09:47:25.762Z",
       "updated": "2026-12-23T09:48:02.350Z",
       "started": "2026-12-23T09:47:25.762Z",
+      "completed": null
+    },
+    {
+      "id": 145,
+      "title": "Funny Stuff Zone: перевыложить «The Present» в ночное окно",
+      "description": "Новая копия ролика на отложенную публикацию, старая удаляется после подтверждения",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Проверить файл",
+          "done": false
+        },
+        {
+          "text": "Загрузить заново с отложенной публикацией",
+          "done": false
+        },
+        {
+          "text": "Удалить старую версию после подтверждения",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-23T09:48:06.240Z",
+      "updated": "2026-12-23T09:48:06.242Z",
+      "started": "2026-12-23T09:48:06.240Z",
       "completed": null
     }
   ],
@@ -13881,6 +13910,20 @@
       "task": 144,
       "type": "deleted",
       "actor": "claude"
+    },
+    {
+      "ts": "2026-12-23T09:48:06.242Z",
+      "task": 145,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-23T09:48:06.242Z",
+      "task": 145,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
