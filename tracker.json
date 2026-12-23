@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 143,
-  "updated": "2026-12-23T08:41:52.011Z",
+  "updated": "2026-12-23T08:43:27.977Z",
   "tasks": [
     {
       "id": 1,
@@ -5189,7 +5189,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 83,
+      "progress": 100,
       "steps": [
         {
           "text": "Сценарий и голоса",
@@ -5213,12 +5213,12 @@
         },
         {
           "text": "Отправка и вопрос про загрузку",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-22T21:30:45.097Z",
-      "updated": "2026-12-23T08:41:52.010Z",
+      "updated": "2026-12-23T08:43:27.975Z",
       "started": "2026-12-22T21:30:45.097Z",
       "completed": null
     }
@@ -13675,6 +13675,14 @@
       "actor": "claude",
       "msg": "Chrome подключён, загружаю",
       "progress": 83
+    },
+    {
+      "ts": "2026-12-23T08:43:27.975Z",
+      "task": 142,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Отправка и вопрос про загрузку",
+      "progress": 100
     }
   ]
 }
