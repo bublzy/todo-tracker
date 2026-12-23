@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 147,
-  "updated": "2026-12-23T19:30:49.335Z",
+  "updated": "2026-12-23T19:35:50.792Z",
   "tasks": [
     {
       "id": 1,
@@ -5344,11 +5344,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Сценарий и реплики",
-          "done": false
+          "done": true
         },
         {
           "text": "Голоса",
@@ -5373,7 +5373,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-23T19:30:49.333Z",
-      "updated": "2026-12-23T19:30:49.335Z",
+      "updated": "2026-12-23T19:35:50.790Z",
       "started": "2026-12-23T19:30:49.333Z",
       "completed": null
     }
@@ -14035,6 +14035,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-23T19:35:50.790Z",
+      "task": 146,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и реплики — Зеркало: «COUNT THE CATS», пятый кот прячется в ёлке с первой секунды",
+      "progress": 17
     }
   ]
 }
