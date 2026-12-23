@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 146,
-  "updated": "2026-12-23T09:51:49.672Z",
+  "updated": "2026-12-23T09:51:53.484Z",
   "tasks": [
     {
       "id": 1,
@@ -5314,7 +5314,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 67,
       "steps": [
         {
@@ -5332,7 +5332,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-23T09:48:06.240Z",
-      "updated": "2026-12-23T09:51:49.670Z",
+      "updated": "2026-12-23T09:51:53.482Z",
       "started": "2026-12-23T09:48:06.240Z",
       "completed": null
     }
@@ -13955,6 +13955,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Загрузить заново с отложенной публикацией — Новая копия стоит на 24.12, 02:00 МСК",
+      "progress": 67
+    },
+    {
+      "ts": "2026-12-23T09:51:53.482Z",
+      "task": 145,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду подтверждения удаления старой версии (44 просмотра, растут)",
       "progress": 67
     }
   ]
