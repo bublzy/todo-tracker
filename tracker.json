@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 150,
-  "updated": "2026-12-24T21:17:14.879Z",
+  "updated": "2026-12-24T21:19:14.270Z",
   "tasks": [
     {
       "id": 1,
@@ -5463,7 +5463,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 83,
+      "progress": 100,
       "steps": [
         {
           "text": "Сценарий и реплики",
@@ -5487,12 +5487,12 @@
         },
         {
           "text": "Отложенная публикация",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-24T20:54:17.968Z",
-      "updated": "2026-12-24T21:17:14.878Z",
+      "updated": "2026-12-24T21:19:14.268Z",
       "started": "2026-12-24T20:54:17.968Z",
       "completed": null
     }
@@ -14492,6 +14492,14 @@
       "actor": "claude",
       "msg": "Монтаж, звук, проверка — 61,25 с, -15,9 LUFS, шов петли чистый",
       "progress": 83
+    },
+    {
+      "ts": "2026-12-24T21:19:14.268Z",
+      "task": 149,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Отложенная публикация — 25.12 01:30 МСК https://youtube.com/shorts/wS8cFCrgsqk",
+      "progress": 100
     }
   ]
 }
