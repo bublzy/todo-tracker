@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 149,
-  "updated": "2026-12-24T20:42:40.008Z",
+  "updated": "2026-12-24T20:45:22.232Z",
   "tasks": [
     {
       "id": 1,
@@ -5384,7 +5384,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 83,
       "steps": [
         {
@@ -5414,7 +5414,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-24T16:49:14.489Z",
-      "updated": "2026-12-24T20:42:40.006Z",
+      "updated": "2026-12-24T20:45:22.230Z",
       "started": "2026-12-24T16:49:14.489Z",
       "completed": null
     },
@@ -14366,6 +14366,13 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "Обе версии ролика про точку готовы, жду согласия на публикацию",
+      "progress": 83
+    },
+    {
+      "ts": "2026-12-24T20:45:22.230Z",
+      "task": 147,
+      "type": "started",
+      "actor": "claude",
       "progress": 83
     }
   ]
