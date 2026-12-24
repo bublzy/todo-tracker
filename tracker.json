@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 149,
-  "updated": "2026-12-24T17:40:59.814Z",
+  "updated": "2026-12-24T19:26:28.022Z",
   "tasks": [
     {
       "id": 1,
@@ -5425,7 +5425,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 60,
       "steps": [
         {
@@ -5451,7 +5451,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-24T17:07:32.740Z",
-      "updated": "2026-12-24T17:40:59.813Z",
+      "updated": "2026-12-24T19:26:28.021Z",
       "started": "2026-12-24T17:07:32.740Z",
       "completed": null
     }
@@ -14313,6 +14313,13 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "Жду решения, как открыть новый канал, и публикацию русского ролика",
+      "progress": 60
+    },
+    {
+      "ts": "2026-12-24T19:26:28.021Z",
+      "task": 148,
+      "type": "started",
+      "actor": "claude",
       "progress": 60
     }
   ]
