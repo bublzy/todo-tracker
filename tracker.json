@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 149,
-  "updated": "2026-12-24T20:49:38.409Z",
+  "nextId": 150,
+  "updated": "2026-12-24T20:54:17.970Z",
   "tasks": [
     {
       "id": 1,
@@ -5454,6 +5454,47 @@
       "updated": "2026-12-24T20:41:10.130Z",
       "started": "2026-12-24T17:07:32.740Z",
       "completed": "2026-12-24T20:41:10.121Z"
+    },
+    {
+      "id": 149,
+      "title": "Funny Stuff Zone: коты сторожат печенье Санты (ночь 25.12, 01:30)",
+      "description": "",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и реплики",
+          "done": false
+        },
+        {
+          "text": "Голоса",
+          "done": false
+        },
+        {
+          "text": "Сцены и пробные кадры",
+          "done": false
+        },
+        {
+          "text": "Рендер",
+          "done": false
+        },
+        {
+          "text": "Монтаж, звук, проверка",
+          "done": false
+        },
+        {
+          "text": "Отложенная публикация",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-24T20:54:17.968Z",
+      "updated": "2026-12-24T20:54:17.970Z",
+      "started": "2026-12-24T20:54:17.968Z",
+      "completed": null
     }
   ],
   "events": [
@@ -14390,6 +14431,20 @@
       "actor": "claude",
       "msg": "Ролик про точку на двух языках стоит в расписании на 27 декабря",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-24T20:54:17.970Z",
+      "task": 149,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-24T20:54:17.970Z",
+      "task": 149,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
