@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 150,
-  "updated": "2026-12-24T21:05:11.306Z",
+  "updated": "2026-12-24T21:05:14.902Z",
   "tasks": [
     {
       "id": 1,
@@ -5463,7 +5463,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 17,
+      "progress": 33,
       "steps": [
         {
           "text": "Сценарий и реплики",
@@ -5471,7 +5471,7 @@
         },
         {
           "text": "Голоса",
-          "done": false
+          "done": true
         },
         {
           "text": "Сцены и пробные кадры",
@@ -5492,7 +5492,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-24T20:54:17.968Z",
-      "updated": "2026-12-24T21:05:11.305Z",
+      "updated": "2026-12-24T21:05:14.900Z",
       "started": "2026-12-24T20:54:17.968Z",
       "completed": null
     }
@@ -14453,6 +14453,14 @@
       "actor": "claude",
       "msg": "Сценарий и реплики — сценарий: кто съел печенье Санты, 61 с",
       "progress": 17
+    },
+    {
+      "ts": "2026-12-24T21:05:14.900Z",
+      "task": 149,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Голоса",
+      "progress": 33
     }
   ]
 }
