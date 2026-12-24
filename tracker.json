@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 148,
-  "updated": "2026-12-24T16:49:14.492Z",
+  "updated": "2026-12-24T16:54:10.390Z",
   "tasks": [
     {
       "id": 1,
@@ -5385,11 +5385,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Разобрать удержание в Studio",
-          "done": false
+          "done": true
         },
         {
           "text": "Тема и сценарий",
@@ -5414,7 +5414,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-24T16:49:14.489Z",
-      "updated": "2026-12-24T16:49:14.492Z",
+      "updated": "2026-12-24T16:54:10.387Z",
       "started": "2026-12-24T16:49:14.489Z",
       "completed": null
     }
@@ -14146,6 +14146,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-24T16:54:10.387Z",
+      "task": 147,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Разобрать удержание в Studio — Английские ролики сначала показывались русской аудитории; из «61 секунды» две трети уходят за 13 с",
+      "progress": 17
     }
   ]
 }
