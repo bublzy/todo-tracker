@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 148,
-  "updated": "2026-12-24T17:02:22.079Z",
+  "updated": "2026-12-24T17:02:25.889Z",
   "tasks": [
     {
       "id": 1,
@@ -5385,7 +5385,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 33,
+      "progress": 50,
       "steps": [
         {
           "text": "Разобрать удержание в Studio",
@@ -5397,7 +5397,7 @@
         },
         {
           "text": "Голос",
-          "done": false
+          "done": true
         },
         {
           "text": "Сцены и пробные кадры",
@@ -5414,7 +5414,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-24T16:49:14.489Z",
-      "updated": "2026-12-24T17:02:22.077Z",
+      "updated": "2026-12-24T17:02:25.887Z",
       "started": "2026-12-24T16:49:14.489Z",
       "completed": null
     }
@@ -14169,6 +14169,14 @@
       "actor": "claude",
       "msg": "Тема и сценарий — Stare at this dot: три обмана зрения",
       "progress": 33
+    },
+    {
+      "ts": "2026-12-24T17:02:25.887Z",
+      "task": 147,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Голос — 24 реплики, английский",
+      "progress": 50
     }
   ]
 }
