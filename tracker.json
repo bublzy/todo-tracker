@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 148,
-  "updated": "2026-12-24T16:54:14.060Z",
+  "updated": "2026-12-24T17:02:22.079Z",
   "tasks": [
     {
       "id": 1,
@@ -5385,7 +5385,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 17,
+      "progress": 33,
       "steps": [
         {
           "text": "Разобрать удержание в Studio",
@@ -5393,7 +5393,7 @@
         },
         {
           "text": "Тема и сценарий",
-          "done": false
+          "done": true
         },
         {
           "text": "Голос",
@@ -5414,7 +5414,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-24T16:49:14.489Z",
-      "updated": "2026-12-24T16:54:14.058Z",
+      "updated": "2026-12-24T17:02:22.077Z",
       "started": "2026-12-24T16:49:14.489Z",
       "completed": null
     }
@@ -14161,6 +14161,14 @@
       "type": "edited",
       "actor": "claude",
       "msg": "изменено: название"
+    },
+    {
+      "ts": "2026-12-24T17:02:22.077Z",
+      "task": 147,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Тема и сценарий — Stare at this dot: три обмана зрения",
+      "progress": 33
     }
   ]
 }
