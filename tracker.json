@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 149,
-  "updated": "2026-12-24T17:17:36.013Z",
+  "updated": "2026-12-24T17:20:51.527Z",
   "tasks": [
     {
       "id": 1,
@@ -5425,7 +5425,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 40,
       "steps": [
         {
@@ -5451,7 +5451,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-24T17:07:32.740Z",
-      "updated": "2026-12-24T17:17:36.012Z",
+      "updated": "2026-12-24T17:20:51.525Z",
       "started": "2026-12-24T17:07:32.740Z",
       "completed": null
     }
@@ -14267,6 +14267,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Имя и оформление нового канала — Три имени на выбор, тёплые цвета и глаз",
+      "progress": 40
+    },
+    {
+      "ts": "2026-12-24T17:20:51.525Z",
+      "task": 148,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Старый канал снова русский. Жду выбор имени нового канала",
       "progress": 40
     }
   ]
