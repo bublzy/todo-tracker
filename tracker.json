@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 150,
-  "updated": "2026-12-24T21:19:14.270Z",
+  "updated": "2026-12-24T21:19:17.964Z",
   "tasks": [
     {
       "id": 1,
@@ -5462,7 +5462,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -5492,9 +5492,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-24T20:54:17.968Z",
-      "updated": "2026-12-24T21:19:14.268Z",
+      "updated": "2026-12-24T21:19:17.964Z",
       "started": "2026-12-24T20:54:17.968Z",
-      "completed": null
+      "completed": "2026-12-24T21:19:17.963Z"
     }
   ],
   "events": [
@@ -14499,6 +14499,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Отложенная публикация — 25.12 01:30 МСК https://youtube.com/shorts/wS8cFCrgsqk",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-24T21:19:17.964Z",
+      "task": 149,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Ролик «Who ate Santa's cookies?» (61 с) стоит на 25.12 01:30 МСК; «точка» перенесена на 25.12: 01:30 и 02:00",
       "progress": 100
     }
   ]
