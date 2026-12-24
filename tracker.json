@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 148,
-  "updated": "2026-12-24T17:06:25.185Z",
+  "updated": "2026-12-24T17:06:28.652Z",
   "tasks": [
     {
       "id": 1,
@@ -5384,7 +5384,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 83,
       "steps": [
         {
@@ -5414,7 +5414,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-24T16:49:14.489Z",
-      "updated": "2026-12-24T17:06:25.184Z",
+      "updated": "2026-12-24T17:06:28.651Z",
       "started": "2026-12-24T16:49:14.489Z",
       "completed": null
     }
@@ -14192,6 +14192,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Рендер, монтаж, проверка — 64 с, -16 LUFS, петля; серая картинка действительно без цвета",
+      "progress": 83
+    },
+    {
+      "ts": "2026-12-24T17:06:28.651Z",
+      "task": 147,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Ролик показан, жду решения: публикация и план с двумя каналами",
       "progress": 83
     }
   ]
