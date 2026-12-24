@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 149,
-  "updated": "2026-12-24T20:45:22.232Z",
+  "updated": "2026-12-24T20:49:34.676Z",
   "tasks": [
     {
       "id": 1,
@@ -5385,7 +5385,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 83,
+      "progress": 100,
       "steps": [
         {
           "text": "Разобрать удержание в Studio",
@@ -5409,12 +5409,12 @@
         },
         {
           "text": "Публикация",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-24T16:49:14.489Z",
-      "updated": "2026-12-24T20:45:22.230Z",
+      "updated": "2026-12-24T20:49:34.674Z",
       "started": "2026-12-24T16:49:14.489Z",
       "completed": null
     },
@@ -14374,6 +14374,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 83
+    },
+    {
+      "ts": "2026-12-24T20:49:34.674Z",
+      "task": 147,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Публикация — Обе версии «точки» запланированы на 27.12: русская 00:30, английская 01:00 МСК",
+      "progress": 100
     }
   ]
 }
