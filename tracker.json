@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 149,
-  "updated": "2026-12-24T20:40:55.935Z",
+  "updated": "2026-12-24T20:41:10.130Z",
   "tasks": [
     {
       "id": 1,
@@ -5425,7 +5425,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -5451,9 +5451,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-24T17:07:32.740Z",
-      "updated": "2026-12-24T20:40:55.919Z",
+      "updated": "2026-12-24T20:41:10.130Z",
       "started": "2026-12-24T17:07:32.740Z",
-      "completed": null
+      "completed": "2026-12-24T20:41:10.121Z"
     }
   ],
   "events": [
@@ -14343,6 +14343,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Первые публикации на обоих — Запланированы 4 ролика: русские 25 и 26.12 в 00:30, английские в 01:00 МСК",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-24T20:41:10.130Z",
+      "task": 148,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Odd But Science создан, на обоих каналах стоят первые ролики в расписании: 25 и 26 декабря ночью",
       "progress": 100
     }
   ]
