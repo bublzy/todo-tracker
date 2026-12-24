@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 147,
-  "updated": "2026-12-23T20:13:54.518Z",
+  "nextId": 148,
+  "updated": "2026-12-24T16:49:14.492Z",
   "tasks": [
     {
       "id": 1,
@@ -5376,6 +5376,47 @@
       "updated": "2026-12-23T20:13:54.518Z",
       "started": "2026-12-23T19:30:49.333Z",
       "completed": "2026-12-23T20:13:54.516Z"
+    },
+    {
+      "id": 147,
+      "title": "Interesting Now: разбор просмотров и новый научный ролик (публикация сразу)",
+      "description": "",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Разобрать удержание в Studio",
+          "done": false
+        },
+        {
+          "text": "Тема и сценарий",
+          "done": false
+        },
+        {
+          "text": "Голос",
+          "done": false
+        },
+        {
+          "text": "Сцены и пробные кадры",
+          "done": false
+        },
+        {
+          "text": "Рендер, монтаж, проверка",
+          "done": false
+        },
+        {
+          "text": "Публикация",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-24T16:49:14.489Z",
+      "updated": "2026-12-24T16:49:14.492Z",
+      "started": "2026-12-24T16:49:14.489Z",
+      "completed": null
     }
   ],
   "events": [
@@ -14091,6 +14132,20 @@
       "actor": "claude",
       "msg": "«I have 2 cats. They counted 5.»: 62,5 с, петля. Поставлен на 24.12, 00:30 МСК: https://youtube.com/shorts/_oUloXio0ew",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-24T16:49:14.492Z",
+      "task": 147,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-24T16:49:14.492Z",
+      "task": 147,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
