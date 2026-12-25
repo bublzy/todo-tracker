@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 151,
-  "updated": "2026-12-25T08:31:21.224Z",
+  "updated": "2026-12-25T08:31:29.678Z",
   "tasks": [
     {
       "id": 1,
@@ -5504,7 +5504,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 33,
+      "progress": 50,
       "steps": [
         {
           "text": "Сценарий и голоса",
@@ -5516,7 +5516,7 @@
         },
         {
           "text": "Сцены и черновик",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер",
@@ -5533,7 +5533,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-25T08:18:39.007Z",
-      "updated": "2026-12-25T08:31:21.219Z",
+      "updated": "2026-12-25T08:31:29.672Z",
       "started": "2026-12-25T08:18:39.007Z",
       "completed": null
     }
@@ -14586,6 +14586,14 @@
       "actor": "claude",
       "msg": "Предметы: пупырка, ваза, тапок",
       "progress": 33
+    },
+    {
+      "ts": "2026-12-25T08:31:29.672Z",
+      "task": 150,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сцены и черновик",
+      "progress": 50
     }
   ]
 }
