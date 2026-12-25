@@ -518,6 +518,7 @@ function setView(v){ view = v; store.set('tt.view', v);
 const YT_CHANNELS = [
   { key:'nauka', label:'Наука — Сегодня', file:'youtube.json' },
   { key:'funny', label:'Funny Stuff Zone', file:'youtube-funnystuffzone.json' },
+  { key:'odd', label:'Odd But Science', file:'youtube-oddbutscience.json' },
 ];
 const ytApi = f => `https://api.github.com/repos/${CFG.owner}/${CFG.repo}/contents/${f}?ref=${CFG.branch}`;
 const ytRaw = f => `https://raw.githubusercontent.com/${CFG.owner}/${CFG.repo}/${CFG.branch}/${f}`;

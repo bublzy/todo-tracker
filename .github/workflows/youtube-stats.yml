@@ -1,7 +1,8 @@
 name: YouTube stats
 
 # Каждые 3 часа сохраняет снимок публичной статистики каналов на ветке data:
-# «Наука — Сегодня» -> youtube.json, «Funny Stuff Zone» -> youtube-funnystuffzone.json.
+# «Наука — Сегодня» -> youtube.json, «Funny Stuff Zone» -> youtube-funnystuffzone.json,
+# «Odd But Science» -> youtube-oddbutscience.json.
 # Страница трекера (вкладка «YouTube») рисует по нему отчёт.
 on:
   schedule:
@@ -48,6 +49,13 @@ jobs:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
           YT_CHANNEL_ID: UC-Q84K0dxrXnFin06qiCadw   # @funnystuffzone
         run: node site/.github/scripts/youtube-stats.mjs data/youtube-funnystuffzone.json
+
+      - name: Собрать статистику — Odd But Science
+        if: ${{ !cancelled() }}
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          YT_CHANNEL_ID: UCkSR5xWlAHwlPbU-FNJsMZg   # @oddbutscience
+        run: node site/.github/scripts/youtube-stats.mjs data/youtube-oddbutscience.json
 
       - name: Сохранить в ветку data
         if: ${{ !cancelled() }}
