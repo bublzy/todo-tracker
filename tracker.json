@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 156,
-  "updated": "2026-12-25T14:57:06.899Z",
+  "updated": "2026-12-25T18:13:28.108Z",
   "tasks": [
     {
       "id": 1,
@@ -5685,7 +5685,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 100,
       "steps": [
         {
@@ -5715,7 +5715,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-25T13:51:08.686Z",
-      "updated": "2026-12-25T14:57:06.897Z",
+      "updated": "2026-12-25T18:13:28.107Z",
       "started": "2026-12-25T13:51:08.686Z",
       "completed": null
     }
@@ -15122,6 +15122,14 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "ждёт: посмотреть ролики и разрешить публикацию",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-25T18:13:28.107Z",
+      "task": 155,
+      "type": "started",
+      "actor": "claude",
+      "msg": "Получил разрешение, загружаю оба ролика",
       "progress": 100
     }
   ]
