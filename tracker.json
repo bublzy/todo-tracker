@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 152,
-  "updated": "2026-12-25T09:15:21.593Z",
+  "updated": "2026-12-25T09:15:46.776Z",
   "tasks": [
     {
       "id": 1,
@@ -5544,8 +5544,8 @@
       "project": "todo-tracker",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 67,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Сбор статистики",
@@ -5557,14 +5557,14 @@
         },
         {
           "text": "Первый снимок и проверка на сайте",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-25T09:14:10.065Z",
-      "updated": "2026-12-25T09:15:21.592Z",
+      "updated": "2026-12-25T09:15:46.776Z",
       "started": "2026-12-25T09:14:10.065Z",
-      "completed": null
+      "completed": "2026-12-25T09:15:46.775Z"
     }
   ],
   "events": [
@@ -14692,6 +14692,14 @@
       "actor": "claude",
       "msg": "Кнопка канала на сайте",
       "progress": 67
+    },
+    {
+      "ts": "2026-12-25T09:15:46.776Z",
+      "task": 151,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Odd But Science добавлен во вкладку YouTube, статистика собирается каждые 3 часа вместе с двумя другими каналами",
+      "progress": 100
     }
   ]
 }
