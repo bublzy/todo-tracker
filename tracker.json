@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 151,
-  "updated": "2026-12-25T08:31:11.054Z",
+  "updated": "2026-12-25T08:31:21.224Z",
   "tasks": [
     {
       "id": 1,
@@ -5504,7 +5504,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 17,
+      "progress": 33,
       "steps": [
         {
           "text": "Сценарий и голоса",
@@ -5512,7 +5512,7 @@
         },
         {
           "text": "Предметы: пупырка, ваза, тапок",
-          "done": false
+          "done": true
         },
         {
           "text": "Сцены и черновик",
@@ -5533,7 +5533,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-25T08:18:39.007Z",
-      "updated": "2026-12-25T08:31:11.025Z",
+      "updated": "2026-12-25T08:31:21.219Z",
       "started": "2026-12-25T08:18:39.007Z",
       "completed": null
     }
@@ -14578,6 +14578,14 @@
       "actor": "claude",
       "msg": "Сценарий и голоса",
       "progress": 17
+    },
+    {
+      "ts": "2026-12-25T08:31:21.219Z",
+      "task": 150,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Предметы: пупырка, ваза, тапок",
+      "progress": 33
     }
   ]
 }
