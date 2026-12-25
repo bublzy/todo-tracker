@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 151,
-  "updated": "2026-12-25T08:47:53.714Z",
+  "updated": "2026-12-25T08:47:57.340Z",
   "tasks": [
     {
       "id": 1,
@@ -5503,7 +5503,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -5533,9 +5533,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-25T08:18:39.007Z",
-      "updated": "2026-12-25T08:47:53.713Z",
+      "updated": "2026-12-25T08:47:57.340Z",
       "started": "2026-12-25T08:18:39.007Z",
-      "completed": null
+      "completed": "2026-12-25T08:47:57.338Z"
     }
   ],
   "events": [
@@ -14617,6 +14617,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Отложенная публикация",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-25T08:47:57.340Z",
+      "task": 150,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Ролик на 61,5 с готов, загружен и стоит на 26.12 01:30 МСК: https://youtube.com/shorts/iVRuTwZfnEA",
       "progress": 100
     }
   ]
