@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 156,
-  "updated": "2026-12-25T13:51:08.687Z",
+  "updated": "2026-12-25T14:07:03.213Z",
   "tasks": [
     {
       "id": 1,
@@ -5686,11 +5686,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Сценарий на двух языках",
-          "done": false
+          "done": true
         },
         {
           "text": "Озвучка и тайминг",
@@ -5715,7 +5715,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-25T13:51:08.686Z",
-      "updated": "2026-12-25T13:51:08.687Z",
+      "updated": "2026-12-25T14:07:03.212Z",
       "started": "2026-12-25T13:51:08.686Z",
       "completed": null
     }
@@ -15067,6 +15067,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-25T14:07:03.212Z",
+      "task": 155,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий на двух языках — 25 реплик, 18 поворотов, соперник с куском льда — реальный факт 1911 года",
+      "progress": 17
     }
   ]
 }
