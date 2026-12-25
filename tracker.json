@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 152,
-  "updated": "2026-12-25T09:15:46.776Z",
+  "nextId": 153,
+  "updated": "2026-12-25T10:59:18.655Z",
   "tasks": [
     {
       "id": 1,
@@ -5565,6 +5565,41 @@
       "updated": "2026-12-25T09:15:46.776Z",
       "started": "2026-12-25T09:14:10.065Z",
       "completed": "2026-12-25T09:15:46.775Z"
+    },
+    {
+      "id": 152,
+      "title": "Анализ трёх YouTube-каналов: как вырасти до 10–100 тыс. просмотров",
+      "description": "Разбор статистики роликов из YouTube Studio и план роста",
+      "project": "reels",
+      "tags": [
+        "youtube"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Собрать статистику по роликам",
+          "done": false
+        },
+        {
+          "text": "Посмотреть удержание и источники трафика",
+          "done": false
+        },
+        {
+          "text": "Сравнить с успешными каналами ниши",
+          "done": false
+        },
+        {
+          "text": "Написать выводы и план",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-25T10:59:18.654Z",
+      "updated": "2026-12-25T10:59:18.655Z",
+      "started": "2026-12-25T10:59:18.654Z",
+      "completed": null
     }
   ],
   "events": [
@@ -14700,6 +14735,20 @@
       "actor": "claude",
       "msg": "Odd But Science добавлен во вкладку YouTube, статистика собирается каждые 3 часа вместе с двумя другими каналами",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-25T10:59:18.655Z",
+      "task": 152,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-25T10:59:18.655Z",
+      "task": 152,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
