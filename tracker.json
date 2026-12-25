@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 156,
-  "updated": "2026-12-25T18:13:28.108Z",
+  "updated": "2026-12-25T18:20:11.901Z",
   "tasks": [
     {
       "id": 1,
@@ -5685,7 +5685,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -5715,9 +5715,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-25T13:51:08.686Z",
-      "updated": "2026-12-25T18:13:28.107Z",
+      "updated": "2026-12-25T18:20:11.901Z",
       "started": "2026-12-25T13:51:08.686Z",
-      "completed": null
+      "completed": "2026-12-25T18:20:11.900Z"
     }
   ],
   "events": [
@@ -15130,6 +15130,14 @@
       "type": "started",
       "actor": "claude",
       "msg": "Получил разрешение, загружаю оба ролика",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-25T18:20:11.901Z",
+      "task": 155,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Оба ролика стоят на ночь 26 декабря: русский в 01:30 (youtube.com/shorts/KfuotYkSYkI), английский в 02:00 МСК (youtube.com/shorts/GiaVCcLWf-A)",
       "progress": 100
     }
   ]
