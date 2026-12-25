@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 151,
-  "updated": "2026-12-25T08:53:02.099Z",
+  "nextId": 152,
+  "updated": "2026-12-25T09:14:10.067Z",
   "tasks": [
     {
       "id": 1,
@@ -5536,6 +5536,35 @@
       "updated": "2026-12-25T08:53:02.098Z",
       "started": "2026-12-25T08:18:39.007Z",
       "completed": "2026-12-25T08:47:57.338Z"
+    },
+    {
+      "id": 151,
+      "title": "Трекер: статистика YouTube для третьего канала Odd But Science",
+      "description": "Вкладка YouTube на сайте трекера: добавить английский научный канал к двух уже подключённым",
+      "project": "todo-tracker",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сбор статистики",
+          "done": false
+        },
+        {
+          "text": "Кнопка канала на сайте",
+          "done": false
+        },
+        {
+          "text": "Первый снимок и проверка на сайте",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-25T09:14:10.065Z",
+      "updated": "2026-12-25T09:14:10.067Z",
+      "started": "2026-12-25T09:14:10.065Z",
+      "completed": null
     }
   ],
   "events": [
@@ -14633,6 +14662,20 @@
       "type": "note",
       "actor": "claude",
       "msg": "Опубликован сразу, 25.12 в 11:52 МСК, вместо расписания на 01:30"
+    },
+    {
+      "ts": "2026-12-25T09:14:10.067Z",
+      "task": 151,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-25T09:14:10.067Z",
+      "task": 151,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
