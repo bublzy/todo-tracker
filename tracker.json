@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 157,
-  "updated": "2026-12-25T18:38:03.531Z",
+  "updated": "2026-12-25T18:38:23.058Z",
   "tasks": [
     {
       "id": 1,
@@ -5727,11 +5727,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Тема и проверка фактов",
-          "done": false
+          "done": true
         },
         {
           "text": "Сценарий и озвучка",
@@ -5756,7 +5756,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-25T18:38:03.529Z",
-      "updated": "2026-12-25T18:38:03.531Z",
+      "updated": "2026-12-25T18:38:23.057Z",
       "started": "2026-12-25T18:38:03.529Z",
       "completed": null
     }
@@ -15201,6 +15201,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-25T18:38:23.057Z",
+      "task": 156,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Тема и проверка фактов — Тема: завис в метре от стены на станции, факты подтверждены",
+      "progress": 17
     }
   ]
 }
