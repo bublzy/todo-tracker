@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 154,
-  "updated": "2026-12-25T12:55:40.921Z",
+  "updated": "2026-12-25T13:00:35.673Z",
   "tasks": [
     {
       "id": 1,
@@ -5611,7 +5611,7 @@
         "odd-but-science"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -5637,9 +5637,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-25T11:17:48.207Z",
-      "updated": "2026-12-25T12:55:40.920Z",
+      "updated": "2026-12-25T13:00:35.673Z",
       "started": "2026-12-25T11:17:48.207Z",
-      "completed": null
+      "completed": "2026-12-25T13:00:35.672Z"
     }
   ],
   "events": [
@@ -14904,6 +14904,14 @@
       "type": "started",
       "actor": "claude",
       "msg": "публикация обеих версий",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-25T13:00:35.673Z",
+      "task": 153,
+      "type": "done",
+      "actor": "claude",
+      "msg": "опубликовано 25.12: русская youtube.com/shorts/bGubvXVFLZs, английская youtube.com/shorts/qKkJxNbQk7E",
       "progress": 100
     }
   ]
