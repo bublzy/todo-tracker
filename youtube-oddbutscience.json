@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25T09:15:06.426Z",
+ "updated": "2026-12-25T10:27:50.073Z",
  "channel": {
   "id": "UCkSR5xWlAHwlPbU-FNJsMZg",
   "title": "Odd But Science",
@@ -37,6 +37,17 @@
  "history": [
   {
    "ts": "2026-12-25T09:15:06.426Z",
+   "views": 163,
+   "channelViews": 0,
+   "subs": 0,
+   "videos": 2,
+   "v": {
+    "-Ul2pIoiuiU": 3,
+    "oQLTqMPy4Wo": 160
+   }
+  },
+  {
+   "ts": "2026-12-25T10:27:50.073Z",
    "views": 163,
    "channelViews": 0,
    "subs": 0,
