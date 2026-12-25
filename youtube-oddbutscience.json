@@ -1,18 +1,28 @@
 {
  "version": 1,
- "updated": "2026-12-25T10:27:50.073Z",
+ "updated": "2026-12-25T18:42:36.264Z",
  "channel": {
   "id": "UCkSR5xWlAHwlPbU-FNJsMZg",
   "title": "Odd But Science",
   "handle": "@oddbutscience",
   "thumb": "https://yt3.ggpht.com/8Wj5egY7aqHAid1tUwpgqttCsUM7sBY6-_rKlJ8g2h7qe-ekiTbL4JQLDBomnKWmivxUOw74og=s240-c-k-c0x00ffffff-no-rj",
-  "views": 163,
-  "channelViews": 0,
+  "views": 161,
+  "channelViews": 163,
   "subs": 0,
   "hiddenSubs": false,
-  "videos": 2
+  "videos": 3
  },
  "videos": [
+  {
+   "id": "qKkJxNbQk7E",
+   "title": "You're Trapped at the Bottom of the Ocean. The Way Out Is on Screen",
+   "published": "2026-12-25T12:59:33Z",
+   "duration": 119,
+   "thumb": "https://i.ytimg.com/vi/qKkJxNbQk7E/mqdefault.jpg",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "-Ul2pIoiuiU",
    "title": "Stare at this dot. Your eyes will lie to you 👁️ #shorts",
@@ -29,7 +39,7 @@
    "published": "2026-12-24T22:00:29Z",
    "duration": 73,
    "thumb": "https://i.ytimg.com/vi/oQLTqMPy4Wo/mqdefault.jpg",
-   "views": 160,
+   "views": 158,
    "likes": 4,
    "comments": 0
   }
@@ -55,6 +65,18 @@
    "v": {
     "-Ul2pIoiuiU": 3,
     "oQLTqMPy4Wo": 160
+   }
+  },
+  {
+   "ts": "2026-12-25T18:42:36.264Z",
+   "views": 161,
+   "channelViews": 163,
+   "subs": 0,
+   "videos": 3,
+   "v": {
+    "qKkJxNbQk7E": 0,
+    "-Ul2pIoiuiU": 3,
+    "oQLTqMPy4Wo": 158
    }
   }
  ]

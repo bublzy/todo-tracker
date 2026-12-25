@@ -1,26 +1,36 @@
 {
  "version": 1,
- "updated": "2026-12-25T10:27:49.123Z",
+ "updated": "2026-12-25T18:42:35.484Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Наука — Сегодня",
   "handle": "@nauka_segodnya",
   "thumb": "https://yt3.ggpht.com/tkIURkvL9C8XJdymSo6Re_7lNLdPVBc-YDWn8TC_8I0XMlYJKH9fiGj1XXTXBHuI_aqlkBkP=s240-c-k-c0x00ffffff-no-rj",
-  "views": 18151,
-  "channelViews": 16154,
-  "subs": 12,
+  "views": 19917,
+  "channelViews": 18353,
+  "subs": 15,
   "hiddenSubs": false,
-  "videos": 16
+  "videos": 17
  },
  "videos": [
+  {
+   "id": "bGubvXVFLZs",
+   "title": "Ты застрял на дне океана. Выход уже на экране",
+   "published": "2026-12-25T12:57:51Z",
+   "duration": 119,
+   "thumb": "https://i.ytimg.com/vi/bGubvXVFLZs/mqdefault.jpg",
+   "views": 1356,
+   "likes": 28,
+   "comments": 2
+  },
   {
    "id": "PXdDILbfPpw",
    "title": "Смотри на точку. Глаза тебя обманут 👁️ #shorts",
    "published": "2026-12-24T22:30:00Z",
    "duration": 65,
    "thumb": "https://i.ytimg.com/vi/PXdDILbfPpw/mqdefault.jpg",
-   "views": 1382,
-   "likes": 17,
+   "views": 1707,
+   "likes": 18,
    "comments": 3
   },
   {
@@ -29,7 +39,7 @@
    "published": "2026-12-24T21:30:25Z",
    "duration": 79,
    "thumb": "https://i.ytimg.com/vi/FRYHLbS3Hwk/mqdefault.jpg",
-   "views": 1687,
+   "views": 1768,
    "likes": 37,
    "comments": 0
   },
@@ -39,7 +49,7 @@
    "published": "2026-12-22T19:35:35Z",
    "duration": 32,
    "thumb": "https://i.ytimg.com/vi/cGip7ro0nwc/mqdefault.jpg",
-   "views": 1193,
+   "views": 1196,
    "likes": 21,
    "comments": 0
   },
@@ -149,7 +159,7 @@
    "published": "2026-12-12T19:54:54Z",
    "duration": 79,
    "thumb": "https://i.ytimg.com/vi/swZW4oqivxE/mqdefault.jpg",
-   "views": 1285,
+   "views": 1286,
    "likes": 28,
    "comments": 2
   },
@@ -1194,6 +1204,32 @@
     "NIMKbOUHFgI": 1215,
     "1Cl7bDr4AZA": 1239,
     "swZW4oqivxE": 1285,
+    "O0FypmBZ7E4": 20,
+    "udKb8RWEOgM": 156
+   }
+  },
+  {
+   "ts": "2026-12-25T18:42:35.484Z",
+   "views": 19917,
+   "channelViews": 18353,
+   "subs": 15,
+   "videos": 17,
+   "v": {
+    "bGubvXVFLZs": 1356,
+    "PXdDILbfPpw": 1707,
+    "FRYHLbS3Hwk": 1768,
+    "cGip7ro0nwc": 1196,
+    "uJwlJ9RxLMY": 551,
+    "pNeP1eF9DsY": 1264,
+    "-mp6HpckGAw": 1323,
+    "JUXT36ZD12w": 1435,
+    "N3a-_tpbg0E": 1266,
+    "D6aQmsFkQMs": 1360,
+    "CYRK5N4erCk": 1489,
+    "NTTxBq9iUZM": 1286,
+    "NIMKbOUHFgI": 1215,
+    "1Cl7bDr4AZA": 1239,
+    "swZW4oqivxE": 1286,
     "O0FypmBZ7E4": 20,
     "udKb8RWEOgM": 156
    }
