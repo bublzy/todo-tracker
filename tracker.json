@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 151,
-  "updated": "2026-12-25T08:39:08.261Z",
+  "updated": "2026-12-25T08:45:59.389Z",
   "tasks": [
     {
       "id": 1,
@@ -5504,7 +5504,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 67,
+      "progress": 83,
       "steps": [
         {
           "text": "Сценарий и голоса",
@@ -5524,7 +5524,7 @@
         },
         {
           "text": "Монтаж, звук, проверка",
-          "done": false
+          "done": true
         },
         {
           "text": "Отложенная публикация",
@@ -5533,7 +5533,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-25T08:18:39.007Z",
-      "updated": "2026-12-25T08:39:08.259Z",
+      "updated": "2026-12-25T08:45:59.388Z",
       "started": "2026-12-25T08:18:39.007Z",
       "completed": null
     }
@@ -14602,6 +14602,14 @@
       "actor": "claude",
       "msg": "Рендер",
       "progress": 67
+    },
+    {
+      "ts": "2026-12-25T08:45:59.388Z",
+      "task": 150,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Монтаж, звук, проверка",
+      "progress": 83
     }
   ]
 }
