@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 152,
-  "updated": "2026-12-25T09:14:10.067Z",
+  "updated": "2026-12-25T09:15:17.980Z",
   "tasks": [
     {
       "id": 1,
@@ -5545,11 +5545,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 33,
       "steps": [
         {
           "text": "Сбор статистики",
-          "done": false
+          "done": true
         },
         {
           "text": "Кнопка канала на сайте",
@@ -5562,7 +5562,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-25T09:14:10.065Z",
-      "updated": "2026-12-25T09:14:10.067Z",
+      "updated": "2026-12-25T09:15:17.979Z",
       "started": "2026-12-25T09:14:10.065Z",
       "completed": null
     }
@@ -14676,6 +14676,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-25T09:15:17.979Z",
+      "task": 151,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сбор статистики",
+      "progress": 33
     }
   ]
 }
