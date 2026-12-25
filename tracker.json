@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 157,
-  "updated": "2026-12-25T19:28:56.550Z",
+  "updated": "2026-12-25T19:41:35.053Z",
   "tasks": [
     {
       "id": 1,
@@ -5726,8 +5726,8 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 83,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Тема и проверка фактов",
@@ -5751,14 +5751,14 @@
         },
         {
           "text": "Проверка и показ файла",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-25T18:38:03.529Z",
-      "updated": "2026-12-25T19:28:56.546Z",
+      "updated": "2026-12-25T19:41:35.053Z",
       "started": "2026-12-25T18:38:03.529Z",
-      "completed": null
+      "completed": "2026-12-25T19:41:35.051Z"
     }
   ],
   "events": [
@@ -15248,6 +15248,14 @@
       "actor": "claude",
       "msg": "Рендер и сборка со звуком — 2458 кадров, звук и подписи",
       "progress": 83
+    },
+    {
+      "ts": "2026-12-25T19:41:35.053Z",
+      "task": 156,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Ролик «You're Stuck 3 Feet From the Wall» (1:42) готов, выйдет на Odd But Science 27 декабря в 00:30 МСК",
+      "progress": 100
     }
   ]
 }
