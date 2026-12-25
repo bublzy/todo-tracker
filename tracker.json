@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 156,
-  "updated": "2026-12-25T18:31:24.300Z",
+  "nextId": 157,
+  "updated": "2026-12-25T18:38:03.531Z",
   "tasks": [
     {
       "id": 1,
@@ -5718,6 +5718,47 @@
       "updated": "2026-12-25T18:31:24.299Z",
       "started": "2026-12-25T13:51:08.686Z",
       "completed": "2026-12-25T18:20:11.900Z"
+    },
+    {
+      "id": 156,
+      "title": "Ролик только для Odd But Science: застрял в метре от стены на космической станции",
+      "description": "Проверяем, даёт ли YouTube показы английскому каналу, если ролик не дубль русского",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Тема и проверка фактов",
+          "done": false
+        },
+        {
+          "text": "Сценарий и озвучка",
+          "done": false
+        },
+        {
+          "text": "Сцены, герой и робот",
+          "done": false
+        },
+        {
+          "text": "Черновик всех планов",
+          "done": false
+        },
+        {
+          "text": "Рендер и сборка со звуком",
+          "done": false
+        },
+        {
+          "text": "Проверка и показ файла",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-25T18:38:03.529Z",
+      "updated": "2026-12-25T18:38:03.531Z",
+      "started": "2026-12-25T18:38:03.529Z",
+      "completed": null
     }
   ],
   "events": [
@@ -15146,6 +15187,20 @@
       "type": "note",
       "actor": "claude",
       "msg": "По просьбе перенесены с ночи: оба ролика выйдут 25 декабря в 22:30 МСК"
+    },
+    {
+      "ts": "2026-12-25T18:38:03.531Z",
+      "task": 156,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-25T18:38:03.531Z",
+      "task": 156,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
