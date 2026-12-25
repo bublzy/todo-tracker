@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 155,
-  "updated": "2026-12-25T13:34:18.697Z",
+  "updated": "2026-12-25T13:34:22.277Z",
   "tasks": [
     {
       "id": 1,
@@ -5649,7 +5649,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 20,
+      "progress": 40,
       "steps": [
         {
           "text": "Найти похожие каналы",
@@ -5657,7 +5657,7 @@
         },
         {
           "text": "Собрать лучшие ролики и цифры",
-          "done": false
+          "done": true
         },
         {
           "text": "Разобрать первые кадры, фразы и длину",
@@ -5674,7 +5674,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-25T13:29:57.037Z",
-      "updated": "2026-12-25T13:34:18.695Z",
+      "updated": "2026-12-25T13:34:22.276Z",
       "started": "2026-12-25T13:29:57.037Z",
       "completed": null
     }
@@ -14972,6 +14972,14 @@
       "actor": "claude",
       "msg": "Найти похожие каналы — 3dstep2step, Zack D. Films, Zero Effort Lab, Terrible Idea 3D, Almost Works",
       "progress": 20
+    },
+    {
+      "ts": "2026-12-25T13:34:22.276Z",
+      "task": 154,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Собрать лучшие ролики и цифры — просмотры, длина и даты сняты у победителей и провалов",
+      "progress": 40
     }
   ]
 }
