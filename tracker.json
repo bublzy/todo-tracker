@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 154,
-  "updated": "2026-12-25T12:51:09.698Z",
+  "updated": "2026-12-25T12:55:40.921Z",
   "tasks": [
     {
       "id": 1,
@@ -5611,7 +5611,7 @@
         "odd-but-science"
       ],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 100,
       "steps": [
         {
@@ -5637,7 +5637,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-25T11:17:48.207Z",
-      "updated": "2026-12-25T12:51:09.696Z",
+      "updated": "2026-12-25T12:55:40.920Z",
       "started": "2026-12-25T11:17:48.207Z",
       "completed": null
     }
@@ -14896,6 +14896,14 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "ждёт: решение о публикации двух готовых роликов",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-25T12:55:40.920Z",
+      "task": 153,
+      "type": "started",
+      "actor": "claude",
+      "msg": "публикация обеих версий",
       "progress": 100
     }
   ]
