@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 161,
-  "updated": "2026-12-26T21:54:13.004Z",
+  "updated": "2026-12-26T21:54:21.037Z",
   "tasks": [
     {
       "id": 1,
@@ -5877,7 +5877,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 0,
       "steps": [
         {
@@ -5907,7 +5907,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-26T21:54:13.002Z",
-      "updated": "2026-12-26T21:54:13.004Z",
+      "updated": "2026-12-26T21:54:21.035Z",
       "started": "2026-12-26T21:54:13.002Z",
       "completed": null
     }
@@ -15633,6 +15633,14 @@
       "task": 160,
       "type": "started",
       "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-26T21:54:21.035Z",
+      "task": 160,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду выбор темы",
       "progress": 0
     }
   ]
