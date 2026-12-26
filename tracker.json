@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 158,
-  "updated": "2026-12-26T18:37:56.635Z",
+  "updated": "2026-12-26T18:40:33.858Z",
   "tasks": [
     {
       "id": 1,
@@ -5768,7 +5768,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 40,
+      "progress": 60,
       "steps": [
         {
           "text": "Пробные кадры 16:9",
@@ -5780,7 +5780,7 @@
         },
         {
           "text": "Проверка файла",
-          "done": false
+          "done": true
         },
         {
           "text": "Загрузка на канал",
@@ -5793,7 +5793,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-26T18:28:05.170Z",
-      "updated": "2026-12-26T18:37:56.634Z",
+      "updated": "2026-12-26T18:40:33.857Z",
       "started": "2026-12-26T18:28:05.170Z",
       "completed": null
     }
@@ -15337,6 +15337,14 @@
       "actor": "claude",
       "msg": "Рендер и сборка широкой версии",
       "progress": 40
+    },
+    {
+      "ts": "2026-12-26T18:40:33.857Z",
+      "task": 157,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Проверка файла",
+      "progress": 60
     }
   ]
 }
