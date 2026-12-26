@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 159,
-  "updated": "2026-12-26T19:46:37.260Z",
+  "updated": "2026-12-26T19:46:40.916Z",
   "tasks": [
     {
       "id": 1,
@@ -5805,7 +5805,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 67,
+      "progress": 100,
       "steps": [
         {
           "text": "Сборка и проверка файлов",
@@ -5817,12 +5817,12 @@
         },
         {
           "text": "Удаление старых шортсов после замены",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-26T19:19:21.911Z",
-      "updated": "2026-12-26T19:46:37.259Z",
+      "updated": "2026-12-26T19:46:40.915Z",
       "started": "2026-12-26T19:19:21.911Z",
       "completed": null
     }
@@ -15449,6 +15449,14 @@
       "actor": "claude",
       "msg": "Загрузка с расписанием",
       "progress": 67
+    },
+    {
+      "ts": "2026-12-26T19:46:40.915Z",
+      "task": 158,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Удаление старых шортсов после замены",
+      "progress": 100
     }
   ]
 }
