@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26T01:09:47.105Z",
+ "updated": "2026-12-26T09:54:58.228Z",
  "channel": {
   "id": "UCkSR5xWlAHwlPbU-FNJsMZg",
   "title": "Odd But Science",
@@ -111,6 +111,21 @@
   },
   {
    "ts": "2026-12-26T01:09:47.105Z",
+   "views": 167,
+   "channelViews": 163,
+   "subs": 0,
+   "videos": 6,
+   "v": {
+    "hctyRyIDR1w": 0,
+    "udl_hrRlVsU": 4,
+    "GiaVCcLWf-A": 1,
+    "qKkJxNbQk7E": 1,
+    "-Ul2pIoiuiU": 3,
+    "oQLTqMPy4Wo": 158
+   }
+  },
+  {
+   "ts": "2026-12-26T09:54:58.228Z",
    "views": 167,
    "channelViews": 163,
    "subs": 0,
