@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 160,
-  "updated": "2026-12-26T20:24:50.741Z",
+  "updated": "2026-12-26T20:24:59.204Z",
   "tasks": [
     {
       "id": 1,
@@ -5837,7 +5837,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 33,
+      "progress": 50,
       "steps": [
         {
           "text": "Голоса и тайминг",
@@ -5849,7 +5849,7 @@
         },
         {
           "text": "Черновик и проверка кадров",
-          "done": false
+          "done": true
         },
         {
           "text": "Чистовой рендер",
@@ -5866,7 +5866,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-26T20:05:47.586Z",
-      "updated": "2026-12-26T20:24:50.737Z",
+      "updated": "2026-12-26T20:24:59.199Z",
       "started": "2026-12-26T20:05:47.586Z",
       "completed": null
     }
@@ -15539,6 +15539,14 @@
       "actor": "claude",
       "msg": "Сцены и реквизит",
       "progress": 33
+    },
+    {
+      "ts": "2026-12-26T20:24:59.199Z",
+      "task": 159,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Черновик и проверка кадров",
+      "progress": 50
     }
   ]
 }
