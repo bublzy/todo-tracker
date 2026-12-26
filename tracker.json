@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 159,
-  "updated": "2026-12-26T19:21:21.351Z",
+  "updated": "2026-12-26T19:21:32.690Z",
   "tasks": [
     {
       "id": 1,
@@ -5767,7 +5767,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -5793,9 +5793,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-26T18:28:05.170Z",
-      "updated": "2026-12-26T19:21:21.348Z",
+      "updated": "2026-12-26T19:21:32.690Z",
       "started": "2026-12-26T18:28:05.170Z",
-      "completed": null
+      "completed": "2026-12-26T19:21:32.686Z"
     },
     {
       "id": 158,
@@ -15424,6 +15424,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Согласование удаления старого шортса",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-26T19:21:32.690Z",
+      "task": 157,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Обычное видео 16:9 стоит на 27.12 00:00 МСК (https://youtu.be/-Mxp6grK1rk), старый шортс удалён",
       "progress": 100
     }
   ]
