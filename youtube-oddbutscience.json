@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-26T09:54:58.228Z",
+ "updated": "2026-12-26T17:40:03.271Z",
  "channel": {
   "id": "UCkSR5xWlAHwlPbU-FNJsMZg",
   "title": "Odd But Science",
   "handle": "@oddbutscience",
   "thumb": "https://yt3.ggpht.com/8Wj5egY7aqHAid1tUwpgqttCsUM7sBY6-_rKlJ8g2h7qe-ekiTbL4JQLDBomnKWmivxUOw74og=s240-c-k-c0x00ffffff-no-rj",
-  "views": 167,
+  "views": 473,
   "channelViews": 163,
-  "subs": 0,
+  "subs": 1,
   "hiddenSubs": false,
   "videos": 6
  },
@@ -29,7 +29,7 @@
    "published": "2026-12-25T20:25:56Z",
    "duration": 103,
    "thumb": "https://i.ytimg.com/vi/udl_hrRlVsU/mqdefault.jpg",
-   "views": 4,
+   "views": 2,
    "likes": 0,
    "comments": 0
   },
@@ -49,7 +49,7 @@
    "published": "2026-12-25T12:59:33Z",
    "duration": 119,
    "thumb": "https://i.ytimg.com/vi/qKkJxNbQk7E/mqdefault.jpg",
-   "views": 1,
+   "views": 0,
    "likes": 0,
    "comments": 0
   },
@@ -59,7 +59,7 @@
    "published": "2026-12-24T23:00:27Z",
    "duration": 65,
    "thumb": "https://i.ytimg.com/vi/-Ul2pIoiuiU/mqdefault.jpg",
-   "views": 3,
+   "views": 2,
    "likes": 1,
    "comments": 0
   },
@@ -69,8 +69,8 @@
    "published": "2026-12-24T22:00:29Z",
    "duration": 73,
    "thumb": "https://i.ytimg.com/vi/oQLTqMPy4Wo/mqdefault.jpg",
-   "views": 158,
-   "likes": 4,
+   "views": 468,
+   "likes": 10,
    "comments": 0
   }
  ],
@@ -137,6 +137,21 @@
     "qKkJxNbQk7E": 1,
     "-Ul2pIoiuiU": 3,
     "oQLTqMPy4Wo": 158
+   }
+  },
+  {
+   "ts": "2026-12-26T17:40:03.271Z",
+   "views": 473,
+   "channelViews": 163,
+   "subs": 1,
+   "videos": 6,
+   "v": {
+    "hctyRyIDR1w": 0,
+    "udl_hrRlVsU": 2,
+    "GiaVCcLWf-A": 1,
+    "qKkJxNbQk7E": 0,
+    "-Ul2pIoiuiU": 2,
+    "oQLTqMPy4Wo": 468
    }
   }
  ]
