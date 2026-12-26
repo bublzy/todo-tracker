@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 158,
-  "updated": "2026-12-26T19:19:14.444Z",
+  "nextId": 159,
+  "updated": "2026-12-26T19:19:21.914Z",
   "tasks": [
     {
       "id": 1,
@@ -5795,6 +5795,35 @@
       "created": "2026-12-26T18:28:05.170Z",
       "updated": "2026-12-26T19:19:14.441Z",
       "started": "2026-12-26T18:28:05.170Z",
+      "completed": null
+    },
+    {
+      "id": 158,
+      "title": "Odd But Science: ещё 4 ролика в кадре 16:9, по одному раз в 12 часов",
+      "description": "",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сборка и проверка файлов",
+          "done": false
+        },
+        {
+          "text": "Загрузка с расписанием",
+          "done": false
+        },
+        {
+          "text": "Удаление старых шортсов после замены",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-26T19:19:21.911Z",
+      "updated": "2026-12-26T19:19:21.914Z",
+      "started": "2026-12-26T19:19:21.911Z",
       "completed": null
     }
   ],
@@ -15374,6 +15403,20 @@
       "type": "started",
       "actor": "claude",
       "progress": 80
+    },
+    {
+      "ts": "2026-12-26T19:19:21.914Z",
+      "task": 158,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-26T19:19:21.914Z",
+      "task": 158,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
