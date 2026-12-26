@@ -1,66 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-26T17:40:03.271Z",
+ "updated": "2026-12-26T21:48:06.670Z",
  "channel": {
   "id": "UCkSR5xWlAHwlPbU-FNJsMZg",
   "title": "Odd But Science",
   "handle": "@oddbutscience",
   "thumb": "https://yt3.ggpht.com/8Wj5egY7aqHAid1tUwpgqttCsUM7sBY6-_rKlJ8g2h7qe-ekiTbL4JQLDBomnKWmivxUOw74og=s240-c-k-c0x00ffffff-no-rj",
-  "views": 473,
+  "views": 591,
   "channelViews": 163,
   "subs": 1,
   "hiddenSubs": false,
-  "videos": 6
+  "videos": 2
  },
  "videos": [
   {
-   "id": "hctyRyIDR1w",
-   "title": "In 61 seconds, 200 million of your cells will die 😳⏱️ #shorts",
-   "published": "2026-12-25T23:00:02Z",
-   "duration": 62,
-   "thumb": "https://i.ytimg.com/vi/hctyRyIDR1w/mqdefault.jpg",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "udl_hrRlVsU",
+   "id": "-Mxp6grK1rk",
    "title": "You're Stuck 3 Feet From the Wall on a Space Station",
-   "published": "2026-12-25T20:25:56Z",
-   "duration": 103,
-   "thumb": "https://i.ytimg.com/vi/udl_hrRlVsU/mqdefault.jpg",
-   "views": 2,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "GiaVCcLWf-A",
-   "title": "You're a Penguin Dad. Don't Drop This Egg for 65 Days",
-   "published": "2026-12-25T19:30:17Z",
-   "duration": 101,
-   "thumb": "https://i.ytimg.com/vi/GiaVCcLWf-A/mqdefault.jpg",
-   "views": 1,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "qKkJxNbQk7E",
-   "title": "You're Trapped at the Bottom of the Ocean. The Way Out Is on Screen",
-   "published": "2026-12-25T12:59:33Z",
-   "duration": 119,
-   "thumb": "https://i.ytimg.com/vi/qKkJxNbQk7E/mqdefault.jpg",
+   "published": "2026-12-26T21:00:00Z",
+   "duration": 106,
+   "thumb": "https://i.ytimg.com/vi/-Mxp6grK1rk/mqdefault.jpg",
    "views": 0,
    "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "-Ul2pIoiuiU",
-   "title": "Stare at this dot. Your eyes will lie to you 👁️ #shorts",
-   "published": "2026-12-24T23:00:27Z",
-   "duration": 65,
-   "thumb": "https://i.ytimg.com/vi/-Ul2pIoiuiU/mqdefault.jpg",
-   "views": 2,
-   "likes": 1,
    "comments": 0
   },
   {
@@ -69,8 +29,8 @@
    "published": "2026-12-24T22:00:29Z",
    "duration": 73,
    "thumb": "https://i.ytimg.com/vi/oQLTqMPy4Wo/mqdefault.jpg",
-   "views": 468,
-   "likes": 10,
+   "views": 591,
+   "likes": 11,
    "comments": 0
   }
  ],
@@ -152,6 +112,17 @@
     "qKkJxNbQk7E": 0,
     "-Ul2pIoiuiU": 2,
     "oQLTqMPy4Wo": 468
+   }
+  },
+  {
+   "ts": "2026-12-26T21:48:06.670Z",
+   "views": 591,
+   "channelViews": 163,
+   "subs": 1,
+   "videos": 2,
+   "v": {
+    "-Mxp6grK1rk": 0,
+    "oQLTqMPy4Wo": 591
    }
   }
  ]
