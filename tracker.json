@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 157,
-  "updated": "2026-12-25T20:27:23.000Z",
+  "nextId": 158,
+  "updated": "2026-12-26T18:28:05.172Z",
   "tasks": [
     {
       "id": 1,
@@ -5759,6 +5759,43 @@
       "updated": "2026-12-25T20:27:22.999Z",
       "started": "2026-12-25T18:38:03.529Z",
       "completed": "2026-12-25T19:41:35.051Z"
+    },
+    {
+      "id": 157,
+      "title": "Odd But Science: «Стена на станции» как обычное видео 16:9",
+      "description": "",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Пробные кадры 16:9",
+          "done": false
+        },
+        {
+          "text": "Рендер и сборка широкой версии",
+          "done": false
+        },
+        {
+          "text": "Проверка файла",
+          "done": false
+        },
+        {
+          "text": "Загрузка на канал",
+          "done": false
+        },
+        {
+          "text": "Согласование удаления старого шортса",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-26T18:28:05.170Z",
+      "updated": "2026-12-26T18:28:05.172Z",
+      "started": "2026-12-26T18:28:05.170Z",
+      "completed": null
     }
   ],
   "events": [
@@ -15263,6 +15300,20 @@
       "type": "note",
       "actor": "claude",
       "msg": "По просьбе опубликован сразу, 25 декабря в 23:26; «61 секунда» на Odd But Science сдвинута на 02:00"
+    },
+    {
+      "ts": "2026-12-26T18:28:05.172Z",
+      "task": 157,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-26T18:28:05.172Z",
+      "task": 157,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
