@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 161,
-  "updated": "2026-12-26T22:29:51.908Z",
+  "updated": "2026-12-26T22:29:55.692Z",
   "tasks": [
     {
       "id": 1,
@@ -5878,7 +5878,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 33,
+      "progress": 50,
       "steps": [
         {
           "text": "Выбрать тему",
@@ -5894,7 +5894,7 @@
         },
         {
           "text": "Сцены и черновик",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер и проверка",
@@ -5907,7 +5907,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-26T21:54:13.002Z",
-      "updated": "2026-12-26T22:29:51.906Z",
+      "updated": "2026-12-26T22:29:55.691Z",
       "started": "2026-12-26T21:54:13.002Z",
       "completed": null
     }
@@ -15665,6 +15665,14 @@
       "actor": "claude",
       "msg": "Проверить факты",
       "progress": 33
+    },
+    {
+      "ts": "2026-12-26T22:29:55.691Z",
+      "task": 160,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сцены и черновик",
+      "progress": 50
     }
   ]
 }
