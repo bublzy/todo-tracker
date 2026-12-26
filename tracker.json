@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 161,
-  "updated": "2026-12-26T21:59:02.797Z",
+  "updated": "2026-12-26T21:59:06.303Z",
   "tasks": [
     {
       "id": 1,
@@ -5878,11 +5878,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Выбрать тему",
-          "done": false
+          "done": true
         },
         {
           "text": "Проверить факты",
@@ -5907,7 +5907,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-26T21:54:13.002Z",
-      "updated": "2026-12-26T21:59:02.795Z",
+      "updated": "2026-12-26T21:59:06.302Z",
       "started": "2026-12-26T21:54:13.002Z",
       "completed": null
     }
@@ -15649,6 +15649,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-26T21:59:06.302Z",
+      "task": 160,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Выбрать тему",
+      "progress": 17
     }
   ]
 }
