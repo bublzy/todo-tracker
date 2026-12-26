@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 160,
-  "updated": "2026-12-26T20:05:47.588Z",
+  "updated": "2026-12-26T20:17:03.588Z",
   "tasks": [
     {
       "id": 1,
@@ -5837,11 +5837,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Голоса и тайминг",
-          "done": false
+          "done": true
         },
         {
           "text": "Сцены и реквизит",
@@ -5866,7 +5866,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-26T20:05:47.586Z",
-      "updated": "2026-12-26T20:05:47.588Z",
+      "updated": "2026-12-26T20:17:03.587Z",
       "started": "2026-12-26T20:05:47.586Z",
       "completed": null
     }
@@ -15523,6 +15523,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-26T20:17:03.587Z",
+      "task": 159,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Голоса и тайминг — Все 30 реплик записаны, тайминг 63,4 с",
+      "progress": 17
     }
   ]
 }
