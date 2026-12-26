@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 159,
-  "updated": "2026-12-26T19:21:32.690Z",
+  "updated": "2026-12-26T19:46:33.255Z",
   "tasks": [
     {
       "id": 1,
@@ -5805,11 +5805,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 33,
       "steps": [
         {
           "text": "Сборка и проверка файлов",
-          "done": false
+          "done": true
         },
         {
           "text": "Загрузка с расписанием",
@@ -5822,7 +5822,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-26T19:19:21.911Z",
-      "updated": "2026-12-26T19:19:21.914Z",
+      "updated": "2026-12-26T19:46:33.253Z",
       "started": "2026-12-26T19:19:21.911Z",
       "completed": null
     }
@@ -15433,6 +15433,14 @@
       "actor": "claude",
       "msg": "Обычное видео 16:9 стоит на 27.12 00:00 МСК (https://youtu.be/-Mxp6grK1rk), старый шортс удалён",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-26T19:46:33.253Z",
+      "task": 158,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сборка и проверка файлов",
+      "progress": 33
     }
   ]
 }
