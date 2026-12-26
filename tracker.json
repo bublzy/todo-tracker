@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 160,
-  "updated": "2026-12-26T20:39:59.111Z",
+  "updated": "2026-12-26T20:41:50.524Z",
   "tasks": [
     {
       "id": 1,
@@ -5837,7 +5837,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 83,
+      "progress": 100,
       "steps": [
         {
           "text": "Голоса и тайминг",
@@ -5861,12 +5861,12 @@
         },
         {
           "text": "Загрузка с расписанием",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-26T20:05:47.586Z",
-      "updated": "2026-12-26T20:39:59.109Z",
+      "updated": "2026-12-26T20:41:50.522Z",
       "started": "2026-12-26T20:05:47.586Z",
       "completed": null
     }
@@ -15563,6 +15563,14 @@
       "actor": "claude",
       "msg": "Звук, подписи, проверка файла — 63,4 с, −16 LUFS, петля чистая",
       "progress": 83
+    },
+    {
+      "ts": "2026-12-26T20:41:50.522Z",
+      "task": 159,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Загрузка с расписанием",
+      "progress": 100
     }
   ]
 }
