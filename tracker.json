@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 159,
-  "updated": "2026-12-26T19:19:21.914Z",
+  "updated": "2026-12-26T19:21:21.351Z",
   "tasks": [
     {
       "id": 1,
@@ -5768,7 +5768,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 80,
+      "progress": 100,
       "steps": [
         {
           "text": "Пробные кадры 16:9",
@@ -5788,12 +5788,12 @@
         },
         {
           "text": "Согласование удаления старого шортса",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-26T18:28:05.170Z",
-      "updated": "2026-12-26T19:19:14.441Z",
+      "updated": "2026-12-26T19:21:21.348Z",
       "started": "2026-12-26T18:28:05.170Z",
       "completed": null
     },
@@ -15417,6 +15417,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-26T19:21:21.348Z",
+      "task": 157,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Согласование удаления старого шортса",
+      "progress": 100
     }
   ]
 }
