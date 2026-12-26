@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 158,
-  "updated": "2026-12-26T18:41:03.470Z",
+  "updated": "2026-12-26T18:41:06.805Z",
   "tasks": [
     {
       "id": 1,
@@ -5767,7 +5767,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 80,
       "steps": [
         {
@@ -5793,7 +5793,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-26T18:28:05.170Z",
-      "updated": "2026-12-26T18:41:03.469Z",
+      "updated": "2026-12-26T18:41:06.804Z",
       "started": "2026-12-26T18:28:05.170Z",
       "completed": null
     }
@@ -15360,6 +15360,13 @@
       "type": "note",
       "actor": "claude",
       "msg": "Широкая версия стоит на 27.12 00:00 МСК. Ждёт решения: удаление старых шортсов. Потом ещё 4 ролика по одному раз в 12 часов"
+    },
+    {
+      "ts": "2026-12-26T18:41:06.804Z",
+      "task": 157,
+      "type": "blocked",
+      "actor": "claude",
+      "progress": 80
     }
   ]
 }
