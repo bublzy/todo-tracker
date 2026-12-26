@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 160,
-  "updated": "2026-12-26T20:41:50.524Z",
+  "updated": "2026-12-26T20:41:54.098Z",
   "tasks": [
     {
       "id": 1,
@@ -5836,7 +5836,7 @@
         "шортс"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -5866,9 +5866,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-26T20:05:47.586Z",
-      "updated": "2026-12-26T20:41:50.522Z",
+      "updated": "2026-12-26T20:41:54.098Z",
       "started": "2026-12-26T20:05:47.586Z",
-      "completed": null
+      "completed": "2026-12-26T20:41:54.097Z"
     }
   ],
   "events": [
@@ -15570,6 +15570,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Загрузка с расписанием",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-26T20:41:54.098Z",
+      "task": 159,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Ролик 63,4 с в расписании Funny Stuff Zone на 27.12 01:00 МСК: youtube.com/shorts/3O1J9W40A4o",
       "progress": 100
     }
   ]
