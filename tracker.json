@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 161,
-  "updated": "2026-12-26T21:59:06.303Z",
+  "updated": "2026-12-26T22:29:51.908Z",
   "tasks": [
     {
       "id": 1,
@@ -5878,7 +5878,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 17,
+      "progress": 33,
       "steps": [
         {
           "text": "Выбрать тему",
@@ -5886,7 +5886,7 @@
         },
         {
           "text": "Проверить факты",
-          "done": false
+          "done": true
         },
         {
           "text": "Сценарий и озвучка",
@@ -5907,7 +5907,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-26T21:54:13.002Z",
-      "updated": "2026-12-26T21:59:06.302Z",
+      "updated": "2026-12-26T22:29:51.906Z",
       "started": "2026-12-26T21:54:13.002Z",
       "completed": null
     }
@@ -15657,6 +15657,14 @@
       "actor": "claude",
       "msg": "Выбрать тему",
       "progress": 17
+    },
+    {
+      "ts": "2026-12-26T22:29:51.906Z",
+      "task": 160,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Проверить факты",
+      "progress": 33
     }
   ]
 }
