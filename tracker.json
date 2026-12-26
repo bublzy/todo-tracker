@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 160,
-  "updated": "2026-12-26T20:41:54.098Z",
+  "nextId": 161,
+  "updated": "2026-12-26T21:54:13.004Z",
   "tasks": [
     {
       "id": 1,
@@ -5869,6 +5869,47 @@
       "updated": "2026-12-26T20:41:54.098Z",
       "started": "2026-12-26T20:05:47.586Z",
       "completed": "2026-12-26T20:41:54.097Z"
+    },
+    {
+      "id": 160,
+      "title": "Наука — Сегодня: обычное видео 16:9 (не шортс)",
+      "description": "",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Выбрать тему",
+          "done": false
+        },
+        {
+          "text": "Проверить факты",
+          "done": false
+        },
+        {
+          "text": "Сценарий и озвучка",
+          "done": false
+        },
+        {
+          "text": "Сцены и черновик",
+          "done": false
+        },
+        {
+          "text": "Рендер и проверка",
+          "done": false
+        },
+        {
+          "text": "Обложка и загрузка с расписанием",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-26T21:54:13.002Z",
+      "updated": "2026-12-26T21:54:13.004Z",
+      "started": "2026-12-26T21:54:13.002Z",
+      "completed": null
     }
   ],
   "events": [
@@ -15579,6 +15620,20 @@
       "actor": "claude",
       "msg": "Ролик 63,4 с в расписании Funny Stuff Zone на 27.12 01:00 МСК: youtube.com/shorts/3O1J9W40A4o",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-26T21:54:13.004Z",
+      "task": 160,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-26T21:54:13.004Z",
+      "task": 160,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
