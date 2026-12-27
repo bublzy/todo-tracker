@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 162,
-  "updated": "2026-12-27T09:54:14.586Z",
+  "updated": "2026-12-27T09:54:19.539Z",
   "tasks": [
     {
       "id": 1,
@@ -5922,7 +5922,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 78,
+      "progress": 89,
       "steps": [
         {
           "text": "Выбрать фразы и планы",
@@ -5942,7 +5942,7 @@
         },
         {
           "text": "Звук, титры и проверка",
-          "done": false
+          "done": true
         },
         {
           "text": "Загрузка с расписанием и ссылкой",
@@ -5963,7 +5963,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T08:55:04.199Z",
-      "updated": "2026-12-27T09:54:14.582Z",
+      "updated": "2026-12-27T09:54:19.536Z",
       "started": "2026-12-27T08:55:04.199Z",
       "completed": null
     }
@@ -15883,6 +15883,14 @@
       "actor": "claude",
       "msg": "Рендер",
       "progress": 78
+    },
+    {
+      "ts": "2026-12-27T09:54:19.536Z",
+      "task": 161,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Звук, титры и проверка",
+      "progress": 89
     }
   ]
 }
