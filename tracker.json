@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 166,
-  "updated": "2026-12-27T22:16:21.675Z",
+  "updated": "2026-12-27T22:16:25.331Z",
   "tasks": [
     {
       "id": 1,
@@ -6084,7 +6084,7 @@
       "project": "Funny Stuff Zone",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -6114,9 +6114,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T21:31:04.121Z",
-      "updated": "2026-12-27T22:16:21.673Z",
+      "updated": "2026-12-27T22:16:25.331Z",
       "started": "2026-12-27T21:31:04.121Z",
-      "completed": null
+      "completed": "2026-12-27T22:16:25.329Z"
     }
   ],
   "events": [
@@ -16458,6 +16458,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Первый ролик в новой подаче",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-27T22:16:25.331Z",
+      "task": 165,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Выбраны две рубрики: «Коты с работой» и «Кото-криминал». «Кадровик» и «Дело о вазе» вышли 28.12 на YouTube Shorts и в Instagram.",
       "progress": 100
     }
   ]
