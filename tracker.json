@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 164,
-  "updated": "2026-12-27T15:08:01.448Z",
+  "updated": "2026-12-27T15:13:33.470Z",
   "tasks": [
     {
       "id": 1,
@@ -6012,7 +6012,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 33,
+      "progress": 67,
       "steps": [
         {
           "text": "Подготовить оформление",
@@ -6020,7 +6020,7 @@
         },
         {
           "text": "Регистрация",
-          "done": false
+          "done": true
         },
         {
           "text": "Первые ролики",
@@ -6029,7 +6029,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T11:52:18.998Z",
-      "updated": "2026-12-27T15:08:01.446Z",
+      "updated": "2026-12-27T15:13:33.467Z",
       "started": "2026-12-27T12:08:39.512Z",
       "completed": null
     }
@@ -16172,6 +16172,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 33
+    },
+    {
+      "ts": "2026-12-27T15:13:33.467Z",
+      "task": 163,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Регистрация",
+      "progress": 67
     }
   ]
 }
