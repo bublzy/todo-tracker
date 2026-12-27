@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 164,
-  "updated": "2026-12-27T15:13:42.450Z",
+  "updated": "2026-12-27T15:43:14.382Z",
   "tasks": [
     {
       "id": 1,
@@ -6012,7 +6012,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 67,
+      "progress": 100,
       "steps": [
         {
           "text": "Подготовить оформление",
@@ -6024,12 +6024,12 @@
         },
         {
           "text": "Первые ролики",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-27T11:52:18.998Z",
-      "updated": "2026-12-27T15:13:42.446Z",
+      "updated": "2026-12-27T15:43:14.380Z",
       "started": "2026-12-27T12:08:39.512Z",
       "completed": null
     }
@@ -16187,6 +16187,14 @@
       "type": "note",
       "actor": "claude",
       "msg": "Обе страницы Instagram созданы и оформлены, на «Кактусе» стоит метка ИИ. Собирается копия «Подлодки» для Odd But Science"
+    },
+    {
+      "ts": "2026-12-27T15:43:14.380Z",
+      "task": 163,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Первые ролики",
+      "progress": 100
     }
   ]
 }
