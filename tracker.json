@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 164,
-  "updated": "2026-12-27T12:17:17.745Z",
+  "updated": "2026-12-27T12:19:54.101Z",
   "tasks": [
     {
       "id": 1,
@@ -5975,7 +5975,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 60,
+      "progress": 80,
       "steps": [
         {
           "text": "Сценарий",
@@ -5991,7 +5991,7 @@
         },
         {
           "text": "Рендер и проверка",
-          "done": false
+          "done": true
         },
         {
           "text": "Загрузка с расписанием",
@@ -6000,7 +6000,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T11:52:15.315Z",
-      "updated": "2026-12-27T12:08:28.423Z",
+      "updated": "2026-12-27T12:19:54.095Z",
       "started": "2026-12-27T11:52:15.315Z",
       "completed": null
     },
@@ -16048,6 +16048,14 @@
       "actor": "claude",
       "msg": "Подготовить оформление",
       "progress": 33
+    },
+    {
+      "ts": "2026-12-27T12:19:54.095Z",
+      "task": 162,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер и проверка",
+      "progress": 80
     }
   ]
 }
