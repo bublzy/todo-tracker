@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 164,
-  "updated": "2026-12-27T14:47:52.774Z",
+  "updated": "2026-12-27T14:47:56.357Z",
   "tasks": [
     {
       "id": 1,
@@ -6011,7 +6011,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 33,
       "steps": [
         {
@@ -6029,7 +6029,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T11:52:18.998Z",
-      "updated": "2026-12-27T14:47:52.773Z",
+      "updated": "2026-12-27T14:47:56.356Z",
       "started": "2026-12-27T12:08:39.512Z",
       "completed": null
     }
@@ -16130,6 +16130,13 @@
       "type": "note",
       "actor": "claude",
       "msg": "Instagram котов создан и оформлен. Черновик первого ролика готов, ждём разрешения на публикацию. Осталась регистрация Odd But Science"
+    },
+    {
+      "ts": "2026-12-27T14:47:56.356Z",
+      "task": 163,
+      "type": "blocked",
+      "actor": "claude",
+      "progress": 33
     }
   ]
 }
