@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 164,
-  "updated": "2026-12-27T11:56:16.516Z",
+  "updated": "2026-12-27T11:56:20.154Z",
   "tasks": [
     {
       "id": 1,
@@ -5975,7 +5975,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 20,
+      "progress": 40,
       "steps": [
         {
           "text": "Сценарий",
@@ -5983,7 +5983,7 @@
         },
         {
           "text": "Озвучка",
-          "done": false
+          "done": true
         },
         {
           "text": "Сцены и черновик",
@@ -6000,7 +6000,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T11:52:15.315Z",
-      "updated": "2026-12-27T11:56:16.515Z",
+      "updated": "2026-12-27T11:56:20.152Z",
       "started": "2026-12-27T11:52:15.315Z",
       "completed": null
     },
@@ -16017,6 +16017,14 @@
       "actor": "claude",
       "msg": "Сценарий",
       "progress": 20
+    },
+    {
+      "ts": "2026-12-27T11:56:20.152Z",
+      "task": 162,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Озвучка",
+      "progress": 40
     }
   ]
 }
