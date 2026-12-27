@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-27T05:42:11.204Z",
+ "updated": "2026-12-27T13:13:13.447Z",
  "channel": {
   "id": "UCkSR5xWlAHwlPbU-FNJsMZg",
   "title": "Odd But Science",
@@ -10,9 +10,19 @@
   "channelViews": 617,
   "subs": 1,
   "hiddenSubs": false,
-  "videos": 2
+  "videos": 3
  },
  "videos": [
+  {
+   "id": "IOrxdVMF_Ng",
+   "title": "You're Trapped at the Bottom of the Ocean. The Way Out Is on Screen",
+   "published": "2026-12-27T09:00:35Z",
+   "duration": 122,
+   "thumb": "https://i.ytimg.com/vi/IOrxdVMF_Ng/mqdefault.jpg",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "-Mxp6grK1rk",
    "title": "You're Stuck 3 Feet From the Wall on a Space Station",
@@ -132,6 +142,18 @@
    "subs": 1,
    "videos": 2,
    "v": {
+    "-Mxp6grK1rk": 1,
+    "oQLTqMPy4Wo": 617
+   }
+  },
+  {
+   "ts": "2026-12-27T13:13:13.447Z",
+   "views": 618,
+   "channelViews": 617,
+   "subs": 1,
+   "videos": 3,
+   "v": {
+    "IOrxdVMF_Ng": 0,
     "-Mxp6grK1rk": 1,
     "oQLTqMPy4Wo": 617
    }
