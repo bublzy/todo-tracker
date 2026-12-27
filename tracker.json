@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 164,
-  "updated": "2026-12-27T12:45:05.646Z",
+  "updated": "2026-12-27T14:31:59.683Z",
   "tasks": [
     {
       "id": 1,
@@ -6011,7 +6011,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 33,
       "steps": [
         {
@@ -6029,7 +6029,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T11:52:18.998Z",
-      "updated": "2026-12-27T12:45:05.644Z",
+      "updated": "2026-12-27T14:31:59.681Z",
       "started": "2026-12-27T12:08:39.512Z",
       "completed": null
     }
@@ -16094,6 +16094,13 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "Instagram: коты Funny Stuff Zone и Odd But Science на английском. Ждём регистрацию владельцем (телефон или почта, код, пароль)",
+      "progress": 33
+    },
+    {
+      "ts": "2026-12-27T14:31:59.681Z",
+      "task": 163,
+      "type": "started",
+      "actor": "claude",
       "progress": 33
     }
   ]
