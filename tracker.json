@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 162,
-  "updated": "2026-12-27T09:09:37.558Z",
+  "updated": "2026-12-27T09:14:42.514Z",
   "tasks": [
     {
       "id": 1,
@@ -5922,7 +5922,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 50,
+      "progress": 44,
       "steps": [
         {
           "text": "Выбрать фразы и планы",
@@ -5955,11 +5955,15 @@
         {
           "text": "Снять с расписания широкие версии на Odd But Science",
           "done": true
+        },
+        {
+          "text": "Вертикальные «Станция» и «Дно океана» на Odd But Science",
+          "done": false
         }
       ],
       "actor": "claude",
       "created": "2026-12-27T08:55:04.199Z",
-      "updated": "2026-12-27T09:09:37.556Z",
+      "updated": "2026-12-27T09:14:42.496Z",
       "started": "2026-12-27T08:55:04.199Z",
       "completed": null
     }
@@ -15840,6 +15844,14 @@
       "actor": "claude",
       "msg": "Снять с расписания широкие версии на Odd But Science",
       "progress": 50
+    },
+    {
+      "ts": "2026-12-27T09:14:42.496Z",
+      "task": 161,
+      "type": "edited",
+      "actor": "claude",
+      "msg": "добавлен шаг: Вертикальные «Станция» и «Дно океана» на Odd But Science",
+      "progress": 44
     }
   ]
 }
