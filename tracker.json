@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 164,
-  "updated": "2026-12-27T14:33:02.509Z",
+  "updated": "2026-12-27T14:33:06.177Z",
   "tasks": [
     {
       "id": 1,
@@ -6011,7 +6011,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 33,
       "steps": [
         {
@@ -6029,7 +6029,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T11:52:18.998Z",
-      "updated": "2026-12-27T14:33:02.508Z",
+      "updated": "2026-12-27T14:33:06.176Z",
       "started": "2026-12-27T12:08:39.512Z",
       "completed": null
     }
@@ -16109,6 +16109,13 @@
       "type": "note",
       "actor": "claude",
       "msg": "Имя funnystuffzone в Instagram ещё свободно, вход в Chrome не выполнен. Нужен вход владельца или точное имя аккаунта"
+    },
+    {
+      "ts": "2026-12-27T14:33:06.176Z",
+      "task": 163,
+      "type": "blocked",
+      "actor": "claude",
+      "progress": 33
     }
   ]
 }
