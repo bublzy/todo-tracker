@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 162,
-  "updated": "2026-12-27T10:09:19.199Z",
+  "updated": "2026-12-27T10:09:23.930Z",
   "tasks": [
     {
       "id": 1,
@@ -5921,7 +5921,7 @@
         "shorts"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -5963,9 +5963,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T08:55:04.199Z",
-      "updated": "2026-12-27T10:09:19.198Z",
+      "updated": "2026-12-27T10:09:23.930Z",
       "started": "2026-12-27T08:55:04.199Z",
-      "completed": null
+      "completed": "2026-12-27T10:09:23.928Z"
     }
   ],
   "events": [
@@ -15913,6 +15913,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Английская версия для Odd But Science",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-27T10:09:23.930Z",
+      "task": 161,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Русский шортс опубликован 27.12 в 13:01 МСК. На Odd But Science в расписании: подлодка 27.12 19:00, Станция 28.12 00:00, Дно океана 28.12 02:00 МСК",
       "progress": 100
     }
   ]
