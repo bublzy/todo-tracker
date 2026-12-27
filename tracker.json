@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 166,
-  "updated": "2026-12-27T21:38:14.150Z",
+  "updated": "2026-12-27T21:40:54.981Z",
   "tasks": [
     {
       "id": 1,
@@ -6084,8 +6084,8 @@
       "project": "Funny Stuff Zone",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
-      "progress": 67,
+      "status": "doing",
+      "progress": 83,
       "steps": [
         {
           "text": "Что заходило по цифрам",
@@ -6105,7 +6105,7 @@
         },
         {
           "text": "Выбор стиля",
-          "done": false
+          "done": true
         },
         {
           "text": "Первый ролик в новой подаче",
@@ -6114,7 +6114,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T21:31:04.121Z",
-      "updated": "2026-12-27T21:38:14.149Z",
+      "updated": "2026-12-27T21:40:54.980Z",
       "started": "2026-12-27T21:31:04.121Z",
       "completed": null
     }
@@ -16421,6 +16421,14 @@
       "actor": "claude",
       "msg": "Жду выбор стиля: коты с работой, кото-криминал или кривой рисунок",
       "progress": 67
+    },
+    {
+      "ts": "2026-12-27T21:40:54.980Z",
+      "task": 165,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Выбор стиля — Выбран стиль «Коты с работой»",
+      "progress": 83
     }
   ]
 }
