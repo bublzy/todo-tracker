@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 162,
-  "updated": "2026-12-27T09:26:21.604Z",
+  "updated": "2026-12-27T09:40:14.984Z",
   "tasks": [
     {
       "id": 1,
@@ -5922,7 +5922,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 56,
+      "progress": 67,
       "steps": [
         {
           "text": "Выбрать фразы и планы",
@@ -5958,12 +5958,12 @@
         },
         {
           "text": "Вертикальные «Станция» и «Дно океана» на Odd But Science",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-27T08:55:04.199Z",
-      "updated": "2026-12-27T09:26:21.578Z",
+      "updated": "2026-12-27T09:40:14.981Z",
       "started": "2026-12-27T08:55:04.199Z",
       "completed": null
     }
@@ -15867,6 +15867,14 @@
       "type": "note",
       "actor": "claude",
       "msg": "Станция: вертикальный шортс на Odd But Science стоит на 28.12 00:00 МСК. Дно океана кодируется, подлодка рендерится."
+    },
+    {
+      "ts": "2026-12-27T09:40:14.981Z",
+      "task": 161,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Вертикальные «Станция» и «Дно океана» на Odd But Science",
+      "progress": 67
     }
   ]
 }
