@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 164,
-  "updated": "2026-12-27T12:44:50.254Z",
+  "updated": "2026-12-27T12:45:05.646Z",
   "tasks": [
     {
       "id": 1,
@@ -6029,7 +6029,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T11:52:18.998Z",
-      "updated": "2026-12-27T12:22:09.623Z",
+      "updated": "2026-12-27T12:45:05.644Z",
       "started": "2026-12-27T12:08:39.512Z",
       "completed": null
     }
@@ -16087,6 +16087,14 @@
       "type": "note",
       "actor": "claude",
       "msg": "Публикация перенесена на 27.12 в 20:00 МСК"
+    },
+    {
+      "ts": "2026-12-27T12:45:05.644Z",
+      "task": 163,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Instagram: коты Funny Stuff Zone и Odd But Science на английском. Ждём регистрацию владельцем (телефон или почта, код, пароль)",
+      "progress": 33
     }
   ]
 }
