@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 166,
-  "updated": "2026-12-27T21:38:06.979Z",
+  "updated": "2026-12-27T21:38:10.495Z",
   "tasks": [
     {
       "id": 1,
@@ -6085,7 +6085,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 50,
+      "progress": 67,
       "steps": [
         {
           "text": "Что заходило по цифрам",
@@ -6101,7 +6101,7 @@
         },
         {
           "text": "Пробные кадры новых стилей",
-          "done": false
+          "done": true
         },
         {
           "text": "Выбор стиля",
@@ -6114,7 +6114,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T21:31:04.121Z",
-      "updated": "2026-12-27T21:38:06.978Z",
+      "updated": "2026-12-27T21:38:10.493Z",
       "started": "2026-12-27T21:31:04.121Z",
       "completed": null
     }
@@ -16405,6 +16405,14 @@
       "actor": "claude",
       "msg": "Подачи и примеры шуток",
       "progress": 50
+    },
+    {
+      "ts": "2026-12-27T21:38:10.493Z",
+      "task": 165,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Пробные кадры новых стилей",
+      "progress": 67
     }
   ]
 }
