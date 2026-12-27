@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 164,
-  "updated": "2026-12-27T12:08:39.524Z",
+  "updated": "2026-12-27T12:17:17.745Z",
   "tasks": [
     {
       "id": 1,
@@ -6012,11 +6012,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 33,
       "steps": [
         {
           "text": "Подготовить оформление",
-          "done": false
+          "done": true
         },
         {
           "text": "Регистрация",
@@ -6029,7 +6029,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T11:52:18.998Z",
-      "updated": "2026-12-27T12:08:39.523Z",
+      "updated": "2026-12-27T12:17:17.743Z",
       "started": "2026-12-27T12:08:39.512Z",
       "completed": null
     }
@@ -16040,6 +16040,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-27T12:17:17.743Z",
+      "task": 163,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Подготовить оформление",
+      "progress": 33
     }
   ]
 }
