@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 164,
-  "updated": "2026-12-27T15:43:18.177Z",
+  "updated": "2026-12-27T15:43:21.753Z",
   "tasks": [
     {
       "id": 1,
@@ -6011,7 +6011,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 100,
       "steps": [
         {
@@ -6029,7 +6029,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T11:52:18.998Z",
-      "updated": "2026-12-27T15:43:18.175Z",
+      "updated": "2026-12-27T15:43:21.752Z",
       "started": "2026-12-27T12:08:39.512Z",
       "completed": null
     }
@@ -16202,6 +16202,13 @@
       "type": "note",
       "actor": "claude",
       "msg": "Опубликованы первые ролики: коты — Кактус, Odd But Science — Подлодка и Пингвин-папа, все с меткой ИИ. Осталось: ссылки на YouTube в профилях (владелец, с телефона) и решение по TikTok"
+    },
+    {
+      "ts": "2026-12-27T15:43:21.752Z",
+      "task": 163,
+      "type": "blocked",
+      "actor": "claude",
+      "progress": 100
     }
   ]
 }
