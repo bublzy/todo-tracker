@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 161,
-  "updated": "2026-12-27T00:00:58.469Z",
+  "nextId": 162,
+  "updated": "2026-12-27T08:55:04.201Z",
   "tasks": [
     {
       "id": 1,
@@ -5910,6 +5910,50 @@
       "updated": "2026-12-27T00:00:58.469Z",
       "started": "2026-12-26T21:54:13.002Z",
       "completed": "2026-12-27T00:00:58.468Z"
+    },
+    {
+      "id": 161,
+      "title": "Наука — Сегодня: шортс «Побег с подлодки»",
+      "description": "Вертикальная версия 1,5–2 минуты со ссылкой на полное видео",
+      "project": "reels",
+      "tags": [
+        "youtube",
+        "shorts"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Выбрать фразы и планы",
+          "done": false
+        },
+        {
+          "text": "Перестроить кадры под вертикаль",
+          "done": false
+        },
+        {
+          "text": "Проверить черновик всех планов",
+          "done": false
+        },
+        {
+          "text": "Рендер",
+          "done": false
+        },
+        {
+          "text": "Звук, титры и проверка",
+          "done": false
+        },
+        {
+          "text": "Загрузка с расписанием и ссылкой",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-27T08:55:04.199Z",
+      "updated": "2026-12-27T08:55:04.201Z",
+      "started": "2026-12-27T08:55:04.199Z",
+      "completed": null
     }
   ],
   "events": [
@@ -15719,6 +15763,20 @@
       "actor": "claude",
       "msg": "Опубликовано 27.12 в 02:59 МСК: «Как выбраться из затонувшей подлодки», 3:30, 16:9, своя обложка и главы. https://youtu.be/NJZS51AlynE",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-27T08:55:04.201Z",
+      "task": 161,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-27T08:55:04.201Z",
+      "task": 161,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
