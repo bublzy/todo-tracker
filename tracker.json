@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 162,
-  "updated": "2026-12-27T10:09:23.930Z",
+  "nextId": 163,
+  "updated": "2026-12-27T11:52:15.317Z",
   "tasks": [
     {
       "id": 1,
@@ -5966,6 +5966,43 @@
       "updated": "2026-12-27T10:09:23.930Z",
       "started": "2026-12-27T08:55:04.199Z",
       "completed": "2026-12-27T10:09:23.928Z"
+    },
+    {
+      "id": 162,
+      "title": "Коты: шортс «Кактус шантажирует моих котов»",
+      "description": "Funny Stuff Zone, петля около минуты, каждые 5 секунд слом ожидания",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий",
+          "done": false
+        },
+        {
+          "text": "Озвучка",
+          "done": false
+        },
+        {
+          "text": "Сцены и черновик",
+          "done": false
+        },
+        {
+          "text": "Рендер и проверка",
+          "done": false
+        },
+        {
+          "text": "Загрузка с расписанием",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-27T11:52:15.315Z",
+      "updated": "2026-12-27T11:52:15.317Z",
+      "started": "2026-12-27T11:52:15.315Z",
+      "completed": null
     }
   ],
   "events": [
@@ -15922,6 +15959,20 @@
       "actor": "claude",
       "msg": "Русский шортс опубликован 27.12 в 13:01 МСК. На Odd But Science в расписании: подлодка 27.12 19:00, Станция 28.12 00:00, Дно океана 28.12 02:00 МСК",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-27T11:52:15.317Z",
+      "task": 162,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-27T11:52:15.317Z",
+      "task": 162,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
