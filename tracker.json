@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 165,
-  "updated": "2026-12-27T21:02:47.200Z",
+  "updated": "2026-12-27T21:17:32.165Z",
   "tasks": [
     {
       "id": 1,
@@ -6048,7 +6048,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 20,
+      "progress": 40,
       "steps": [
         {
           "text": "Сценарии и голоса",
@@ -6056,7 +6056,7 @@
         },
         {
           "text": "Мандарин: сцены и рендер",
-          "done": false
+          "done": true
         },
         {
           "text": "Снежок: сцены и рендер",
@@ -6073,7 +6073,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T20:49:17.431Z",
-      "updated": "2026-12-27T21:02:47.198Z",
+      "updated": "2026-12-27T21:17:32.163Z",
       "started": "2026-12-27T20:49:17.431Z",
       "completed": null
     }
@@ -16304,6 +16304,14 @@
       "actor": "claude",
       "msg": "Сценарии и голоса",
       "progress": 20
+    },
+    {
+      "ts": "2026-12-27T21:17:32.163Z",
+      "task": 164,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Мандарин: сцены и рендер",
+      "progress": 40
     }
   ]
 }
