@@ -1,25 +1,35 @@
 {
  "version": 1,
- "updated": "2026-12-26T21:48:05.797Z",
+ "updated": "2026-12-27T05:42:10.366Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Наука — Сегодня",
   "handle": "@nauka_segodnya",
   "thumb": "https://yt3.ggpht.com/tkIURkvL9C8XJdymSo6Re_7lNLdPVBc-YDWn8TC_8I0XMlYJKH9fiGj1XXTXBHuI_aqlkBkP=s240-c-k-c0x00ffffff-no-rj",
-  "views": 24692,
+  "views": 24792,
   "channelViews": 21729,
   "subs": 19,
   "hiddenSubs": false,
-  "videos": 19
+  "videos": 20
  },
  "videos": [
+  {
+   "id": "NJZS51AlynE",
+   "title": "Как выбраться из затонувшей подлодки. И при чём тут орущий кот",
+   "published": "2026-12-26T23:59:38Z",
+   "duration": 211,
+   "thumb": "https://i.ytimg.com/vi/NJZS51AlynE/mqdefault.jpg",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "ieeFC8TOo7g",
    "title": "За 61 секунду умрут 200 миллионов твоих клеток 😳⏱️ #shorts",
    "published": "2026-12-25T21:30:39Z",
    "duration": 62,
    "thumb": "https://i.ytimg.com/vi/ieeFC8TOo7g/mqdefault.jpg",
-   "views": 1421,
+   "views": 1431,
    "likes": 36,
    "comments": 1
   },
@@ -29,8 +39,8 @@
    "published": "2026-12-25T19:30:22Z",
    "duration": 101,
    "thumb": "https://i.ytimg.com/vi/KfuotYkSYkI/mqdefault.jpg",
-   "views": 3015,
-   "likes": 61,
+   "views": 3081,
+   "likes": 62,
    "comments": 0
   },
   {
@@ -49,7 +59,7 @@
    "published": "2026-12-24T22:30:00Z",
    "duration": 65,
    "thumb": "https://i.ytimg.com/vi/PXdDILbfPpw/mqdefault.jpg",
-   "views": 1942,
+   "views": 1963,
    "likes": 18,
    "comments": 3
   },
@@ -59,7 +69,7 @@
    "published": "2026-12-24T21:30:25Z",
    "duration": 79,
    "thumb": "https://i.ytimg.com/vi/FRYHLbS3Hwk/mqdefault.jpg",
-   "views": 1785,
+   "views": 1786,
    "likes": 37,
    "comments": 0
   },
@@ -119,7 +129,7 @@
    "published": "2026-12-17T19:55:32Z",
    "duration": 120,
    "thumb": "https://i.ytimg.com/vi/N3a-_tpbg0E/mqdefault.jpg",
-   "views": 1276,
+   "views": 1277,
    "likes": 24,
    "comments": 0
   },
@@ -1345,6 +1355,35 @@
     "-mp6HpckGAw": 1323,
     "JUXT36ZD12w": 1436,
     "N3a-_tpbg0E": 1276,
+    "D6aQmsFkQMs": 1360,
+    "CYRK5N4erCk": 1489,
+    "NTTxBq9iUZM": 1287,
+    "NIMKbOUHFgI": 1215,
+    "1Cl7bDr4AZA": 1242,
+    "swZW4oqivxE": 1286,
+    "O0FypmBZ7E4": 20,
+    "udKb8RWEOgM": 156
+   }
+  },
+  {
+   "ts": "2026-12-27T05:42:10.366Z",
+   "views": 24792,
+   "channelViews": 21729,
+   "subs": 19,
+   "videos": 20,
+   "v": {
+    "NJZS51AlynE": 1,
+    "ieeFC8TOo7g": 1431,
+    "KfuotYkSYkI": 3081,
+    "bGubvXVFLZs": 1427,
+    "PXdDILbfPpw": 1963,
+    "FRYHLbS3Hwk": 1786,
+    "cGip7ro0nwc": 1197,
+    "uJwlJ9RxLMY": 551,
+    "pNeP1eF9DsY": 1264,
+    "-mp6HpckGAw": 1323,
+    "JUXT36ZD12w": 1436,
+    "N3a-_tpbg0E": 1277,
     "D6aQmsFkQMs": 1360,
     "CYRK5N4erCk": 1489,
     "NTTxBq9iUZM": 1287,
