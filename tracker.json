@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 161,
-  "updated": "2026-12-27T00:00:54.450Z",
+  "updated": "2026-12-27T00:00:58.469Z",
   "tasks": [
     {
       "id": 1,
@@ -5877,7 +5877,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -5907,9 +5907,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-26T21:54:13.002Z",
-      "updated": "2026-12-27T00:00:54.448Z",
+      "updated": "2026-12-27T00:00:58.469Z",
       "started": "2026-12-26T21:54:13.002Z",
-      "completed": null
+      "completed": "2026-12-27T00:00:58.468Z"
     }
   ],
   "events": [
@@ -15710,6 +15710,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Обложка и загрузка с расписанием",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-27T00:00:58.469Z",
+      "task": 160,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликовано 27.12 в 02:59 МСК: «Как выбраться из затонувшей подлодки», 3:30, 16:9, своя обложка и главы. https://youtu.be/NJZS51AlynE",
       "progress": 100
     }
   ]
