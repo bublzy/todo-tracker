@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 162,
-  "updated": "2026-12-27T09:40:14.984Z",
+  "updated": "2026-12-27T09:54:14.586Z",
   "tasks": [
     {
       "id": 1,
@@ -5922,7 +5922,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 67,
+      "progress": 78,
       "steps": [
         {
           "text": "Выбрать фразы и планы",
@@ -5938,7 +5938,7 @@
         },
         {
           "text": "Рендер",
-          "done": false
+          "done": true
         },
         {
           "text": "Звук, титры и проверка",
@@ -5963,7 +5963,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T08:55:04.199Z",
-      "updated": "2026-12-27T09:40:14.981Z",
+      "updated": "2026-12-27T09:54:14.582Z",
       "started": "2026-12-27T08:55:04.199Z",
       "completed": null
     }
@@ -15875,6 +15875,14 @@
       "actor": "claude",
       "msg": "Вертикальные «Станция» и «Дно океана» на Odd But Science",
       "progress": 67
+    },
+    {
+      "ts": "2026-12-27T09:54:14.582Z",
+      "task": 161,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер",
+      "progress": 78
     }
   ]
 }
