@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 166,
-  "updated": "2026-12-27T21:31:04.122Z",
+  "updated": "2026-12-27T21:33:19.172Z",
   "tasks": [
     {
       "id": 1,
@@ -6085,11 +6085,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Что заходило по цифрам",
-          "done": false
+          "done": true
         },
         {
           "text": "Что смешит взрослых сейчас",
@@ -6114,7 +6114,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T21:31:04.121Z",
-      "updated": "2026-12-27T21:31:04.122Z",
+      "updated": "2026-12-27T21:33:19.170Z",
       "started": "2026-12-27T21:31:04.121Z",
       "completed": null
     }
@@ -16381,6 +16381,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-27T21:33:19.170Z",
+      "task": 165,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Что заходило по цифрам",
+      "progress": 17
     }
   ]
 }
