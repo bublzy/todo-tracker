@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 164,
-  "updated": "2026-12-27T12:22:02.439Z",
+  "updated": "2026-12-27T12:22:06.162Z",
   "tasks": [
     {
       "id": 1,
@@ -5974,7 +5974,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -6000,9 +6000,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T11:52:15.315Z",
-      "updated": "2026-12-27T12:22:02.438Z",
+      "updated": "2026-12-27T12:22:06.162Z",
       "started": "2026-12-27T11:52:15.315Z",
-      "completed": null
+      "completed": "2026-12-27T12:22:06.160Z"
     },
     {
       "id": 163,
@@ -16063,6 +16063,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Загрузка с расписанием",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-27T12:22:06.162Z",
+      "task": 162,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Шортс «Кактус шантажирует моих котов» (61 с) загружен, выйдет 28.12 в 00:00 МСК: https://youtube.com/shorts/61L7vDNN914",
       "progress": 100
     }
   ]
