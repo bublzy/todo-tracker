@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 163,
-  "updated": "2026-12-27T11:52:15.317Z",
+  "nextId": 164,
+  "updated": "2026-12-27T11:52:19.000Z",
   "tasks": [
     {
       "id": 1,
@@ -6002,6 +6002,35 @@
       "created": "2026-12-27T11:52:15.315Z",
       "updated": "2026-12-27T11:52:15.317Z",
       "started": "2026-12-27T11:52:15.315Z",
+      "completed": null
+    },
+    {
+      "id": 163,
+      "title": "Страницы Instagram (2) и TikTok",
+      "description": "Подготовить имена, описания, аватарки; регистрацию завершает владелец",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Подготовить оформление",
+          "done": false
+        },
+        {
+          "text": "Регистрация",
+          "done": false
+        },
+        {
+          "text": "Первые ролики",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-27T11:52:18.998Z",
+      "updated": "2026-12-27T11:52:19.000Z",
+      "started": null,
       "completed": null
     }
   ],
@@ -15971,6 +16000,13 @@
       "ts": "2026-12-27T11:52:15.317Z",
       "task": 162,
       "type": "started",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-27T11:52:19.000Z",
+      "task": 163,
+      "type": "created",
       "actor": "claude",
       "progress": 0
     }
