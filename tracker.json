@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 164,
-  "updated": "2026-12-27T19:53:25.869Z",
+  "updated": "2026-12-27T19:53:29.664Z",
   "tasks": [
     {
       "id": 1,
@@ -6012,7 +6012,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 100,
+      "progress": 75,
       "steps": [
         {
           "text": "Подготовить оформление",
@@ -6025,11 +6025,15 @@
         {
           "text": "Первые ролики",
           "done": true
+        },
+        {
+          "text": "Станция и Дно океана в Instagram",
+          "done": false
         }
       ],
       "actor": "claude",
       "created": "2026-12-27T11:52:18.998Z",
-      "updated": "2026-12-27T19:53:25.867Z",
+      "updated": "2026-12-27T19:53:29.663Z",
       "started": "2026-12-27T12:08:39.512Z",
       "completed": null
     }
@@ -16216,6 +16220,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-27T19:53:29.663Z",
+      "task": 163,
+      "type": "edited",
+      "actor": "claude",
+      "msg": "добавлен шаг: Станция и Дно океана в Instagram",
+      "progress": 75
     }
   ]
 }
