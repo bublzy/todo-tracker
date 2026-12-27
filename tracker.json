@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 161,
-  "updated": "2026-12-26T23:40:20.947Z",
+  "updated": "2026-12-27T00:00:54.450Z",
   "tasks": [
     {
       "id": 1,
@@ -5878,7 +5878,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 83,
+      "progress": 100,
       "steps": [
         {
           "text": "Выбрать тему",
@@ -5902,12 +5902,12 @@
         },
         {
           "text": "Обложка и загрузка с расписанием",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-26T21:54:13.002Z",
-      "updated": "2026-12-26T23:40:20.945Z",
+      "updated": "2026-12-27T00:00:54.448Z",
       "started": "2026-12-26T21:54:13.002Z",
       "completed": null
     }
@@ -15703,6 +15703,14 @@
       "actor": "claude",
       "msg": "Рендер и проверка",
       "progress": 83
+    },
+    {
+      "ts": "2026-12-27T00:00:54.448Z",
+      "task": 160,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Обложка и загрузка с расписанием",
+      "progress": 100
     }
   ]
 }
