@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 162,
-  "updated": "2026-12-27T09:03:56.759Z",
+  "updated": "2026-12-27T09:06:14.811Z",
   "tasks": [
     {
       "id": 1,
@@ -5922,7 +5922,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 50,
+      "progress": 43,
       "steps": [
         {
           "text": "Выбрать фразы и планы",
@@ -5947,11 +5947,15 @@
         {
           "text": "Загрузка с расписанием и ссылкой",
           "done": false
+        },
+        {
+          "text": "Английская версия для Odd But Science",
+          "done": false
         }
       ],
       "actor": "claude",
       "created": "2026-12-27T08:55:04.199Z",
-      "updated": "2026-12-27T09:03:56.758Z",
+      "updated": "2026-12-27T09:06:14.809Z",
       "started": "2026-12-27T08:55:04.199Z",
       "completed": null
     }
@@ -15808,6 +15812,14 @@
       "actor": "claude",
       "msg": "Проверить черновик всех планов",
       "progress": 50
+    },
+    {
+      "ts": "2026-12-27T09:06:14.809Z",
+      "task": 161,
+      "type": "edited",
+      "actor": "claude",
+      "msg": "добавлен шаг: Английская версия для Odd But Science",
+      "progress": 43
     }
   ]
 }
