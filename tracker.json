@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 164,
-  "updated": "2026-12-27T20:44:44.141Z",
+  "nextId": 165,
+  "updated": "2026-12-27T20:49:17.433Z",
   "tasks": [
     {
       "id": 1,
@@ -6035,6 +6035,46 @@
       "created": "2026-12-27T11:52:18.998Z",
       "updated": "2026-12-27T20:44:44.139Z",
       "started": "2026-12-27T12:08:39.512Z",
+      "completed": null
+    },
+    {
+      "id": 164,
+      "title": "Мандарин и Снежок в новом стиле для Instagram",
+      "description": "Два самых популярных ролика Funny Stuff Zone переделать в стиль 519 и выложить в Instagram котов",
+      "project": "Funny Stuff Zone",
+      "tags": [
+        "instagram",
+        "коты"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарии и голоса",
+          "done": false
+        },
+        {
+          "text": "Мандарин: сцены и рендер",
+          "done": false
+        },
+        {
+          "text": "Снежок: сцены и рендер",
+          "done": false
+        },
+        {
+          "text": "Проверка кадров, звука и размера",
+          "done": false
+        },
+        {
+          "text": "Публикация в Instagram",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-27T20:49:17.431Z",
+      "updated": "2026-12-27T20:49:17.433Z",
+      "started": "2026-12-27T20:49:17.431Z",
       "completed": null
     }
   ],
@@ -16242,6 +16282,20 @@
       "type": "note",
       "actor": "claude",
       "msg": "Русская «Станция» опубликована сразу, 27.12 около 23:44 МСК"
+    },
+    {
+      "ts": "2026-12-27T20:49:17.432Z",
+      "task": 164,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-27T20:49:17.433Z",
+      "task": 164,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
