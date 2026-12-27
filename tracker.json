@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 162,
-  "updated": "2026-12-27T10:09:15.558Z",
+  "updated": "2026-12-27T10:09:19.199Z",
   "tasks": [
     {
       "id": 1,
@@ -5963,7 +5963,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T08:55:04.199Z",
-      "updated": "2026-12-27T10:09:15.557Z",
+      "updated": "2026-12-27T10:09:19.198Z",
       "started": "2026-12-27T08:55:04.199Z",
       "completed": null
     }
@@ -15905,6 +15905,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Загрузка с расписанием и ссылкой",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-27T10:09:19.198Z",
+      "task": 161,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Английская версия для Odd But Science",
       "progress": 100
     }
   ]
