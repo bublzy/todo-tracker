@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 164,
-  "updated": "2026-12-27T12:22:06.162Z",
+  "updated": "2026-12-27T12:22:09.624Z",
   "tasks": [
     {
       "id": 1,
@@ -6011,7 +6011,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 33,
       "steps": [
         {
@@ -6029,7 +6029,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T11:52:18.998Z",
-      "updated": "2026-12-27T12:17:17.743Z",
+      "updated": "2026-12-27T12:22:09.623Z",
       "started": "2026-12-27T12:08:39.512Z",
       "completed": null
     }
@@ -16072,6 +16072,14 @@
       "actor": "claude",
       "msg": "Шортс «Кактус шантажирует моих котов» (61 с) загружен, выйдет 28.12 в 00:00 МСК: https://youtube.com/shorts/61L7vDNN914",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-27T12:22:09.623Z",
+      "task": 163,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Имена, описания и аватары готовы. Нужен выбор каналов и регистрация владельцем (телефон или почта, код, пароль)",
+      "progress": 33
     }
   ]
 }
