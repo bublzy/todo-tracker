@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 167,
-  "updated": "2026-12-28T21:29:58.665Z",
+  "updated": "2026-12-28T21:32:49.734Z",
   "tasks": [
     {
       "id": 1,
@@ -6125,8 +6125,8 @@
       "project": "Funny Stuff Zone",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
-      "progress": 40,
+      "status": "doing",
+      "progress": 60,
       "steps": [
         {
           "text": "Разбор шуток двух роликов",
@@ -6138,7 +6138,7 @@
         },
         {
           "text": "Согласовать сценарий",
-          "done": false
+          "done": true
         },
         {
           "text": "Анимация и звук",
@@ -6151,7 +6151,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-28T21:29:46.009Z",
-      "updated": "2026-12-28T21:29:58.663Z",
+      "updated": "2026-12-28T21:32:49.733Z",
       "started": "2026-12-28T21:29:46.009Z",
       "completed": null
     }
@@ -16563,6 +16563,14 @@
       "actor": "claude",
       "msg": "Жду решения по сценарию «Похищение»",
       "progress": 40
+    },
+    {
+      "ts": "2026-12-28T21:32:49.733Z",
+      "task": 166,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Согласовать сценарий",
+      "progress": 60
     }
   ]
 }
