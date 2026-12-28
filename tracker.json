@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 167,
-  "updated": "2026-12-28T21:29:54.031Z",
+  "updated": "2026-12-28T21:29:58.665Z",
   "tasks": [
     {
       "id": 1,
@@ -6125,7 +6125,7 @@
       "project": "Funny Stuff Zone",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 40,
       "steps": [
         {
@@ -6151,7 +6151,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-28T21:29:46.009Z",
-      "updated": "2026-12-28T21:29:54.030Z",
+      "updated": "2026-12-28T21:29:58.663Z",
       "started": "2026-12-28T21:29:46.009Z",
       "completed": null
     }
@@ -16554,6 +16554,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Новый сценарий",
+      "progress": 40
+    },
+    {
+      "ts": "2026-12-28T21:29:58.663Z",
+      "task": 166,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду решения по сценарию «Похищение»",
       "progress": 40
     }
   ]
