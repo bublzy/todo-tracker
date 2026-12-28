@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 167,
-  "updated": "2026-12-28T21:45:19.044Z",
+  "updated": "2026-12-28T21:56:21.179Z",
   "tasks": [
     {
       "id": 1,
@@ -6126,7 +6126,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 80,
+      "progress": 100,
       "steps": [
         {
           "text": "Разбор шуток двух роликов",
@@ -6146,12 +6146,12 @@
         },
         {
           "text": "Проверка и публикация",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-28T21:29:46.009Z",
-      "updated": "2026-12-28T21:45:19.029Z",
+      "updated": "2026-12-28T21:56:21.177Z",
       "started": "2026-12-28T21:29:46.009Z",
       "completed": null
     }
@@ -16601,6 +16601,14 @@
       "actor": "claude",
       "msg": "Анимация и звук",
       "progress": 80
+    },
+    {
+      "ts": "2026-12-28T21:56:21.177Z",
+      "task": 166,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Проверка и публикация",
+      "progress": 100
     }
   ]
 }
