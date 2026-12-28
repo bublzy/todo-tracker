@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 167,
-  "updated": "2026-12-28T21:32:53.576Z",
+  "updated": "2026-12-28T21:33:51.736Z",
   "tasks": [
     {
       "id": 1,
@@ -6033,7 +6033,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-27T11:52:18.998Z",
-      "updated": "2026-12-28T21:28:30.358Z",
+      "updated": "2026-12-28T21:33:51.735Z",
       "started": "2026-12-27T12:08:39.512Z",
       "completed": null
     },
@@ -16579,6 +16579,13 @@
       "actor": "claude",
       "msg": "Сценарий согласован, делаю анимацию",
       "progress": 60
+    },
+    {
+      "ts": "2026-12-28T21:33:51.735Z",
+      "task": 163,
+      "type": "note",
+      "actor": "claude",
+      "msg": "«Станция» вышла в Instagram дважды: https://www.instagram.com/reel/Dhgdl-fttOr/ (00:25, другая сессия) и дубль https://www.instagram.com/reel/DhgeNp8NjDc/ (00:30, задание по расписанию). Ничего не удалялось, лишнюю копию должен убрать владелец."
     }
   ]
 }
