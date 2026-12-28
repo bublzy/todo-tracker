@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 167,
-  "updated": "2026-12-28T21:36:46.669Z",
+  "updated": "2026-12-28T21:45:19.044Z",
   "tasks": [
     {
       "id": 1,
@@ -6126,7 +6126,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 60,
+      "progress": 80,
       "steps": [
         {
           "text": "Разбор шуток двух роликов",
@@ -6142,7 +6142,7 @@
         },
         {
           "text": "Анимация и звук",
-          "done": false
+          "done": true
         },
         {
           "text": "Проверка и публикация",
@@ -6151,7 +6151,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-28T21:29:46.009Z",
-      "updated": "2026-12-28T21:32:53.575Z",
+      "updated": "2026-12-28T21:45:19.029Z",
       "started": "2026-12-28T21:29:46.009Z",
       "completed": null
     }
@@ -16593,6 +16593,14 @@
       "type": "note",
       "actor": "claude",
       "msg": "Дубль «Станции» (DhgeNp8NjDc) удалён по решению владельца. Осталась одна: https://www.instagram.com/reel/Dhgdl-fttOr/"
+    },
+    {
+      "ts": "2026-12-28T21:45:19.029Z",
+      "task": 166,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Анимация и звук",
+      "progress": 80
     }
   ]
 }
