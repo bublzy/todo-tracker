@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 167,
-  "updated": "2026-12-28T21:29:46.011Z",
+  "updated": "2026-12-28T21:29:49.841Z",
   "tasks": [
     {
       "id": 1,
@@ -6126,11 +6126,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Разбор шуток двух роликов",
-          "done": false
+          "done": true
         },
         {
           "text": "Новый сценарий",
@@ -6151,7 +6151,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-28T21:29:46.009Z",
-      "updated": "2026-12-28T21:29:46.011Z",
+      "updated": "2026-12-28T21:29:49.840Z",
       "started": "2026-12-28T21:29:46.009Z",
       "completed": null
     }
@@ -16539,6 +16539,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-28T21:29:49.840Z",
+      "task": 166,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Разбор шуток двух роликов",
+      "progress": 20
     }
   ]
 }
