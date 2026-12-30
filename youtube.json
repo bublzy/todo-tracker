@@ -1,13 +1,13 @@
 {
  "version": 1,
- "updated": "2026-12-29T23:35:09.267Z",
+ "updated": "2026-12-30T06:20:33.824Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Наука — Сегодня",
   "handle": "@nauka_segodnya",
   "thumb": "https://yt3.ggpht.com/tkIURkvL9C8XJdymSo6Re_7lNLdPVBc-YDWn8TC_8I0XMlYJKH9fiGj1XXTXBHuI_aqlkBkP=s240-c-k-c0x00ffffff-no-rj",
-  "views": 27678,
-  "channelViews": 27642,
+  "views": 27685,
+  "channelViews": 27680,
   "subs": 26,
   "hiddenSubs": false,
   "videos": 22
@@ -49,7 +49,7 @@
    "published": "2026-12-25T21:30:39Z",
    "duration": 62,
    "thumb": "https://i.ytimg.com/vi/ieeFC8TOo7g/mqdefault.jpg",
-   "views": 1476,
+   "views": 1478,
    "likes": 37,
    "comments": 1
   },
@@ -59,7 +59,7 @@
    "published": "2026-12-25T19:30:22Z",
    "duration": 101,
    "thumb": "https://i.ytimg.com/vi/KfuotYkSYkI/mqdefault.jpg",
-   "views": 3348,
+   "views": 3349,
    "likes": 64,
    "comments": 0
   },
@@ -79,7 +79,7 @@
    "published": "2026-12-24T22:30:00Z",
    "duration": 65,
    "thumb": "https://i.ytimg.com/vi/PXdDILbfPpw/mqdefault.jpg",
-   "views": 2095,
+   "views": 2097,
    "likes": 21,
    "comments": 4
   },
@@ -149,7 +149,7 @@
    "published": "2026-12-17T19:55:32Z",
    "duration": 120,
    "thumb": "https://i.ytimg.com/vi/N3a-_tpbg0E/mqdefault.jpg",
-   "views": 1277,
+   "views": 1278,
    "likes": 24,
    "comments": 0
   },
@@ -229,7 +229,7 @@
    "published": "2026-11-18T20:26:51Z",
    "duration": 55,
    "thumb": "https://i.ytimg.com/vi/udKb8RWEOgM/mqdefault.jpg",
-   "views": 156,
+   "views": 157,
    "likes": 8,
    "comments": 1
   }
@@ -1645,6 +1645,37 @@
     "swZW4oqivxE": 1287,
     "O0FypmBZ7E4": 20,
     "udKb8RWEOgM": 156
+   }
+  },
+  {
+   "ts": "2026-12-30T06:20:33.824Z",
+   "views": 27685,
+   "channelViews": 27680,
+   "subs": 26,
+   "videos": 22,
+   "v": {
+    "xpJa4jmLy8A": 1061,
+    "m9ey_56JBBA": 1357,
+    "NJZS51AlynE": 1,
+    "ieeFC8TOo7g": 1478,
+    "KfuotYkSYkI": 3349,
+    "bGubvXVFLZs": 1433,
+    "PXdDILbfPpw": 2097,
+    "FRYHLbS3Hwk": 1796,
+    "cGip7ro0nwc": 1197,
+    "uJwlJ9RxLMY": 551,
+    "pNeP1eF9DsY": 1264,
+    "-mp6HpckGAw": 1324,
+    "JUXT36ZD12w": 1440,
+    "N3a-_tpbg0E": 1278,
+    "D6aQmsFkQMs": 1360,
+    "CYRK5N4erCk": 1489,
+    "NTTxBq9iUZM": 1287,
+    "NIMKbOUHFgI": 1215,
+    "1Cl7bDr4AZA": 1244,
+    "swZW4oqivxE": 1287,
+    "O0FypmBZ7E4": 20,
+    "udKb8RWEOgM": 157
    }
   }
  ]
