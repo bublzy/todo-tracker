@@ -1,18 +1,28 @@
 {
  "version": 1,
- "updated": "2026-12-30T10:36:48.339Z",
+ "updated": "2026-12-30T16:59:01.211Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Наука — Сегодня",
   "handle": "@nauka_segodnya",
   "thumb": "https://yt3.ggpht.com/tkIURkvL9C8XJdymSo6Re_7lNLdPVBc-YDWn8TC_8I0XMlYJKH9fiGj1XXTXBHuI_aqlkBkP=s240-c-k-c0x00ffffff-no-rj",
-  "views": 27691,
-  "channelViews": 27680,
-  "subs": 26,
+  "views": 28844,
+  "channelViews": 27702,
+  "subs": 28,
   "hiddenSubs": false,
-  "videos": 22
+  "videos": 23
  },
  "videos": [
+  {
+   "id": "aZRMt-fHQKE",
+   "title": "Ты муравей. Твой дом тонет, а плавать ты не умеешь",
+   "published": "2026-12-30T13:55:39Z",
+   "duration": 106,
+   "thumb": "https://i.ytimg.com/vi/aZRMt-fHQKE/mqdefault.jpg",
+   "views": 1123,
+   "likes": 25,
+   "comments": 0
+  },
   {
    "id": "xpJa4jmLy8A",
    "title": "Ты застрял в метре от стены на космической станции",
@@ -29,7 +39,7 @@
    "published": "2026-12-27T10:01:46Z",
    "duration": 123,
    "thumb": "https://i.ytimg.com/vi/m9ey_56JBBA/mqdefault.jpg",
-   "views": 1357,
+   "views": 1359,
    "likes": 37,
    "comments": 0
   },
@@ -59,7 +69,7 @@
    "published": "2026-12-25T19:30:22Z",
    "duration": 101,
    "thumb": "https://i.ytimg.com/vi/KfuotYkSYkI/mqdefault.jpg",
-   "views": 3354,
+   "views": 3373,
    "likes": 64,
    "comments": 0
   },
@@ -79,7 +89,7 @@
    "published": "2026-12-24T22:30:00Z",
    "duration": 65,
    "thumb": "https://i.ytimg.com/vi/PXdDILbfPpw/mqdefault.jpg",
-   "views": 2097,
+   "views": 2101,
    "likes": 21,
    "comments": 4
   },
@@ -139,7 +149,7 @@
    "published": "2026-12-18T21:47:54Z",
    "duration": 92,
    "thumb": "https://i.ytimg.com/vi/JUXT36ZD12w/mqdefault.jpg",
-   "views": 1441,
+   "views": 1443,
    "likes": 32,
    "comments": 0
   },
@@ -179,7 +189,7 @@
    "published": "2026-12-15T20:59:27Z",
    "duration": 111,
    "thumb": "https://i.ytimg.com/vi/NTTxBq9iUZM/mqdefault.jpg",
-   "views": 1287,
+   "views": 1290,
    "likes": 30,
    "comments": 0
   },
@@ -1702,6 +1712,38 @@
     "D6aQmsFkQMs": 1360,
     "CYRK5N4erCk": 1489,
     "NTTxBq9iUZM": 1287,
+    "NIMKbOUHFgI": 1215,
+    "1Cl7bDr4AZA": 1244,
+    "swZW4oqivxE": 1287,
+    "O0FypmBZ7E4": 20,
+    "udKb8RWEOgM": 157
+   }
+  },
+  {
+   "ts": "2026-12-30T16:59:01.211Z",
+   "views": 28844,
+   "channelViews": 27702,
+   "subs": 28,
+   "videos": 23,
+   "v": {
+    "aZRMt-fHQKE": 1123,
+    "xpJa4jmLy8A": 1061,
+    "m9ey_56JBBA": 1359,
+    "NJZS51AlynE": 1,
+    "ieeFC8TOo7g": 1478,
+    "KfuotYkSYkI": 3373,
+    "bGubvXVFLZs": 1433,
+    "PXdDILbfPpw": 2101,
+    "FRYHLbS3Hwk": 1796,
+    "cGip7ro0nwc": 1197,
+    "uJwlJ9RxLMY": 551,
+    "pNeP1eF9DsY": 1264,
+    "-mp6HpckGAw": 1324,
+    "JUXT36ZD12w": 1443,
+    "N3a-_tpbg0E": 1278,
+    "D6aQmsFkQMs": 1360,
+    "CYRK5N4erCk": 1489,
+    "NTTxBq9iUZM": 1290,
     "NIMKbOUHFgI": 1215,
     "1Cl7bDr4AZA": 1244,
     "swZW4oqivxE": 1287,
