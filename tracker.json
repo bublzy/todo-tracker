@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 170,
-  "updated": "2026-12-30T11:35:49.511Z",
+  "updated": "2026-12-30T11:35:53.306Z",
   "tasks": [
     {
       "id": 1,
@@ -6233,7 +6233,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 17,
+      "progress": 33,
       "steps": [
         {
           "text": "Документация",
@@ -6241,7 +6241,7 @@
         },
         {
           "text": "Сборщик и расписание",
-          "done": false
+          "done": true
         },
         {
           "text": "Профессиональные аккаунты",
@@ -6262,7 +6262,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-30T11:29:44.967Z",
-      "updated": "2026-12-30T11:35:49.509Z",
+      "updated": "2026-12-30T11:35:53.305Z",
       "started": "2026-12-30T11:29:44.967Z",
       "completed": null
     }
@@ -16864,6 +16864,14 @@
       "actor": "claude",
       "msg": "Документация",
       "progress": 17
+    },
+    {
+      "ts": "2026-12-30T11:35:53.305Z",
+      "task": 169,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сборщик и расписание",
+      "progress": 33
     }
   ]
 }
