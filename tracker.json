@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 168,
-  "updated": "2026-12-30T10:09:52.623Z",
+  "updated": "2026-12-30T10:09:57.204Z",
   "tasks": [
     {
       "id": 1,
@@ -6163,7 +6163,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 80,
+      "progress": 100,
       "steps": [
         {
           "text": "Сравнить удержание роликов",
@@ -6183,12 +6183,12 @@
         },
         {
           "text": "Публикация",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-30T09:21:27.423Z",
-      "updated": "2026-12-30T10:09:52.621Z",
+      "updated": "2026-12-30T10:09:57.203Z",
       "started": "2026-12-30T09:21:27.423Z",
       "completed": null
     }
@@ -16723,6 +16723,14 @@
       "actor": "claude",
       "msg": "Рендер и проверка",
       "progress": 80
+    },
+    {
+      "ts": "2026-12-30T10:09:57.203Z",
+      "task": 167,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Публикация",
+      "progress": 100
     }
   ]
 }
