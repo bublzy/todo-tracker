@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 172,
-  "updated": "2026-12-30T22:19:40.631Z",
+  "updated": "2026-12-30T22:21:30.928Z",
   "tasks": [
     {
       "id": 1,
@@ -6322,11 +6322,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Английский голос",
-          "done": false
+          "done": true
         },
         {
           "text": "Подогнать монтаж под голос",
@@ -6347,7 +6347,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-30T22:19:40.629Z",
-      "updated": "2026-12-30T22:19:40.631Z",
+      "updated": "2026-12-30T22:21:30.926Z",
       "started": "2026-12-30T22:19:40.629Z",
       "completed": null
     }
@@ -17073,6 +17073,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-30T22:21:30.926Z",
+      "task": 171,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Английский голос — Озвучены все 25 фраз",
+      "progress": 20
     }
   ]
 }
