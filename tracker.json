@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 169,
-  "updated": "2026-12-30T10:39:33.639Z",
+  "nextId": 170,
+  "updated": "2026-12-30T11:29:44.969Z",
   "tasks": [
     {
       "id": 1,
@@ -6224,6 +6224,47 @@
       "updated": "2026-12-30T10:39:33.639Z",
       "started": "2026-12-30T10:30:15.095Z",
       "completed": "2026-12-30T10:39:33.637Z"
+    },
+    {
+      "id": 169,
+      "title": "Автосбор цифр Instagram",
+      "description": "Официальный API Instagram, сбор по расписанию на GitHub Actions",
+      "project": "todo-tracker",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Документация",
+          "done": false
+        },
+        {
+          "text": "Сборщик и расписание",
+          "done": false
+        },
+        {
+          "text": "Профессиональные аккаунты",
+          "done": false
+        },
+        {
+          "text": "Приложение Meta и ключи",
+          "done": false
+        },
+        {
+          "text": "Первый сбор и проверка",
+          "done": false
+        },
+        {
+          "text": "Охваты и сохранения на сайте",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-30T11:29:44.967Z",
+      "updated": "2026-12-30T11:29:44.969Z",
+      "started": "2026-12-30T11:29:44.967Z",
+      "completed": null
     }
   ],
   "events": [
@@ -16801,6 +16842,20 @@
       "actor": "claude",
       "msg": "На сайте есть вкладка Instagram, а в списках роликов видно, где выложен каждый ролик и сколько набрал на каждой площадке",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-30T11:29:44.969Z",
+      "task": 169,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-30T11:29:44.969Z",
+      "task": 169,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
