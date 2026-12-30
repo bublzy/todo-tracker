@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 168,
-  "updated": "2026-12-30T09:21:27.425Z",
+  "updated": "2026-12-30T09:21:37.146Z",
   "tasks": [
     {
       "id": 1,
@@ -6163,11 +6163,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Сравнить удержание роликов",
-          "done": false
+          "done": true
         },
         {
           "text": "Написать сценарий",
@@ -6188,7 +6188,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-30T09:21:27.423Z",
-      "updated": "2026-12-30T09:21:27.425Z",
+      "updated": "2026-12-30T09:21:37.144Z",
       "started": "2026-12-30T09:21:27.423Z",
       "completed": null
     }
@@ -16675,6 +16675,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-30T09:21:37.144Z",
+      "task": 167,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сравнить удержание роликов — Старые держат 52–62 %, новые до 51 %",
+      "progress": 20
     }
   ]
 }
