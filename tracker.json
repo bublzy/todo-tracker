@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 171,
-  "updated": "2026-12-30T12:45:02.955Z",
+  "updated": "2026-12-30T12:47:39.885Z",
   "tasks": [
     {
       "id": 1,
@@ -6277,11 +6277,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 14,
       "steps": [
         {
           "text": "Факты и сценарий",
-          "done": false
+          "done": true
         },
         {
           "text": "Персонажи и сцены в 3D",
@@ -6310,7 +6310,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-30T12:45:02.953Z",
-      "updated": "2026-12-30T12:45:02.955Z",
+      "updated": "2026-12-30T12:47:39.884Z",
       "started": "2026-12-30T12:45:02.953Z",
       "completed": null
     }
@@ -16958,6 +16958,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-30T12:47:39.884Z",
+      "task": 170,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Факты и сценарий — Сценарий готов: малыш с первого кадра спасает плот в конце",
+      "progress": 14
     }
   ]
 }
