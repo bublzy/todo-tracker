@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 172,
-  "updated": "2026-12-30T22:43:24.950Z",
+  "updated": "2026-12-30T22:43:28.489Z",
   "tasks": [
     {
       "id": 1,
@@ -6321,7 +6321,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -6347,9 +6347,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-30T22:19:40.629Z",
-      "updated": "2026-12-30T22:43:24.948Z",
+      "updated": "2026-12-30T22:43:28.489Z",
       "started": "2026-12-30T22:19:40.629Z",
-      "completed": null
+      "completed": "2026-12-30T22:43:28.488Z"
     }
   ],
   "events": [
@@ -17112,6 +17112,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Публикация в Instagram — Опубликован на oddbutscience 31.12",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-30T22:43:28.489Z",
+      "task": 171,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Английская версия 1:33 вышла на научной странице: https://www.instagram.com/reel/DhlvyRfBeKW/",
       "progress": 100
     }
   ]
