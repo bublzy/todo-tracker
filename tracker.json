@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 170,
-  "updated": "2026-12-30T11:36:04.719Z",
+  "nextId": 171,
+  "updated": "2026-12-30T12:45:02.955Z",
   "tasks": [
     {
       "id": 1,
@@ -6264,6 +6264,54 @@
       "created": "2026-12-30T11:29:44.967Z",
       "updated": "2026-12-30T11:36:04.718Z",
       "started": "2026-12-30T11:29:44.967Z",
+      "completed": null
+    },
+    {
+      "id": 170,
+      "title": "Научный шортс «Ты муравей, и начался потоп»",
+      "description": "Новый ролик для YouTube «Наука — Сегодня»: муравьиный живой плот. Тема из очереди, формат как у «Пингвина-папы».",
+      "project": "reels",
+      "tags": [
+        "наука-сегодня",
+        "shorts"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Факты и сценарий",
+          "done": false
+        },
+        {
+          "text": "Персонажи и сцены в 3D",
+          "done": false
+        },
+        {
+          "text": "Озвучка и таймлайн",
+          "done": false
+        },
+        {
+          "text": "Черновик всего фильма",
+          "done": false
+        },
+        {
+          "text": "Чистовой рендер",
+          "done": false
+        },
+        {
+          "text": "Музыка, звук, подписи",
+          "done": false
+        },
+        {
+          "text": "Проверка и публикация",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-30T12:45:02.953Z",
+      "updated": "2026-12-30T12:45:02.955Z",
+      "started": "2026-12-30T12:45:02.953Z",
       "completed": null
     }
   ],
@@ -16896,6 +16944,20 @@
       "actor": "claude",
       "msg": "ждёт: вход в Meta for Developers через Facebook и ключи двух страниц",
       "progress": 67
+    },
+    {
+      "ts": "2026-12-30T12:45:02.955Z",
+      "task": 170,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-30T12:45:02.955Z",
+      "task": 170,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
