@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 168,
-  "updated": "2026-12-30T10:10:05.082Z",
+  "nextId": 169,
+  "updated": "2026-12-30T10:30:15.097Z",
   "tasks": [
     {
       "id": 1,
@@ -6191,6 +6191,39 @@
       "updated": "2026-12-30T10:10:01.014Z",
       "started": "2026-12-30T09:21:27.423Z",
       "completed": "2026-12-30T10:10:01.013Z"
+    },
+    {
+      "id": 168,
+      "title": "Трекер: вкладка Instagram и плашка «где выложен ролик»",
+      "description": "Показатели двух страниц Instagram и список площадок для каждого ролика",
+      "project": "todo-tracker",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Собрать данные Instagram",
+          "done": false
+        },
+        {
+          "text": "Вкладка Instagram",
+          "done": false
+        },
+        {
+          "text": "Плашка с площадками",
+          "done": false
+        },
+        {
+          "text": "Проверка и публикация",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-30T10:30:15.095Z",
+      "updated": "2026-12-30T10:30:15.097Z",
+      "started": "2026-12-30T10:30:15.095Z",
+      "completed": null
     }
   ],
   "events": [
@@ -16746,6 +16779,20 @@
       "type": "note",
       "actor": "claude",
       "msg": "30.12: в научный Instagram выложен «Шарик сквозь Землю». TikTok и ссылки в профилях ждут владельца"
+    },
+    {
+      "ts": "2026-12-30T10:30:15.097Z",
+      "task": 168,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-30T10:30:15.097Z",
+      "task": 168,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
