@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 168,
-  "updated": "2026-12-30T10:09:57.204Z",
+  "updated": "2026-12-30T10:10:01.014Z",
   "tasks": [
     {
       "id": 1,
@@ -6162,7 +6162,7 @@
       "project": "Funny Stuff Zone",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -6188,9 +6188,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-30T09:21:27.423Z",
-      "updated": "2026-12-30T10:09:57.203Z",
+      "updated": "2026-12-30T10:10:01.014Z",
       "started": "2026-12-30T09:21:27.423Z",
-      "completed": null
+      "completed": "2026-12-30T10:10:01.013Z"
     }
   ],
   "events": [
@@ -16730,6 +16730,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Публикация",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-30T10:10:01.014Z",
+      "task": 167,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Ролик «Арендодатель» вышел на YouTube и в Instagram Funny Stuff Zone 30.12",
       "progress": 100
     }
   ]
