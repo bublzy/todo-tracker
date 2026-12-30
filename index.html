@@ -170,16 +170,33 @@ h2.sec{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--
 .vt .vid a{color:var(--text);text-decoration:none;font-weight:560}
 .vt .vid a:hover{text-decoration:underline}
 .vt .up{color:var(--ok)}
+.vt .vid img.v916{width:36px;height:50px}
+.vt .rn{color:var(--muted);font-size:12px}
+.vt td.pfc{white-space:normal;text-align:left;min-width:350px}
+.vt th.pfc{text-align:left}
+.vt th:first-child{width:36%}
+.vt .vid .pfs{display:none}
+.pfs{display:flex;flex-wrap:wrap;gap:6px}
+.pf{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--border);background:var(--surface-2);border-radius:8px;padding:3px 9px 3px 7px;font-size:12px;line-height:1.5;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pf:hover{border-color:var(--muted)}
+.pf svg{width:15px;height:15px;flex:none}
+.pf i{font-style:normal;color:var(--muted)}
+.vt .vid a.pf,a.pf{color:var(--text);text-decoration:none;font-weight:400}
+.pf b{font-weight:650}
+.tnote{font-size:12px;color:var(--muted);margin:14px 2px 0}
+.tnote + .vtw{margin-top:8px}
 .ytempty{background:var(--surface);border:1px dashed var(--border);border-radius:12px;padding:22px;max-width:720px}
 .ytempty h3{margin:0 0 8px;font-size:16px}
 .ytempty p{margin:6px 0;color:var(--muted)}
 .ytempty code{background:var(--surface-2);padding:1px 6px;border-radius:5px}
-@media (max-width:800px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.charts{grid-template-columns:minmax(0,1fr)}.kpi .v{font-size:22px}.ythead .tabs{margin-left:0}}
+@media (max-width:800px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.charts{grid-template-columns:minmax(0,1fr)}.kpi .v{font-size:22px}.ythead .tabs{margin-left:0}
+  .vt .pfc{display:none}.vt .vid .pfs{display:flex;margin-top:6px}}
 @media (max-width:1000px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){
   .board{grid-template-columns:1fr}.now{grid-template-columns:1fr}
   .brand span{display:none}.stats{margin-left:0}.bar{gap:8px}
   .live .lt{display:none}.toolbar input{max-width:none}
+  .bar{flex-wrap:wrap;height:auto;padding-top:9px;padding-bottom:9px}header .tabs{order:9;width:100%}header .tab{flex:1;padding:6px 4px}
 }
 </style>
 </head>
@@ -196,6 +213,7 @@ h2.sec{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--
       <button class="tab on" data-view="board">Доска</button>
       <button class="tab" data-view="history">История</button>
       <button class="tab" data-view="youtube">YouTube</button>
+      <button class="tab" data-view="instagram">Instagram</button>
     </nav>
     <button id="addBtn" class="btn primary hide">+ Задача</button>
     <button id="setBtn" class="btn icon" title="Настройки" aria-label="Настройки"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
@@ -508,34 +526,49 @@ function closeDrawer(){ openId = null; $('#drawer').classList.remove('on'); $('#
 function setView(v){ view = v; store.set('tt.view', v);
   document.querySelectorAll('.tab').forEach(b => b.classList.toggle('on', b.dataset.view === v));
   $('#v-board').classList.toggle('hide', v !== 'board'); $('#v-history').classList.toggle('hide', v !== 'history');
-  $('#v-youtube').classList.toggle('hide', v !== 'youtube'); $('.toolbar').classList.toggle('hide', v === 'youtube');
+  $('#v-youtube').classList.toggle('hide', !social()); $('.toolbar').classList.toggle('hide', social());
   if (v === 'history' && data) renderHistory();
-  if (v === 'youtube') { yt ? renderYT() : null; loadYT(); }
+  if (social()) { if (plat !== v) switchPlat(v); else if (yt) renderYT(); loadYT(); loadCross(); }
 }
 
-// ---------- youtube ----------
-// каналы: у каждого свой файл на ветке data (пишет .github/workflows/youtube-stats.yml)
-const YT_CHANNELS = [
-  { key:'nauka', label:'Наука — Сегодня', file:'youtube.json' },
-  { key:'funny', label:'Funny Stuff Zone', file:'youtube-funnystuffzone.json' },
-  { key:'odd', label:'Odd But Science', file:'youtube-oddbutscience.json' },
-];
+// ---------- youtube и instagram ----------
+// у каждого канала и страницы свой файл на ветке data: youtube*.json пишет .github/workflows/youtube-stats.yml,
+// instagram-*.json и reels.json (где выложен каждый ролик) — скилл tracker, social.mjs
+const CHANNELS = {
+  youtube: [
+    { key:'nauka', label:'Наука — Сегодня', file:'youtube.json' },
+    { key:'funny', label:'Funny Stuff Zone', file:'youtube-funnystuffzone.json' },
+    { key:'odd', label:'Odd But Science', file:'youtube-oddbutscience.json' },
+  ],
+  instagram: [
+    { key:'ig-funny', label:'Funny Stuff Zone', file:'instagram-funnystuffzone.json' },
+    { key:'ig-odd', label:'Odd But Science', file:'instagram-oddbutscience.json' },
+  ],
+};
+const social = () => view === 'youtube' || view === 'instagram';
+let plat = view === 'instagram' ? 'instagram' : 'youtube';
+const isIG = () => plat === 'instagram';
+const chKey = () => isIG() ? 'tt.igCh' : 'tt.ytCh';
+const chSaved = () => CHANNELS[plat].some(c => c.key === store.get(chKey())) ? store.get(chKey()) : CHANNELS[plat][0].key;
 const ytApi = f => `https://api.github.com/repos/${CFG.owner}/${CFG.repo}/contents/${f}?ref=${CFG.branch}`;
 const ytRaw = f => `https://raw.githubusercontent.com/${CFG.owner}/${CFG.repo}/${CFG.branch}/${f}`;
-let ytCh = YT_CHANNELS.some(c => c.key === store.get('tt.ytCh')) ? store.get('tt.ytCh') : YT_CHANNELS[0].key;
+let ytCh = chSaved();
 const ytCache = {};                                        // key -> { data, etag } — переключение без повторной загрузки
-const ytFile = () => YT_CHANNELS.find(c => c.key === ytCh).file;
+const ytFile = () => CHANNELS[plat].find(c => c.key === ytCh).file;
 let yt = null, ytEtag = '', ytState = 'loading', ytErr = '', ytSort = { k:'views', dir:-1 };
 function renderYTChannels(){
-  $('#ytCh').innerHTML = YT_CHANNELS.map(c => `<button class="rg${c.key === ytCh ? ' on' : ''}" data-ych="${c.key}">${esc(c.label)}</button>`).join('');
+  $('#ytCh').innerHTML = CHANNELS[plat].map(c => `<button class="rg${c.key === ytCh ? ' on' : ''}" data-ych="${c.key}">${esc(c.label)}</button>`).join('');
 }
+function switchPlat(p){ plat = p; showCh(chSaved()); }
 function switchYT(key){
   if (key === ytCh) return;
-  ytCh = key; store.set('tt.ytCh', key);
+  store.set(chKey(), key); showCh(key); loadYT();
+}
+function showCh(key){
+  ytCh = key;
   const c = ytCache[key]; yt = c?.data || null; ytEtag = c?.etag || ''; ytState = yt ? 'ok' : 'loading'; ytErr = '';
   renderYTChannels();
   if (yt) renderYT(); else $('#ytBody').innerHTML = '<div class="empty">Загружаю статистику…</div>';
-  loadYT();
 }
 let ytRange = store.get('tt.ytRange') || '30';
 const nf = new Intl.NumberFormat('ru');
@@ -549,7 +582,7 @@ const localDay = t => { const d = new Date(t); return `${d.getFullYear()}-${Stri
 async function loadYT(){
   const key = ytCh, file = ytFile();
   const done = (data, etag, state) => {                    // ответ мог прийти уже после переключения канала
-    if (data) ytCache[key] = { data, etag };
+    if (data) { ytCache[key] = { data, etag }; indexStats(key.startsWith('ig-') ? 'ig' : 'yt', data); }
     if (key !== ytCh) return;
     if (data || state) { yt = data; ytEtag = etag; ytState = state || 'ok'; renderYT(); }
   };
@@ -571,7 +604,37 @@ async function loadYT(){
     done(await r.json(), etag, 'ok');
   } catch (e) { if (key !== ytCh) return; ytErr = String(e.message || e); if (!yt) { ytState = 'error'; renderYT(); } }
 }
-setInterval(() => { if (view === 'youtube' && !document.hidden) loadYT(); }, 5 * 60000);
+setInterval(() => { if (social() && !document.hidden) { loadYT(); loadCross(); } }, 5 * 60000);
+
+// где ещё выложен ролик: reels.json связывает публикации, цифры берутся из файлов остальных каналов
+let reelOf = new Map(), crossAt = 0;
+const statOf = new Map();                                  // 'yt:<id>' | 'ig:<id>' -> { views, likes, comments, …, updated }
+function indexStats(p, d){ for (const v of d.videos || []) statOf.set(p + ':' + v.id, { ...v, updated: d.updated }); }
+async function loadCross(){
+  if (Date.now() - crossAt < 4 * 60000) return; crossAt = Date.now();
+  const local = /^(localhost|127\.0\.0\.1)$/.test(host), get = async f => {
+    const r = await fetch((local ? f : ytRaw(f)) + '?t=' + Math.floor(Date.now() / 60000)); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); };
+  const files = [...CHANNELS.youtube.map(c => ['yt', c.file]), ...CHANNELS.instagram.map(c => ['ig', c.file])];
+  const [links] = await Promise.all([get('reels.json').catch(() => null), ...files.map(([p, f]) => get(f).then(d => indexStats(p, d)).catch(() => {}))]);
+  if (links) { reelOf = new Map(); for (const r of links.reels || []) for (const x of r.posts) reelOf.set(x.p + ':' + x.id, r); } else crossAt = 0;
+  if (social() && yt) renderYT();
+}
+const PF = {
+  yt: { name:'YouTube', icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="4.5" width="21" height="15" rx="4.5" fill="#f03"/><path d="M10 8.7v6.6l5.6-3.3z" fill="#fff"/></svg>',
+    url: (id, v) => `https://www.youtube.com/${v?.duration > 180 ? 'watch?v=' : 'shorts/'}${id}` },
+  ig: { name:'Instagram', icon:'<svg viewBox="0 0 24 24" fill="none" stroke="#e4407f" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17" cy="7" r=".8" fill="#e4407f"/></svg>',
+    url: id => `https://www.instagram.com/reel/${id}/` },
+};
+const selfP = () => isIG() ? 'ig' : 'yt';
+function postsOf(id){                                      // публикации ролика; запасные копии (alt) видны только в своей строке
+  const p = selfP(), r = reelOf.get(p + ':' + id);
+  return r ? r.posts.filter(x => !x.alt || (x.p === p && x.id === id)) : [{ p, id }];
+}
+function platChips(id){
+  return `<div class="pfs">${postsOf(id).map(x => { const f = PF[x.p], v = statOf.get(x.p + ':' + x.id), nm = f.name + (x.lang ? ' ' + x.lang : '');
+    const tip = `${nm}${x.note ? ', ' + x.note : ''}: ` + (v ? `просмотров ${fmt(v.views)}, лайков ${fmt(v.likes)}, комментариев ${fmt(v.comments)}. Обновлено ${ago(v.updated)}` : 'цифры появятся после ближайшего сбора');
+    return `<a class="pf" href="${esc(f.url(x.id, v))}" target="_blank" rel="noopener" title="${esc(tip)}">${f.icon}<span>${nm}</span>${x.note ? `<i>${esc(x.note)}</i>` : ''}${v ? `<b>${fmt(v.views)}</b><i>♥ ${fmt(v.likes)}</i>` : '<i>ещё нет цифр</i>'}</a>`; }).join('')}</div>`;
+}
 
 // снимок на момент t (последний не позже t), либо первый, если t раньше начала сбора
 function snapAt(h, t){ let s = h[0]; for (const x of h) { if (new Date(x.ts) <= t) s = x; else break; } return s; }
@@ -589,6 +652,9 @@ function renderYT(){
   const box = $('#ytBody');
   if (ytState === 'loading') return;
   if (ytState === 'missing' || ytState === 'error' || !yt?.channel) {
+    if (isIG()) { box.innerHTML = `<div class="ytempty"><h3>Статистика страницы ещё не собиралась</h3>
+      <p>Снимки страницы Instagram хранятся в <code>${esc(ytFile())}</code> на ветке <code>data</code>.</p>
+      ${ytState === 'error' ? `<p>Не удалось загрузить данные: ${esc(ytErr)}</p>` : ''}</div>`; return; }
     box.innerHTML = `<div class="ytempty"><h3>Статистика канала ещё не собиралась</h3>
       <p>Отчёт строится по снимкам, которые GitHub Actions сохраняет каждые 3 часа в <code>${esc(ytFile())}</code> на ветке <code>data</code>.</p>
       <p>Чтобы сбор заработал, нужен ключ YouTube Data API v3 в секрете репозитория <code>YT_API_KEY</code>. Первый снимок появится после ближайшего запуска workflow «YouTube stats».</p>
@@ -603,9 +669,11 @@ function renderYT(){
   const dv = base && cur ? cur.views - base.views : null;
   const ds = base && cur && cur.subs != null && base.subs != null ? cur.subs - base.subs : null;
   const dn = base && cur ? cur.videos - base.videos : null;
+  const delta = n => h.length < 2 ? `сбор начат ${dshort(cur?.ts || now)}` : `<b>${sign(n)}</b> ${per}`;
   const likes = yt.videos.reduce((s, v) => s + (v.likes || 0), 0), comments = yt.videos.reduce((s, v) => s + (v.comments || 0), 0);
   const handle = c.handle ? (c.handle.startsWith('@') ? c.handle : '@' + c.handle) : '';
-  const url = handle ? `https://www.youtube.com/${handle}` : `https://www.youtube.com/channel/${c.id}`;
+  const ig = isIG(), url = ig ? `https://www.instagram.com/${c.id}/` : handle ? `https://www.youtube.com/${handle}` : `https://www.youtube.com/channel/${c.id}`;
+  const sum = k => yt.videos.reduce((s, v) => s + (v[k] || 0), 0);
   const rg = [['7','7 дней'],['30','30 дней'],['90','90 дней'],['all','Всё время']];
 
   const hr = h.filter(s => new Date(s.ts) >= since);
@@ -616,23 +684,24 @@ function renderYT(){
     <div class="ythead">
       ${c.thumb ? `<img src="${esc(c.thumb)}" alt="" referrerpolicy="no-referrer">` : ''}
       <div><div class="nm">${esc(c.title)}</div>
-        <div class="hd"><a href="${esc(url)}" target="_blank" rel="noopener">${esc(handle || 'канал на YouTube')}</a> · обновлено ${ago(yt.updated)} · сбор каждые 3 часа</div></div>
+        <div class="hd"><a href="${esc(url)}" target="_blank" rel="noopener">${esc(handle || 'канал на YouTube')}</a> · обновлено ${ago(yt.updated)}${ig ? ' · цифры снимаются со страницы вручную' : ' · сбор каждые 3 часа'}</div></div>
       <nav class="tabs" aria-label="Период">${rg.map(([k,l]) => `<button class="rg${k === ytRange ? ' on' : ''}" data-rg="${k}">${l}</button>`).join('')}</nav>
     </div>
     <div class="kpis">
-      <div class="kpi"><div class="l">Просмотры</div><div class="v">${fmt(c.views)}</div><div class="d"><b>${sign(dv)}</b> ${per}</div></div>
-      <div class="kpi"><div class="l">Подписчики</div><div class="v">${c.hiddenSubs ? 'скрыто' : fmt(c.subs)}</div><div class="d">${c.hiddenSubs ? 'счётчик скрыт в настройках канала' : `<b>${sign(ds)}</b> ${per}`}</div></div>
-      <div class="kpi"><div class="l">Ролики</div><div class="v">${fmt(c.videos)}</div><div class="d"><b>${sign(dn)}</b> ${per}</div></div>
-      <div class="kpi"><div class="l">Лайки</div><div class="v">${fmt(likes)}</div><div class="d">комментариев: <b>${fmt(comments)}</b></div></div>
+      <div class="kpi"><div class="l">Просмотры</div><div class="v">${fmt(c.views)}</div><div class="d">${delta(dv)}</div></div>
+      <div class="kpi"><div class="l">Подписчики</div><div class="v">${c.hiddenSubs ? 'скрыто' : fmt(c.subs)}</div><div class="d">${c.hiddenSubs ? 'счётчик скрыт в настройках канала' : delta(ds)}</div></div>
+      <div class="kpi"><div class="l">Ролики</div><div class="v">${fmt(c.videos)}</div><div class="d">${delta(dn)}</div></div>
+      <div class="kpi"><div class="l">Лайки</div><div class="v">${fmt(likes)}</div><div class="d">комментариев: <b>${fmt(comments)}</b>${ig ? ` · репостов: <b>${fmt(sum('reposts'))}</b> · отправок: <b>${fmt(sum('shares'))}</b>` : ''}</div></div>
     </div>
     <div class="charts">
-      <div class="chart wide"><h4>Просмотры по дням</h4><div class="cs">Прирост просмотров всех роликов за сутки</div><div id="chDaily"></div></div>
+      <div class="chart wide"><h4>Просмотры по дням</h4><div class="cs">${ig ? 'Прирост просмотров всех роликов между снимками' : 'Прирост просмотров всех роликов за сутки'}</div><div id="chDaily"></div></div>
       <div class="chart"><h4>Всего просмотров</h4><div class="cs">Сумма просмотров по роликам на момент снимка</div><div id="chViews"></div></div>
       <div class="chart"><h4>Подписчики</h4><div class="cs">Число подписчиков на момент снимка</div><div id="chSubs"></div></div>
     </div>
+    <div class="tnote">У каждой площадки свои просмотры и лайки. Столбцы справа: только ${ig ? 'Instagram' : 'YouTube'}.</div>
     <div class="vtw"><table class="vt"><thead><tr>
-      ${[['title','Ролик'],['published','Опубликован'],['views','Просмотры'],['d24','За 24 ч'],['likes','Лайки'],['comments','Комментарии']]
-        .map(([k,l]) => `<th data-sort="${k}" class="${ytSort.k === k ? 'on' : ''}">${l}${ytSort.k === k ? (ytSort.dir < 0 ? ' ↓' : ' ↑') : ''}</th>`).join('')}
+      ${[['title','Ролик'],['pf','Где выложен'],['published','Опубликован'],['views','Просмотры'],['d24','За 24 ч'],['likes','Лайки'],['comments','Комментарии'],...(ig ? [['reposts','Репосты'],['shares','Отправки']] : [])]
+        .map(([k,l]) => `<th data-sort="${k}" class="${k === 'pf' ? 'pfc ' : ''}${ytSort.k === k ? 'on' : ''}">${l}${ytSort.k === k ? (ytSort.dir < 0 ? ' ↓' : ' ↑') : ''}</th>`).join('')}
     </tr></thead><tbody>${videoRows(h)}</tbody></table></div>`;
 
   barChart($('#chDaily'), gains, 'Появится после первых полных суток сбора');
@@ -642,26 +711,28 @@ function renderYT(){
 }
 
 function videoRows(h){
-  if (!yt.videos.length) return `<tr><td colspan="6" style="color:var(--muted);padding:18px 12px">На канале пока нет опубликованных роликов</td></tr>`;
-  const ref = h.length ? snapAt(h, new Date(Date.now() - 86400000)) : null;
-  const refFull = ref && new Date(ref.ts) <= new Date(Date.now() - 20 * 3600000);
+  if (!yt.videos.length) return `<tr><td colspan="${isIG() ? 9 : 7}" style="color:var(--muted);padding:18px 12px">На канале пока нет опубликованных роликов</td></tr>`;
+  const ig = isIG(), at = ig ? new Date(yt.updated).getTime() : Date.now();      // снимки Instagram нерегулярные: сутки считаем от последнего
+  const ref = h.length ? snapAt(h, new Date(at - 86400000)) : null, age = ref ? at - new Date(ref.ts) : 0;
+  const refFull = ref && age >= 20 * 3600000 && (!ig || age <= 36 * 3600000);
   const rows = yt.videos.map(v => {
     let d24 = null;
     if (ref?.v && ref.v[v.id] != null && refFull) d24 = v.views - ref.v[v.id];
-    else if (new Date(v.published) > new Date(Date.now() - 86400000)) d24 = v.views;
-    return { ...v, d24 };
+    else if (new Date(v.published) > new Date(at - 86400000)) d24 = v.views;
+    return { ...v, d24, pf: postsOf(v.id).length * 1e9 + v.views };
   });
   const { k, dir } = ytSort;
   rows.sort((a, b) => { const x = a[k], y = b[k]; if (x == null) return 1; if (y == null) return -1;
     return (typeof x === 'string' ? x.localeCompare(y, 'ru') : x - y) * dir; });
-  return rows.map(v => `<tr>
-    <td><div class="vid">${v.thumb ? `<img src="${esc(v.thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}<div>
-      <a href="https://www.youtube.com/${v.duration && v.duration <= 180 ? 'shorts/' : 'watch?v='}${esc(v.id)}" target="_blank" rel="noopener">${esc(v.title)}</a>
-      ${v.duration && v.duration <= 180 ? ' <span class="chip">Shorts</span>' : ''}</div></div></td>
+  return rows.map(v => { const chips = platChips(v.id), rn = ig && reelOf.get('ig:' + v.id)?.title; return `<tr>
+    <td><div class="vid">${v.thumb ? `<img${ig ? ' class="v916"' : ''} src="${esc(v.thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}<div>
+      <a href="${ig ? PF.ig.url(esc(v.id)) : `https://www.youtube.com/${v.duration && v.duration <= 180 ? 'shorts/' : 'watch?v='}${esc(v.id)}`}" target="_blank" rel="noopener">${esc(v.title)}</a>
+      ${!ig && v.duration && v.duration <= 180 ? ' <span class="chip">Shorts</span>' : ''}${rn ? `<div class="rn">${esc(rn)}</div>` : ''}${chips}</div></div></td>
+    <td class="pfc">${chips}</td>
     <td>${new Date(v.published).toLocaleDateString('ru', { day:'numeric', month:'short', year:'numeric' })}</td>
     <td>${fmt(v.views)}</td>
     <td class="${v.d24 > 0 ? 'up' : ''}">${v.d24 == null ? '—' : sign(v.d24)}</td>
-    <td>${fmt(v.likes)}</td><td>${fmt(v.comments)}</td></tr>`).join('');
+    <td>${fmt(v.likes)}</td><td>${fmt(v.comments)}</td>${ig ? `<td>${fmt(v.reposts)}</td><td>${fmt(v.shares)}</td>` : ''}</tr>`; }).join('');
 }
 
 // ---------- charts (SVG, один ряд, акцентный цвет трекера) ----------
@@ -743,7 +814,7 @@ document.addEventListener('click', e => {
   const th = e.target.closest('th[data-sort]');
   if (th) { const k = th.dataset.sort; ytSort = { k, dir: ytSort.k === k ? -ytSort.dir : (k === 'title' ? 1 : -1) }; return renderYT(); }
 });
-let ytResize; window.addEventListener('resize', () => { clearTimeout(ytResize); ytResize = setTimeout(() => { if (view === 'youtube' && yt) renderYT(); }, 150); });
+let ytResize; window.addEventListener('resize', () => { clearTimeout(ytResize); ytResize = setTimeout(() => { if (social() && yt) renderYT(); }, 150); });
 function setMode(){ $('#addBtn').classList.toggle('hide', !token); $('#repoName').textContent = `${CFG.owner}/${CFG.repo}`; if (data) render(); }
 document.addEventListener('click', e => {
   const tab = e.target.closest('.tab'); if (tab) return setView(tab.dataset.view);
