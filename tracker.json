@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 171,
-  "updated": "2026-12-30T13:56:21.688Z",
+  "nextId": 172,
+  "updated": "2026-12-30T22:19:40.631Z",
   "tasks": [
     {
       "id": 1,
@@ -6313,6 +6313,43 @@
       "updated": "2026-12-30T13:56:21.688Z",
       "started": "2026-12-30T12:45:02.953Z",
       "completed": "2026-12-30T13:56:21.687Z"
+    },
+    {
+      "id": 171,
+      "title": "Английская версия «Ты муравей» для научного Instagram",
+      "description": "Тот же ролик на английском для Instagram oddbutscience",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Английский голос",
+          "done": false
+        },
+        {
+          "text": "Подогнать монтаж под голос",
+          "done": false
+        },
+        {
+          "text": "Подписи и сборка",
+          "done": false
+        },
+        {
+          "text": "Проверка",
+          "done": false
+        },
+        {
+          "text": "Публикация в Instagram",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-30T22:19:40.629Z",
+      "updated": "2026-12-30T22:19:40.631Z",
+      "started": "2026-12-30T22:19:40.629Z",
+      "completed": null
     }
   ],
   "events": [
@@ -17022,6 +17059,20 @@
       "actor": "claude",
       "msg": "Шортс 1:46 опубликован на «Науке — Сегодня»: https://youtube.com/shorts/aZRMt-fHQKE",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-30T22:19:40.631Z",
+      "task": 171,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-30T22:19:40.631Z",
+      "task": 171,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
