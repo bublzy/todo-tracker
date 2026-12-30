@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 172,
-  "updated": "2026-12-30T22:32:41.265Z",
+  "updated": "2026-12-30T22:43:24.950Z",
   "tasks": [
     {
       "id": 1,
@@ -6322,7 +6322,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 80,
+      "progress": 100,
       "steps": [
         {
           "text": "Английский голос",
@@ -6342,12 +6342,12 @@
         },
         {
           "text": "Публикация в Instagram",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-30T22:19:40.629Z",
-      "updated": "2026-12-30T22:32:41.262Z",
+      "updated": "2026-12-30T22:43:24.948Z",
       "started": "2026-12-30T22:19:40.629Z",
       "completed": null
     }
@@ -17105,6 +17105,14 @@
       "actor": "claude",
       "msg": "Проверка — Просмотрен целиком, замираний и чёрных кадров нет",
       "progress": 80
+    },
+    {
+      "ts": "2026-12-30T22:43:24.948Z",
+      "task": 171,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Публикация в Instagram — Опубликован на oddbutscience 31.12",
+      "progress": 100
     }
   ]
 }
