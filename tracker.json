@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 167,
-  "updated": "2026-12-28T22:12:02.368Z",
+  "nextId": 168,
+  "updated": "2026-12-30T09:21:27.425Z",
   "tasks": [
     {
       "id": 1,
@@ -6154,6 +6154,43 @@
       "updated": "2026-12-28T21:56:42.437Z",
       "started": "2026-12-28T21:29:46.009Z",
       "completed": "2026-12-28T21:56:42.436Z"
+    },
+    {
+      "id": 167,
+      "title": "Коты: старый мультяшный вид со взрослыми темами",
+      "description": "Возврат к прежней картинке, но события взрослые: аренда, счета, развод",
+      "project": "Funny Stuff Zone",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сравнить удержание роликов",
+          "done": false
+        },
+        {
+          "text": "Написать сценарий",
+          "done": false
+        },
+        {
+          "text": "Озвучка и сцены",
+          "done": false
+        },
+        {
+          "text": "Рендер и проверка",
+          "done": false
+        },
+        {
+          "text": "Публикация",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-30T09:21:27.423Z",
+      "updated": "2026-12-30T09:21:27.425Z",
+      "started": "2026-12-30T09:21:27.423Z",
+      "completed": null
     }
   ],
   "events": [
@@ -16624,6 +16661,20 @@
       "type": "note",
       "actor": "claude",
       "msg": "29.12: «Дно океана» вышло в научном Instagram, запланированных публикаций больше нет"
+    },
+    {
+      "ts": "2026-12-30T09:21:27.425Z",
+      "task": 167,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-30T09:21:27.425Z",
+      "task": 167,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
