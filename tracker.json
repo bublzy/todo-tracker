@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 170,
-  "updated": "2026-12-30T11:36:00.666Z",
+  "updated": "2026-12-30T11:36:04.719Z",
   "tasks": [
     {
       "id": 1,
@@ -6232,7 +6232,7 @@
       "project": "todo-tracker",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 67,
       "steps": [
         {
@@ -6262,7 +6262,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-30T11:29:44.967Z",
-      "updated": "2026-12-30T11:36:00.665Z",
+      "updated": "2026-12-30T11:36:04.718Z",
       "started": "2026-12-30T11:29:44.967Z",
       "completed": null
     }
@@ -16887,6 +16887,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Охваты и сохранения на сайте",
+      "progress": 67
+    },
+    {
+      "ts": "2026-12-30T11:36:04.718Z",
+      "task": 169,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "ждёт: вход в Meta for Developers через Facebook и ключи двух страниц",
       "progress": 67
     }
   ]
