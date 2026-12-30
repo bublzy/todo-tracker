@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 169,
-  "updated": "2026-12-30T10:30:15.097Z",
+  "updated": "2026-12-30T10:39:33.639Z",
   "tasks": [
     {
       "id": 1,
@@ -6199,31 +6199,31 @@
       "project": "todo-tracker",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 0,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Собрать данные Instagram",
-          "done": false
+          "done": true
         },
         {
           "text": "Вкладка Instagram",
-          "done": false
+          "done": true
         },
         {
           "text": "Плашка с площадками",
-          "done": false
+          "done": true
         },
         {
           "text": "Проверка и публикация",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-30T10:30:15.095Z",
-      "updated": "2026-12-30T10:30:15.097Z",
+      "updated": "2026-12-30T10:39:33.639Z",
       "started": "2026-12-30T10:30:15.095Z",
-      "completed": null
+      "completed": "2026-12-30T10:39:33.637Z"
     }
   ],
   "events": [
@@ -16793,6 +16793,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-30T10:39:33.639Z",
+      "task": 168,
+      "type": "done",
+      "actor": "claude",
+      "msg": "На сайте есть вкладка Instagram, а в списках роликов видно, где выложен каждый ролик и сколько набрал на каждой площадке",
+      "progress": 100
     }
   ]
 }
