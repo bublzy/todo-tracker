@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 170,
-  "updated": "2026-12-30T11:35:57.002Z",
+  "updated": "2026-12-30T11:36:00.666Z",
   "tasks": [
     {
       "id": 1,
@@ -6233,7 +6233,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 50,
+      "progress": 67,
       "steps": [
         {
           "text": "Документация",
@@ -6257,12 +6257,12 @@
         },
         {
           "text": "Охваты и сохранения на сайте",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-30T11:29:44.967Z",
-      "updated": "2026-12-30T11:35:57.001Z",
+      "updated": "2026-12-30T11:36:00.665Z",
       "started": "2026-12-30T11:29:44.967Z",
       "completed": null
     }
@@ -16880,6 +16880,14 @@
       "actor": "claude",
       "msg": "Профессиональные аккаунты",
       "progress": 50
+    },
+    {
+      "ts": "2026-12-30T11:36:00.665Z",
+      "task": 169,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Охваты и сохранения на сайте",
+      "progress": 67
     }
   ]
 }
