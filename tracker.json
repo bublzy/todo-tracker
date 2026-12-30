@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 168,
-  "updated": "2026-12-30T09:21:40.744Z",
+  "updated": "2026-12-30T09:21:44.763Z",
   "tasks": [
     {
       "id": 1,
@@ -6162,7 +6162,7 @@
       "project": "Funny Stuff Zone",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 40,
       "steps": [
         {
@@ -6188,7 +6188,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-30T09:21:27.423Z",
-      "updated": "2026-12-30T09:21:40.743Z",
+      "updated": "2026-12-30T09:21:44.761Z",
       "started": "2026-12-30T09:21:27.423Z",
       "completed": null
     }
@@ -16690,6 +16690,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Написать сценарий — Сценарий про арендодателя написан, есть две запасные темы",
+      "progress": 40
+    },
+    {
+      "ts": "2026-12-30T09:21:44.761Z",
+      "task": 167,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду выбора сценария",
       "progress": 40
     }
   ]
