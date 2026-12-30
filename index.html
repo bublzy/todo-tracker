@@ -171,6 +171,7 @@ h2.sec{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--
 .vt .vid a:hover{text-decoration:underline}
 .vt .up{color:var(--ok)}
 .vt .vid img.v916{width:36px;height:50px}
+.vt.ig th,.vt.ig td{padding-left:9px;padding-right:9px}
 .vt .rn{color:var(--muted);font-size:12px}
 .vt td.pfc{white-space:normal;text-align:left;min-width:350px}
 .vt th.pfc{text-align:left}
@@ -648,6 +649,11 @@ function dailyGains(h){
   return out;
 }
 
+function keyNote(){                                        // ключ Instagram живёт 60 дней: предупреждаем заранее
+  const a = yt.auth; if (!isIG() || !a?.expires) return '';
+  const left = Math.floor((new Date(a.expires) - Date.now()) / 86400000);
+  return left > 14 ? '' : left < 0 ? ' · <b style="color:var(--bad)">ключ истёк, нужен новый</b>' : ` · <b style="color:var(--warn)">ключ действует ещё ${left} дн.</b>`;
+}
 function renderYT(){
   const box = $('#ytBody');
   if (ytState === 'loading') return;
@@ -684,14 +690,14 @@ function renderYT(){
     <div class="ythead">
       ${c.thumb ? `<img src="${esc(c.thumb)}" alt="" referrerpolicy="no-referrer">` : ''}
       <div><div class="nm">${esc(c.title)}</div>
-        <div class="hd"><a href="${esc(url)}" target="_blank" rel="noopener">${esc(handle || 'канал на YouTube')}</a> · обновлено ${ago(yt.updated)}${ig ? ' · цифры снимаются со страницы вручную' : ' · сбор каждые 3 часа'}</div></div>
+        <div class="hd"><a href="${esc(url)}" target="_blank" rel="noopener">${esc(handle || 'канал на YouTube')}</a> · обновлено ${ago(yt.updated)}${ig && yt.source !== 'api' ? ' · цифры снимаются со страницы вручную' : ' · сбор каждые 3 часа'}${keyNote()}</div></div>
       <nav class="tabs" aria-label="Период">${rg.map(([k,l]) => `<button class="rg${k === ytRange ? ' on' : ''}" data-rg="${k}">${l}</button>`).join('')}</nav>
     </div>
     <div class="kpis">
       <div class="kpi"><div class="l">Просмотры</div><div class="v">${fmt(c.views)}</div><div class="d">${delta(dv)}</div></div>
       <div class="kpi"><div class="l">Подписчики</div><div class="v">${c.hiddenSubs ? 'скрыто' : fmt(c.subs)}</div><div class="d">${c.hiddenSubs ? 'счётчик скрыт в настройках канала' : delta(ds)}</div></div>
       <div class="kpi"><div class="l">Ролики</div><div class="v">${fmt(c.videos)}</div><div class="d">${delta(dn)}</div></div>
-      <div class="kpi"><div class="l">Лайки</div><div class="v">${fmt(likes)}</div><div class="d">комментариев: <b>${fmt(comments)}</b>${ig ? ` · репостов: <b>${fmt(sum('reposts'))}</b> · отправок: <b>${fmt(sum('shares'))}</b>` : ''}</div></div>
+      <div class="kpi"><div class="l">Лайки</div><div class="v">${fmt(likes)}</div><div class="d">комментариев: <b>${fmt(comments)}</b>${ig ? (yt.source === 'api' ? ` · сохранений: <b>${fmt(sum('saved'))}</b>` : ` · репостов: <b>${fmt(sum('reposts'))}</b>`) + ` · отправок: <b>${fmt(sum('shares'))}</b>` : ''}</div></div>
     </div>
     <div class="charts">
       <div class="chart wide"><h4>Просмотры по дням</h4><div class="cs">${ig ? 'Прирост просмотров всех роликов между снимками' : 'Прирост просмотров всех роликов за сутки'}</div><div id="chDaily"></div></div>
@@ -699,8 +705,8 @@ function renderYT(){
       <div class="chart"><h4>Подписчики</h4><div class="cs">Число подписчиков на момент снимка</div><div id="chSubs"></div></div>
     </div>
     <div class="tnote">У каждой площадки свои просмотры и лайки. Столбцы справа: только ${ig ? 'Instagram' : 'YouTube'}.</div>
-    <div class="vtw"><table class="vt"><thead><tr>
-      ${[['title','Ролик'],['pf','Где выложен'],['published','Опубликован'],['views','Просмотры'],['d24','За 24 ч'],['likes','Лайки'],['comments','Комментарии'],...(ig ? [['reposts','Репосты'],['shares','Отправки']] : [])]
+    <div class="vtw"><table class="vt${ig ? ' ig' : ''}"><thead><tr>
+      ${[['title','Ролик'],['pf','Где выложен'],['published','Опубликован'],['views','Просмотры'],['d24','За 24 ч'],['likes','Лайки'],['comments', ig ? 'Комм.' : 'Комментарии'],...igCols()]
         .map(([k,l]) => `<th data-sort="${k}" class="${k === 'pf' ? 'pfc ' : ''}${ytSort.k === k ? 'on' : ''}">${l}${ytSort.k === k ? (ytSort.dir < 0 ? ' ↓' : ' ↑') : ''}</th>`).join('')}
     </tr></thead><tbody>${videoRows(h)}</tbody></table></div>`;
 
@@ -711,7 +717,7 @@ function renderYT(){
 }
 
 function videoRows(h){
-  if (!yt.videos.length) return `<tr><td colspan="${isIG() ? 9 : 7}" style="color:var(--muted);padding:18px 12px">На канале пока нет опубликованных роликов</td></tr>`;
+  if (!yt.videos.length) return `<tr><td colspan="${7 + igCols().length}" style="color:var(--muted);padding:18px 12px">На канале пока нет опубликованных роликов</td></tr>`;
   const ig = isIG(), at = ig ? new Date(yt.updated).getTime() : Date.now();      // снимки Instagram нерегулярные: сутки считаем от последнего
   const ref = h.length ? snapAt(h, new Date(at - 86400000)) : null, age = ref ? at - new Date(ref.ts) : 0;
   const refFull = ref && age >= 20 * 3600000 && (!ig || age <= 36 * 3600000);
@@ -721,7 +727,7 @@ function videoRows(h){
     else if (new Date(v.published) > new Date(at - 86400000)) d24 = v.views;
     return { ...v, d24, pf: postsOf(v.id).length * 1e9 + v.views };
   });
-  const { k, dir } = ytSort;
+  const { k, dir } = ytSort, cols = igCols();
   rows.sort((a, b) => { const x = a[k], y = b[k]; if (x == null) return 1; if (y == null) return -1;
     return (typeof x === 'string' ? x.localeCompare(y, 'ru') : x - y) * dir; });
   return rows.map(v => { const chips = platChips(v.id), rn = ig && reelOf.get('ig:' + v.id)?.title; return `<tr>
@@ -729,11 +735,16 @@ function videoRows(h){
       <a href="${ig ? PF.ig.url(esc(v.id)) : `https://www.youtube.com/${v.duration && v.duration <= 180 ? 'shorts/' : 'watch?v='}${esc(v.id)}`}" target="_blank" rel="noopener">${esc(v.title)}</a>
       ${!ig && v.duration && v.duration <= 180 ? ' <span class="chip">Shorts</span>' : ''}${rn ? `<div class="rn">${esc(rn)}</div>` : ''}${chips}</div></div></td>
     <td class="pfc">${chips}</td>
-    <td>${new Date(v.published).toLocaleDateString('ru', { day:'numeric', month:'short', year:'numeric' })}</td>
+    <td>${new Date(v.published).toLocaleDateString('ru', ig ? { day:'2-digit', month:'2-digit', year:'2-digit' } : { day:'numeric', month:'short', year:'numeric' })}</td>
     <td>${fmt(v.views)}</td>
     <td class="${v.d24 > 0 ? 'up' : ''}">${v.d24 == null ? '—' : sign(v.d24)}</td>
-    <td>${fmt(v.likes)}</td><td>${fmt(v.comments)}</td>${ig ? `<td>${fmt(v.reposts)}</td><td>${fmt(v.shares)}</td>` : ''}</tr>`; }).join('');
+    <td>${fmt(v.likes)}</td><td>${fmt(v.comments)}</td>${cols.map(([k,, f]) => `<td>${f(v[k])}</td>`).join('')}</tr>`; }).join('');
 }
+
+// столбцы Instagram: официальный сбор даёт охват, сохранения и среднее время, ручной снимок — репосты; пустые не показываем
+const secs = n => n == null ? '—' : n >= 60 ? `${Math.floor(n / 60)}:${String(Math.round(n % 60)).padStart(2, '0')}` : `${String(Math.round(n * 10) / 10).replace('.', ',')} с`;
+const IG_COLS = [['reach','Охват',fmt],['avgWatch','Ср. время',secs],['saved','Сохранения',fmt],['shares','Отправки',fmt],['reposts','Репосты',fmt]];
+const igCols = () => isIG() ? IG_COLS.filter(([k]) => yt.videos.some(v => v[k] != null) && !(k === 'reposts' && yt.source === 'api')) : [];
 
 // ---------- charts (SVG, один ряд, акцентный цвет трекера) ----------
 function niceScale(min, max, n = 4){
