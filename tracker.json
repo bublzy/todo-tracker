@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 171,
-  "updated": "2026-12-30T13:56:17.956Z",
+  "updated": "2026-12-30T13:56:21.688Z",
   "tasks": [
     {
       "id": 1,
@@ -6276,7 +6276,7 @@
         "shorts"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -6310,9 +6310,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-30T12:45:02.953Z",
-      "updated": "2026-12-30T13:56:17.955Z",
+      "updated": "2026-12-30T13:56:21.688Z",
       "started": "2026-12-30T12:45:02.953Z",
-      "completed": null
+      "completed": "2026-12-30T13:56:21.687Z"
     }
   ],
   "events": [
@@ -17013,6 +17013,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Проверка и публикация — Опубликован 30.12 в 16:55 МСК",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-30T13:56:21.688Z",
+      "task": 170,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Шортс 1:46 опубликован на «Науке — Сегодня»: https://youtube.com/shorts/aZRMt-fHQKE",
       "progress": 100
     }
   ]
