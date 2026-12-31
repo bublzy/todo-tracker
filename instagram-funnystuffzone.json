@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-30T10:33:00.000Z",
+ "updated": "2026-12-31T10:29:30.053Z",
  "channel": {
   "id": "funnystuffzone",
   "title": "Funny Stuff Zone",
   "handle": "@funnystuffzone",
   "thumb": "https://raw.githubusercontent.com/bublzy/todo-tracker/data/thumbs/ig-funnystuffzone.jpg",
-  "views": 3550,
+  "views": 3885,
   "subs": 0,
   "videos": 6
  },
@@ -16,7 +16,7 @@
    "title": "My landlord is here. I have 60 seconds to hide 2 cats 🐱",
    "published": "2026-12-30T10:08:56.000Z",
    "duration": 59,
-   "views": 0,
+   "views": 335,
    "likes": 0,
    "comments": 0,
    "reposts": 0,
@@ -92,6 +92,20 @@
    "videos": 6,
    "v": {
     "DhkZxpDJPdQ": 0,
+    "Dhgg9pZpHPY": 417,
+    "Dhd-bR5pvK1": 164,
+    "Dhd974vpX8N": 164,
+    "Dhd4nVfpxY7": 1323,
+    "DhdLepnJCdm": 1482
+   }
+  },
+  {
+   "ts": "2026-12-31T10:29:30.053Z",
+   "views": 3885,
+   "subs": 0,
+   "videos": 6,
+   "v": {
+    "DhkZxpDJPdQ": 335,
     "Dhgg9pZpHPY": 417,
     "Dhd-bR5pvK1": 164,
     "Dhd974vpX8N": 164,
