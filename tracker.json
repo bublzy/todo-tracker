@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 175,
-  "updated": "2026-12-31T15:22:33.158Z",
+  "updated": "2026-12-31T15:22:37.002Z",
   "tasks": [
     {
       "id": 1,
@@ -6441,7 +6441,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 67,
+      "progress": 100,
       "steps": [
         {
           "text": "Расшифровка и кадры",
@@ -6453,12 +6453,12 @@
         },
         {
           "text": "Запись в правила",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-31T15:22:25.946Z",
-      "updated": "2026-12-31T15:22:33.156Z",
+      "updated": "2026-12-31T15:22:37.001Z",
       "started": "2026-12-31T15:22:25.946Z",
       "completed": null
     }
@@ -17401,6 +17401,14 @@
       "actor": "claude",
       "msg": "Норма наших каналов",
       "progress": 67
+    },
+    {
+      "ts": "2026-12-31T15:22:37.001Z",
+      "task": 174,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Запись в правила",
+      "progress": 100
     }
   ]
 }
