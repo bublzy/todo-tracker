@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 174,
-  "updated": "2026-12-31T15:15:02.682Z",
+  "updated": "2026-12-31T15:15:06.447Z",
   "tasks": [
     {
       "id": 1,
@@ -6399,7 +6399,7 @@
         "тест"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -6429,9 +6429,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-31T14:46:50.284Z",
-      "updated": "2026-12-31T15:15:02.681Z",
+      "updated": "2026-12-31T15:15:06.447Z",
       "started": "2026-12-31T14:46:50.284Z",
-      "completed": null
+      "completed": "2026-12-31T15:15:06.445Z"
     }
   ],
   "events": [
@@ -17333,6 +17333,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "YouTube и Instagram — Вышло 31.12 около 18:15 МСК на YouTube и в Instagram",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-31T15:15:06.447Z",
+      "task": 173,
+      "type": "done",
+      "actor": "claude",
+      "msg": "«Желе» (28,5 с) вышло на YouTube Funny Stuff Zone и в Instagram funnystuffzone. Первый из 4 коротких роликов; цифры смотреть через сутки",
       "progress": 100
     }
   ]
