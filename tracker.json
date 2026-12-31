@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 178,
-  "updated": "2026-12-31T20:16:53.966Z",
+  "updated": "2026-12-31T20:18:32.345Z",
   "tasks": [
     {
       "id": 1,
@@ -6564,11 +6564,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 25,
       "steps": [
         {
           "text": "Собрать 3D-сцену",
-          "done": false
+          "done": true
         },
         {
           "text": "Отрендерить картинку",
@@ -6585,7 +6585,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-31T20:16:53.964Z",
-      "updated": "2026-12-31T20:16:53.966Z",
+      "updated": "2026-12-31T20:18:32.343Z",
       "started": "2026-12-31T20:16:53.964Z",
       "completed": null
     }
@@ -17743,6 +17743,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-31T20:18:32.343Z",
+      "task": 177,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Собрать 3D-сцену — Робот-художник рисует кота, вокруг значки видео, фото, музыки",
+      "progress": 25
     }
   ]
 }
