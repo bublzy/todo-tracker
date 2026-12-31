@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 172,
-  "updated": "2026-12-30T22:43:28.489Z",
+  "nextId": 173,
+  "updated": "2026-12-31T10:22:38.497Z",
   "tasks": [
     {
       "id": 1,
@@ -6350,6 +6350,43 @@
       "updated": "2026-12-30T22:43:28.489Z",
       "started": "2026-12-30T22:19:40.629Z",
       "completed": "2026-12-30T22:43:28.488Z"
+    },
+    {
+      "id": 172,
+      "title": "Аналитика: почему упали показы и что делать",
+      "description": "Разбор цифр YouTube и Instagram, причины и план",
+      "project": "Funny Stuff Zone",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "История просмотров",
+          "done": false
+        },
+        {
+          "text": "Показы и удержание в Studio",
+          "done": false
+        },
+        {
+          "text": "Цифры Instagram",
+          "done": false
+        },
+        {
+          "text": "Причины",
+          "done": false
+        },
+        {
+          "text": "Решения и план",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-31T10:22:38.496Z",
+      "updated": "2026-12-31T10:22:38.497Z",
+      "started": "2026-12-31T10:22:38.496Z",
+      "completed": null
     }
   ],
   "events": [
@@ -17121,6 +17158,20 @@
       "actor": "claude",
       "msg": "Английская версия 1:33 вышла на научной странице: https://www.instagram.com/reel/DhlvyRfBeKW/",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-31T10:22:38.497Z",
+      "task": 172,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-31T10:22:38.497Z",
+      "task": 172,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
