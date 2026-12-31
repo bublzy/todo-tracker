@@ -1,27 +1,37 @@
 {
  "version": 1,
- "updated": "2026-12-31T14:39:46.653Z",
+ "updated": "2026-12-31T21:23:23.095Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Наука — Сегодня",
   "handle": "@nauka_segodnya",
   "thumb": "https://yt3.ggpht.com/tkIURkvL9C8XJdymSo6Re_7lNLdPVBc-YDWn8TC_8I0XMlYJKH9fiGj1XXTXBHuI_aqlkBkP=s240-c-k-c0x00ffffff-no-rj",
-  "views": 32608,
-  "channelViews": 29358,
-  "subs": 40,
+  "views": 37425,
+  "channelViews": 31275,
+  "subs": 50,
   "hiddenSubs": false,
-  "videos": 23
+  "videos": 24
  },
  "videos": [
+  {
+   "id": "-22msyipTB8",
+   "title": "Тебе один день. И мама велит прыгать со скалы",
+   "published": "2026-12-31T19:53:52Z",
+   "duration": 105,
+   "thumb": "https://i.ytimg.com/vi/-22msyipTB8/mqdefault.jpg",
+   "views": 780,
+   "likes": 39,
+   "comments": 1
+  },
   {
    "id": "aZRMt-fHQKE",
    "title": "Ты муравей. Твой дом тонет, а плавать ты не умеешь",
    "published": "2026-12-30T13:55:39Z",
    "duration": 106,
    "thumb": "https://i.ytimg.com/vi/aZRMt-fHQKE/mqdefault.jpg",
-   "views": 4833,
-   "likes": 84,
-   "comments": 0
+   "views": 8855,
+   "likes": 148,
+   "comments": 1
   },
   {
    "id": "xpJa4jmLy8A",
@@ -29,7 +39,7 @@
    "published": "2026-12-27T20:44:08Z",
    "duration": 103,
    "thumb": "https://i.ytimg.com/vi/xpJa4jmLy8A/mqdefault.jpg",
-   "views": 1067,
+   "views": 1069,
    "likes": 21,
    "comments": 1
   },
@@ -49,7 +59,7 @@
    "published": "2026-12-26T23:59:38Z",
    "duration": 211,
    "thumb": "https://i.ytimg.com/vi/NJZS51AlynE/mqdefault.jpg",
-   "views": 1,
+   "views": 3,
    "likes": 0,
    "comments": 0
   },
@@ -69,7 +79,7 @@
    "published": "2026-12-25T19:30:22Z",
    "duration": 101,
    "thumb": "https://i.ytimg.com/vi/KfuotYkSYkI/mqdefault.jpg",
-   "views": 3402,
+   "views": 3413,
    "likes": 64,
    "comments": 0
   },
@@ -566,22 +576,6 @@
    "videos": 6,
    "v": {
     "NTTxBq9iUZM": 1178,
-    "NIMKbOUHFgI": 1211,
-    "1Cl7bDr4AZA": 1232,
-    "swZW4oqivxE": 1268,
-    "O0FypmBZ7E4": 18,
-    "udKb8RWEOgM": 154
-   }
-  },
-  {
-   "ts": "2026-12-17T09:45:59.925Z",
-   "views": 6455,
-   "channelViews": 6410,
-   "subs": 5,
-   "videos": 7,
-   "v": {
-    "CYRK5N4erCk": 1393,
-    "NTTxBq9iUZM": 1179,
     "NIMKbOUHFgI": 1211,
     "1Cl7bDr4AZA": 1232,
     "swZW4oqivxE": 1268,
@@ -1797,6 +1791,39 @@
     "NJZS51AlynE": 1,
     "ieeFC8TOo7g": 1479,
     "KfuotYkSYkI": 3402,
+    "bGubvXVFLZs": 1435,
+    "PXdDILbfPpw": 2104,
+    "FRYHLbS3Hwk": 1798,
+    "cGip7ro0nwc": 1198,
+    "uJwlJ9RxLMY": 552,
+    "pNeP1eF9DsY": 1265,
+    "-mp6HpckGAw": 1325,
+    "JUXT36ZD12w": 1443,
+    "N3a-_tpbg0E": 1279,
+    "D6aQmsFkQMs": 1360,
+    "CYRK5N4erCk": 1490,
+    "NTTxBq9iUZM": 1290,
+    "NIMKbOUHFgI": 1215,
+    "1Cl7bDr4AZA": 1246,
+    "swZW4oqivxE": 1287,
+    "O0FypmBZ7E4": 20,
+    "udKb8RWEOgM": 157
+   }
+  },
+  {
+   "ts": "2026-12-31T21:23:23.095Z",
+   "views": 37425,
+   "channelViews": 31275,
+   "subs": 50,
+   "videos": 24,
+   "v": {
+    "-22msyipTB8": 780,
+    "aZRMt-fHQKE": 8855,
+    "xpJa4jmLy8A": 1069,
+    "m9ey_56JBBA": 1362,
+    "NJZS51AlynE": 3,
+    "ieeFC8TOo7g": 1479,
+    "KfuotYkSYkI": 3413,
     "bGubvXVFLZs": 1435,
     "PXdDILbfPpw": 2104,
     "FRYHLbS3Hwk": 1798,
