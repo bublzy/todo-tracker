@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 177,
-  "updated": "2026-12-31T20:13:20.933Z",
+  "updated": "2026-12-31T20:13:24.769Z",
   "tasks": [
     {
       "id": 1,
@@ -6514,7 +6514,7 @@
         "3d"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -6552,9 +6552,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-31T18:33:35.223Z",
-      "updated": "2026-12-31T20:13:20.931Z",
+      "updated": "2026-12-31T20:13:24.769Z",
       "started": "2026-12-31T18:33:35.223Z",
-      "completed": null
+      "completed": "2026-12-31T20:13:24.768Z"
     }
   ],
   "events": [
@@ -17687,6 +17687,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Английская версия в Instagram — Опубликован в oddbutscience",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-31T20:13:24.769Z",
+      "task": 176,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Ролик «Прыжок со скалы»: YouTube youtube.com/shorts/-22msyipTB8, Instagram instagram.com/reel/DhoDfz-BQUr. Новый голос по фразам",
       "progress": 100
     }
   ]
