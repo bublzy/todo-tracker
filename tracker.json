@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 177,
-  "updated": "2026-12-31T20:04:11.791Z",
+  "updated": "2026-12-31T20:09:44.135Z",
   "tasks": [
     {
       "id": 1,
@@ -6514,7 +6514,7 @@
         "3d"
       ],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 88,
       "steps": [
         {
@@ -6552,7 +6552,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-31T18:33:35.223Z",
-      "updated": "2026-12-31T20:04:11.789Z",
+      "updated": "2026-12-31T20:09:44.134Z",
       "started": "2026-12-31T18:33:35.223Z",
       "completed": null
     }
@@ -17672,6 +17672,13 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "Русский ролик опубликован. Для английского нужен вход владельца в Instagram oddbutscience в Chrome",
+      "progress": 88
+    },
+    {
+      "ts": "2026-12-31T20:09:44.134Z",
+      "task": 176,
+      "type": "started",
+      "actor": "claude",
       "progress": 88
     }
   ]
