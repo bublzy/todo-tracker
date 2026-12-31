@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 175,
-  "updated": "2026-12-31T15:22:37.002Z",
+  "updated": "2026-12-31T15:22:40.460Z",
   "tasks": [
     {
       "id": 1,
@@ -6440,7 +6440,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -6458,9 +6458,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-31T15:22:25.946Z",
-      "updated": "2026-12-31T15:22:37.001Z",
+      "updated": "2026-12-31T15:22:40.460Z",
       "started": "2026-12-31T15:22:25.946Z",
-      "completed": null
+      "completed": "2026-12-31T15:22:40.459Z"
     }
   ],
   "events": [
@@ -17408,6 +17408,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Запись в правила",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-31T15:22:40.460Z",
+      "task": 174,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Выписано 12 пунктов в HOOKS.md. Норма: коты 1 195, наука 1 343 просмотра; хиты «Мандарин» и «Муравей»",
       "progress": 100
     }
   ]
