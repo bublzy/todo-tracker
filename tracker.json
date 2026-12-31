@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 177,
-  "updated": "2026-12-31T20:09:44.135Z",
+  "updated": "2026-12-31T20:13:20.933Z",
   "tasks": [
     {
       "id": 1,
@@ -6515,7 +6515,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 88,
+      "progress": 100,
       "steps": [
         {
           "text": "Персонажи: птенец, гуси, песец",
@@ -6547,12 +6547,12 @@
         },
         {
           "text": "Английская версия в Instagram",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-31T18:33:35.223Z",
-      "updated": "2026-12-31T20:09:44.134Z",
+      "updated": "2026-12-31T20:13:20.931Z",
       "started": "2026-12-31T18:33:35.223Z",
       "completed": null
     }
@@ -17680,6 +17680,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 88
+    },
+    {
+      "ts": "2026-12-31T20:13:20.931Z",
+      "task": 176,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Английская версия в Instagram — Опубликован в oddbutscience",
+      "progress": 100
     }
   ]
 }
