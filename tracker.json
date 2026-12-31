@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 174,
-  "updated": "2026-12-31T15:08:26.792Z",
+  "updated": "2026-12-31T15:15:02.682Z",
   "tasks": [
     {
       "id": 1,
@@ -6400,7 +6400,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 83,
+      "progress": 100,
       "steps": [
         {
           "text": "Сценарий",
@@ -6424,12 +6424,12 @@
         },
         {
           "text": "YouTube и Instagram",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-31T14:46:50.284Z",
-      "updated": "2026-12-31T15:08:26.787Z",
+      "updated": "2026-12-31T15:15:02.681Z",
       "started": "2026-12-31T14:46:50.284Z",
       "completed": null
     }
@@ -17326,6 +17326,14 @@
       "actor": "claude",
       "msg": "Чистовой рендер и проверка — Чистовой рендер и проверка: 28,5 с, 684 кадра, без брака",
       "progress": 83
+    },
+    {
+      "ts": "2026-12-31T15:15:02.681Z",
+      "task": 173,
+      "type": "step",
+      "actor": "claude",
+      "msg": "YouTube и Instagram — Вышло 31.12 около 18:15 МСК на YouTube и в Instagram",
+      "progress": 100
     }
   ]
 }
