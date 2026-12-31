@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 174,
-  "updated": "2026-12-31T15:15:06.447Z",
+  "nextId": 175,
+  "updated": "2026-12-31T15:22:25.948Z",
   "tasks": [
     {
       "id": 1,
@@ -6432,6 +6432,35 @@
       "updated": "2026-12-31T15:15:06.447Z",
       "started": "2026-12-31T14:46:50.284Z",
       "completed": "2026-12-31T15:15:06.445Z"
+    },
+    {
+      "id": 174,
+      "title": "Разбор ролика о хуках и удержании Shorts",
+      "description": "",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Расшифровка и кадры",
+          "done": false
+        },
+        {
+          "text": "Норма наших каналов",
+          "done": false
+        },
+        {
+          "text": "Запись в правила",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2026-12-31T15:22:25.946Z",
+      "updated": "2026-12-31T15:22:25.947Z",
+      "started": "2026-12-31T15:22:25.946Z",
+      "completed": null
     }
   ],
   "events": [
@@ -17342,6 +17371,20 @@
       "actor": "claude",
       "msg": "«Желе» (28,5 с) вышло на YouTube Funny Stuff Zone и в Instagram funnystuffzone. Первый из 4 коротких роликов; цифры смотреть через сутки",
       "progress": 100
+    },
+    {
+      "ts": "2026-12-31T15:22:25.947Z",
+      "task": 174,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2026-12-31T15:22:25.947Z",
+      "task": 174,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
