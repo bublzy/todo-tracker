@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 173,
-  "updated": "2026-12-31T10:29:38.726Z",
+  "updated": "2026-12-31T10:29:42.318Z",
   "tasks": [
     {
       "id": 1,
@@ -6359,7 +6359,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 40,
+      "progress": 60,
       "steps": [
         {
           "text": "История просмотров",
@@ -6371,7 +6371,7 @@
         },
         {
           "text": "Цифры Instagram",
-          "done": false
+          "done": true
         },
         {
           "text": "Причины",
@@ -6384,7 +6384,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-31T10:22:38.496Z",
-      "updated": "2026-12-31T10:29:38.725Z",
+      "updated": "2026-12-31T10:29:42.317Z",
       "started": "2026-12-31T10:22:38.496Z",
       "completed": null
     }
@@ -17188,6 +17188,14 @@
       "actor": "claude",
       "msg": "Показы и удержание в Studio — Коты: остались смотреть 42,4 %, наука 65,9 %",
       "progress": 40
+    },
+    {
+      "ts": "2026-12-31T10:29:42.317Z",
+      "task": 172,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Цифры Instagram — Цифры Instagram обновлены на сайте",
+      "progress": 60
     }
   ]
 }
