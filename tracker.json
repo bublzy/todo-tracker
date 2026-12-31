@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 173,
-  "updated": "2026-12-31T10:30:18.056Z",
+  "updated": "2026-12-31T10:30:21.622Z",
   "tasks": [
     {
       "id": 1,
@@ -6358,7 +6358,7 @@
       "project": "Funny Stuff Zone",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -6384,9 +6384,9 @@
       ],
       "actor": "claude",
       "created": "2026-12-31T10:22:38.496Z",
-      "updated": "2026-12-31T10:30:18.055Z",
+      "updated": "2026-12-31T10:30:21.622Z",
       "started": "2026-12-31T10:22:38.496Z",
-      "completed": null
+      "completed": "2026-12-31T10:30:21.620Z"
     }
   ],
   "events": [
@@ -17211,6 +17211,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Решения и план — План готов, ждёт решения",
+      "progress": 100
+    },
+    {
+      "ts": "2026-12-31T10:30:21.622Z",
+      "task": 172,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Причины найдены, план предложен: наука главный канал, коты на короткий тест из 4 роликов",
       "progress": 100
     }
   ]
