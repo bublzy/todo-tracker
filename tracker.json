@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 173,
-  "updated": "2026-12-31T10:22:38.497Z",
+  "updated": "2026-12-31T10:23:31.865Z",
   "tasks": [
     {
       "id": 1,
@@ -6359,11 +6359,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "История просмотров",
-          "done": false
+          "done": true
         },
         {
           "text": "Показы и удержание в Studio",
@@ -6384,7 +6384,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-31T10:22:38.496Z",
-      "updated": "2026-12-31T10:22:38.497Z",
+      "updated": "2026-12-31T10:23:31.864Z",
       "started": "2026-12-31T10:22:38.496Z",
       "completed": null
     }
@@ -17172,6 +17172,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-31T10:23:31.864Z",
+      "task": 172,
+      "type": "step",
+      "actor": "claude",
+      "msg": "История просмотров — До 25.12 ролики котов набирали 1,2-2,2 тыс., с 27.12 330-790",
+      "progress": 20
     }
   ]
 }
