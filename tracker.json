@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 174,
-  "updated": "2026-12-31T14:46:50.288Z",
+  "updated": "2026-12-31T14:47:58.153Z",
   "tasks": [
     {
       "id": 1,
@@ -6400,11 +6400,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Сценарий",
-          "done": false
+          "done": true
         },
         {
           "text": "Желе и сцена",
@@ -6429,7 +6429,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-31T14:46:50.284Z",
-      "updated": "2026-12-31T14:46:50.288Z",
+      "updated": "2026-12-31T14:47:58.151Z",
       "started": "2026-12-31T14:46:50.284Z",
       "completed": null
     }
@@ -17279,6 +17279,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2026-12-31T14:47:58.151Z",
+      "task": 173,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий — Дрожь желе заразна: кот, кошка, лампа, вся комната, рука хозяина, и желе снова падает в начало",
+      "progress": 17
     }
   ]
 }
