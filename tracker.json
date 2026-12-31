@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 178,
-  "updated": "2026-12-31T20:22:05.548Z",
+  "updated": "2026-12-31T20:24:49.260Z",
   "tasks": [
     {
       "id": 1,
@@ -6563,8 +6563,8 @@
       "project": "poster",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
-      "progress": 60,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Собрать 3D-сцену",
@@ -6580,18 +6580,18 @@
         },
         {
           "text": "Проверить и отдать PNG и PDF",
-          "done": false
+          "done": true
         },
         {
           "text": "Вариант с фото пользователя вместо робота",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2026-12-31T20:16:53.964Z",
-      "updated": "2026-12-31T20:22:05.547Z",
+      "updated": "2026-12-31T20:24:49.260Z",
       "started": "2026-12-31T20:16:53.964Z",
-      "completed": null
+      "completed": "2026-12-31T20:24:49.257Z"
     }
   ],
   "events": [
@@ -17779,6 +17779,14 @@
       "actor": "claude",
       "msg": "добавлен шаг: Вариант с фото пользователя вместо робота",
       "progress": 60
+    },
+    {
+      "ts": "2026-12-31T20:24:49.260Z",
+      "task": 177,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Лист A4 готов, PNG и PDF: два варианта картинки, результат в папке poster-ii",
+      "progress": 100
     }
   ]
 }
