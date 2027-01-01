@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 185,
-  "updated": "2027-01-01T16:30:25.845Z",
+  "nextId": 186,
+  "updated": "2027-01-01T18:28:09.115Z",
   "tasks": [
     {
       "id": 1,
@@ -6874,6 +6874,42 @@
       "updated": "2027-01-01T16:30:25.845Z",
       "started": "2027-01-01T15:41:51.745Z",
       "completed": "2027-01-01T16:30:25.843Z"
+    },
+    {
+      "id": 185,
+      "title": "Разбор ролика-примера для канала с юмором",
+      "description": "",
+      "project": "Funny Stuff Zone",
+      "tags": [
+        "анализ",
+        "instagram"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Посмотреть ролик и канал",
+          "done": false
+        },
+        {
+          "text": "Разобрать по кадрам стиль и юмор",
+          "done": false
+        },
+        {
+          "text": "Записать выводы в правила котов",
+          "done": false
+        },
+        {
+          "text": "Предложить ролик в этом стиле",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2027-01-01T18:28:09.113Z",
+      "updated": "2027-01-01T18:28:09.115Z",
+      "started": "2027-01-01T18:28:09.113Z",
+      "completed": null
     }
   ],
   "events": [
@@ -18541,6 +18577,20 @@
       "actor": "claude",
       "msg": "Вышел в Instagram oddbutscience: https://www.instagram.com/reel/DhqOuM9NHWb/ . 64 с, 55 сцен, своя обложка. 3–4 января сверить пересылки к просмотрам",
       "progress": 100
+    },
+    {
+      "ts": "2027-01-01T18:28:09.115Z",
+      "task": 185,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2027-01-01T18:28:09.115Z",
+      "task": 185,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
