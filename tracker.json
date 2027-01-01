@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 187,
-  "updated": "2027-01-01T19:23:20.960Z",
+  "updated": "2027-01-01T19:23:24.769Z",
   "tasks": [
     {
       "id": 1,
@@ -6923,7 +6923,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 83,
+      "progress": 100,
       "steps": [
         {
           "text": "Голоса",
@@ -6947,12 +6947,12 @@
         },
         {
           "text": "Показать",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2027-01-01T19:00:53.380Z",
-      "updated": "2027-01-01T19:23:20.958Z",
+      "updated": "2027-01-01T19:23:24.768Z",
       "started": "2027-01-01T19:00:53.380Z",
       "completed": null
     }
@@ -18730,6 +18730,14 @@
       "actor": "claude",
       "msg": "Рендер, звук, подписи — Ролик 10,5 с собран: 252 кадра, голоса, звуки, подписи",
       "progress": 83
+    },
+    {
+      "ts": "2027-01-01T19:23:24.768Z",
+      "task": 186,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Показать — Проба отправлена",
+      "progress": 100
     }
   ]
 }
