@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 186,
-  "updated": "2027-01-01T18:28:09.115Z",
+  "updated": "2027-01-01T18:30:45.796Z",
   "tasks": [
     {
       "id": 1,
@@ -6886,11 +6886,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 25,
       "steps": [
         {
           "text": "Посмотреть ролик и канал",
-          "done": false
+          "done": true
         },
         {
           "text": "Разобрать по кадрам стиль и юмор",
@@ -6907,7 +6907,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T18:28:09.113Z",
-      "updated": "2027-01-01T18:28:09.115Z",
+      "updated": "2027-01-01T18:30:45.794Z",
       "started": "2027-01-01T18:28:09.113Z",
       "completed": null
     }
@@ -18591,6 +18591,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2027-01-01T18:30:45.794Z",
+      "task": 185,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Посмотреть ролик и канал",
+      "progress": 25
     }
   ]
 }
