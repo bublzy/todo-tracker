@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 184,
-  "updated": "2027-01-01T15:39:57.503Z",
+  "updated": "2027-01-01T15:40:01.121Z",
   "tasks": [
     {
       "id": 1,
@@ -6797,7 +6797,7 @@
         "аналитика"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -6823,9 +6823,9 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T15:28:04.260Z",
-      "updated": "2027-01-01T15:39:57.502Z",
+      "updated": "2027-01-01T15:40:01.121Z",
       "started": "2027-01-01T15:28:04.260Z",
-      "completed": null
+      "completed": "2027-01-01T15:40:01.120Z"
     }
   ],
   "events": [
@@ -18399,6 +18399,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Записать правила и хуки",
+      "progress": 100
+    },
+    {
+      "ts": "2027-01-01T15:40:01.121Z",
+      "task": 183,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Правила и хуки записаны в INSTAGRAM-ХУКИ.md. Главное: лайков у нас столько же, пересылок в десятки раз меньше",
       "progress": 100
     }
   ]
