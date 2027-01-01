@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 182,
-  "updated": "2027-01-01T14:22:46.131Z",
+  "updated": "2027-01-01T14:34:19.000Z",
   "tasks": [
     {
       "id": 1,
@@ -6718,11 +6718,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Собрать список роликов и исходников",
-          "done": false
+          "done": true
         },
         {
           "text": "Стена, Подлодка, 61 секунда",
@@ -6743,7 +6743,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T14:22:46.129Z",
-      "updated": "2027-01-01T14:22:46.131Z",
+      "updated": "2027-01-01T14:34:18.998Z",
       "started": "2027-01-01T14:22:46.129Z",
       "completed": null
     }
@@ -18149,6 +18149,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2027-01-01T14:34:18.998Z",
+      "task": 181,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Собрать список роликов и исходников — 21 ролик, у всех есть исходники",
+      "progress": 20
     }
   ]
 }
