@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 185,
-  "updated": "2027-01-01T16:01:56.722Z",
+  "updated": "2027-01-01T16:25:32.143Z",
   "tasks": [
     {
       "id": 1,
@@ -6838,7 +6838,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 57,
+      "progress": 71,
       "steps": [
         {
           "text": "Проверить факты",
@@ -6858,7 +6858,7 @@
         },
         {
           "text": "Рендер и монтаж",
-          "done": false
+          "done": true
         },
         {
           "text": "Обложка",
@@ -6871,7 +6871,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T15:41:51.745Z",
-      "updated": "2027-01-01T16:01:56.720Z",
+      "updated": "2027-01-01T16:25:32.141Z",
       "started": "2027-01-01T15:41:51.745Z",
       "completed": null
     }
@@ -18502,6 +18502,14 @@
       "actor": "claude",
       "msg": "Герои и сцены",
       "progress": 57
+    },
+    {
+      "ts": "2027-01-01T16:25:32.141Z",
+      "task": 184,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер и монтаж",
+      "progress": 71
     }
   ]
 }
