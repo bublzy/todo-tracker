@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 180,
-  "updated": "2027-01-01T11:54:25.620Z",
+  "updated": "2027-01-01T12:01:28.542Z",
   "tasks": [
     {
       "id": 1,
@@ -6644,11 +6644,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 14,
       "steps": [
         {
           "text": "Факты и сценарий",
-          "done": false
+          "done": true
         },
         {
           "text": "Озвучка и монтаж по словам",
@@ -6677,7 +6677,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T11:54:25.618Z",
-      "updated": "2027-01-01T11:54:25.620Z",
+      "updated": "2027-01-01T12:01:28.541Z",
       "started": "2027-01-01T11:54:25.618Z",
       "completed": null
     }
@@ -17959,6 +17959,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2027-01-01T12:01:28.541Z",
+      "task": 179,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Факты и сценарий — Сценарий готов: 31 фраза, факты проверены",
+      "progress": 14
     }
   ]
 }
