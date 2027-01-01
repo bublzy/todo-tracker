@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 185,
-  "updated": "2027-01-01T16:25:32.143Z",
+  "updated": "2027-01-01T16:25:36.220Z",
   "tasks": [
     {
       "id": 1,
@@ -6838,7 +6838,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 71,
+      "progress": 86,
       "steps": [
         {
           "text": "Проверить факты",
@@ -6862,7 +6862,7 @@
         },
         {
           "text": "Обложка",
-          "done": false
+          "done": true
         },
         {
           "text": "Проверить и выложить в Instagram",
@@ -6871,7 +6871,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T15:41:51.745Z",
-      "updated": "2027-01-01T16:25:32.141Z",
+      "updated": "2027-01-01T16:25:36.219Z",
       "started": "2027-01-01T15:41:51.745Z",
       "completed": null
     }
@@ -18510,6 +18510,14 @@
       "actor": "claude",
       "msg": "Рендер и монтаж",
       "progress": 71
+    },
+    {
+      "ts": "2027-01-01T16:25:36.219Z",
+      "task": 184,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Обложка",
+      "progress": 86
     }
   ]
 }
