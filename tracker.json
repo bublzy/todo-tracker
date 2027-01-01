@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 180,
-  "updated": "2027-01-01T13:31:13.545Z",
+  "updated": "2027-01-01T13:34:32.439Z",
   "tasks": [
     {
       "id": 1,
@@ -6644,7 +6644,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 86,
+      "progress": 100,
       "steps": [
         {
           "text": "Факты и сценарий",
@@ -6672,12 +6672,12 @@
         },
         {
           "text": "Instagram oddbutscience",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2027-01-01T11:54:25.618Z",
-      "updated": "2027-01-01T13:31:13.543Z",
+      "updated": "2027-01-01T13:34:32.438Z",
       "started": "2027-01-01T11:54:25.618Z",
       "completed": null
     }
@@ -18007,6 +18007,14 @@
       "actor": "claude",
       "msg": "YouTube «Наука — Сегодня» — Опубликован: youtube.com/shorts/IMgMcuEYHV8",
       "progress": 86
+    },
+    {
+      "ts": "2027-01-01T13:34:32.438Z",
+      "task": 179,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Instagram oddbutscience — Опубликован: instagram.com/reel/Dhp6r0Th3FI",
+      "progress": 100
     }
   ]
 }
