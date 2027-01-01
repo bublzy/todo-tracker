@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 183,
-  "updated": "2027-01-01T14:49:07.397Z",
+  "updated": "2027-01-01T14:56:34.077Z",
   "tasks": [
     {
       "id": 1,
@@ -6757,11 +6757,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Собрать список роликов",
-          "done": false
+          "done": true
         },
         {
           "text": "Придумать слова и сцены",
@@ -6782,7 +6782,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T14:49:07.396Z",
-      "updated": "2027-01-01T14:49:07.397Z",
+      "updated": "2027-01-01T14:56:34.075Z",
       "started": "2027-01-01T14:49:07.396Z",
       "completed": null
     }
@@ -18250,6 +18250,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2027-01-01T14:56:34.075Z",
+      "task": 182,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Собрать список роликов",
+      "progress": 20
     }
   ]
 }
