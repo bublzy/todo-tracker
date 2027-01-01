@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 181,
-  "updated": "2027-01-01T13:57:44.059Z",
+  "updated": "2027-01-01T14:05:17.602Z",
   "tasks": [
     {
       "id": 1,
@@ -6689,11 +6689,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 33,
       "steps": [
         {
           "text": "Проверить, можно ли менять обложку",
-          "done": false
+          "done": true
         },
         {
           "text": "Собрать обложку",
@@ -6706,7 +6706,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T13:57:44.057Z",
-      "updated": "2027-01-01T13:57:44.059Z",
+      "updated": "2027-01-01T14:05:17.600Z",
       "started": "2027-01-01T13:57:44.057Z",
       "completed": null
     }
@@ -18066,6 +18066,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2027-01-01T14:05:17.600Z",
+      "task": 180,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Проверить, можно ли менять обложку — Можно: в Студии есть «Загрузить файл»",
+      "progress": 33
     }
   ]
 }
