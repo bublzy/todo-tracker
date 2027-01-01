@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 183,
-  "updated": "2027-01-01T15:21:13.206Z",
+  "nextId": 184,
+  "updated": "2027-01-01T15:28:04.262Z",
   "tasks": [
     {
       "id": 1,
@@ -6785,6 +6785,47 @@
       "updated": "2027-01-01T15:21:13.206Z",
       "started": "2027-01-01T14:49:07.396Z",
       "completed": "2027-01-01T15:21:13.204Z"
+    },
+    {
+      "id": 183,
+      "title": "Разбор чужого канала в Instagram: правила и хуки",
+      "description": "",
+      "project": "reels",
+      "tags": [
+        "instagram",
+        "хуки",
+        "аналитика"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Открыть ролик и страницу автора",
+          "done": false
+        },
+        {
+          "text": "Собрать просмотры роликов",
+          "done": false
+        },
+        {
+          "text": "Разобрать лучшие и слабые",
+          "done": false
+        },
+        {
+          "text": "Сравнить с нашими страницами",
+          "done": false
+        },
+        {
+          "text": "Записать правила и хуки",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2027-01-01T15:28:04.260Z",
+      "updated": "2027-01-01T15:28:04.262Z",
+      "started": "2027-01-01T15:28:04.260Z",
+      "completed": null
     }
   ],
   "events": [
@@ -18305,6 +18346,20 @@
       "actor": "claude",
       "msg": "Все 47 роликов Funny Stuff Zone на YouTube получили новые обложки, на странице канала проверено. Названия и описания не менялись",
       "progress": 100
+    },
+    {
+      "ts": "2027-01-01T15:28:04.262Z",
+      "task": 183,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2027-01-01T15:28:04.262Z",
+      "task": 183,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
