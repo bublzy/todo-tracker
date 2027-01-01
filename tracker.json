@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 183,
-  "updated": "2027-01-01T15:20:41.036Z",
+  "updated": "2027-01-01T15:21:09.209Z",
   "tasks": [
     {
       "id": 1,
@@ -6757,7 +6757,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 80,
+      "progress": 100,
       "steps": [
         {
           "text": "Собрать список роликов",
@@ -6777,12 +6777,12 @@
         },
         {
           "text": "Проверить на странице канала",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2027-01-01T14:49:07.396Z",
-      "updated": "2027-01-01T15:20:41.035Z",
+      "updated": "2027-01-01T15:21:09.208Z",
       "started": "2027-01-01T14:49:07.396Z",
       "completed": null
     }
@@ -18289,6 +18289,14 @@
       "actor": "claude",
       "msg": "Поставить на YouTube",
       "progress": 80
+    },
+    {
+      "ts": "2027-01-01T15:21:09.208Z",
+      "task": 182,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Проверить на странице канала",
+      "progress": 100
     }
   ]
 }
