@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 187,
-  "updated": "2027-01-01T21:14:37.163Z",
+  "nextId": 188,
+  "updated": "2027-01-01T21:14:41.006Z",
   "tasks": [
     {
       "id": 1,
@@ -6955,6 +6955,47 @@
       "updated": "2027-01-01T21:14:37.163Z",
       "started": "2027-01-01T19:00:53.380Z",
       "completed": "2027-01-01T21:14:37.162Z"
+    },
+    {
+      "id": 187,
+      "title": "Ролик «Дверь в ванную»: кот и хозяин в 3D",
+      "description": "",
+      "project": "Funny Stuff Zone",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Озвучить диалог первыми голосами",
+          "done": false
+        },
+        {
+          "text": "Поставить планы",
+          "done": false
+        },
+        {
+          "text": "Проверить черновые кадры",
+          "done": false
+        },
+        {
+          "text": "Рендер, звук, подписи",
+          "done": false
+        },
+        {
+          "text": "Обложка",
+          "done": false
+        },
+        {
+          "text": "YouTube и Instagram",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2027-01-01T21:14:41.004Z",
+      "updated": "2027-01-01T21:14:41.006Z",
+      "started": "2027-01-01T21:14:41.004Z",
+      "completed": null
     }
   ],
   "events": [
@@ -18777,6 +18818,20 @@
       "actor": "claude",
       "msg": "Проба принята: герои и анимация остаются, голоса первые. Дальше полный ролик",
       "progress": 100
+    },
+    {
+      "ts": "2027-01-01T21:14:41.006Z",
+      "task": 187,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2027-01-01T21:14:41.006Z",
+      "task": 187,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
