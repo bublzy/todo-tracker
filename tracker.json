@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 185,
-  "updated": "2027-01-01T16:30:21.905Z",
+  "updated": "2027-01-01T16:30:25.845Z",
   "tasks": [
     {
       "id": 1,
@@ -6837,7 +6837,7 @@
         "наука"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -6871,9 +6871,9 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T15:41:51.745Z",
-      "updated": "2027-01-01T16:30:21.903Z",
+      "updated": "2027-01-01T16:30:25.845Z",
       "started": "2027-01-01T15:41:51.745Z",
-      "completed": null
+      "completed": "2027-01-01T16:30:25.843Z"
     }
   ],
   "events": [
@@ -18533,6 +18533,14 @@
       "type": "note",
       "actor": "claude",
       "msg": "Обложка в сетке профиля чуть срезана снизу, исправленный вариант готов; правило для сетки Instagram записано"
+    },
+    {
+      "ts": "2027-01-01T16:30:25.845Z",
+      "task": 184,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Вышел в Instagram oddbutscience: https://www.instagram.com/reel/DhqOuM9NHWb/ . 64 с, 55 сцен, своя обложка. 3–4 января сверить пересылки к просмотрам",
+      "progress": 100
     }
   ]
 }
