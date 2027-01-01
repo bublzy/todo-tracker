@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 186,
-  "updated": "2027-01-01T18:36:22.136Z",
+  "nextId": 187,
+  "updated": "2027-01-01T19:00:53.382Z",
   "tasks": [
     {
       "id": 1,
@@ -6910,6 +6910,51 @@
       "updated": "2027-01-01T18:36:22.136Z",
       "started": "2027-01-01T18:28:09.113Z",
       "completed": "2027-01-01T18:36:22.134Z"
+    },
+    {
+      "id": 186,
+      "title": "Проба движения: кот и хозяин в 3D, 6–9 секунд",
+      "description": "",
+      "project": "Funny Stuff Zone",
+      "tags": [
+        "видео",
+        "3d",
+        "проба"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Голоса",
+          "done": false
+        },
+        {
+          "text": "Лицо хозяина, халат, свет",
+          "done": false
+        },
+        {
+          "text": "Движения и планы",
+          "done": false
+        },
+        {
+          "text": "Проверка кадров",
+          "done": false
+        },
+        {
+          "text": "Рендер, звук, подписи",
+          "done": false
+        },
+        {
+          "text": "Показать",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2027-01-01T19:00:53.380Z",
+      "updated": "2027-01-01T19:00:53.381Z",
+      "started": "2027-01-01T19:00:53.380Z",
+      "completed": null
     }
   ],
   "events": [
@@ -18631,6 +18676,20 @@
       "actor": "claude",
       "msg": "Разбор в reels/ЮМОР-3D.md, пробный кадр с нашим котом в 3D, сценарий «Дверь в ванную». Проба движения ждёт решения",
       "progress": 100
+    },
+    {
+      "ts": "2027-01-01T19:00:53.381Z",
+      "task": 186,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2027-01-01T19:00:53.381Z",
+      "task": 186,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
