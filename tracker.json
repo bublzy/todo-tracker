@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 188,
-  "updated": "2027-01-01T23:31:13.761Z",
+  "updated": "2027-01-01T23:37:22.109Z",
   "tasks": [
     {
       "id": 1,
@@ -6964,7 +6964,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 83,
+      "progress": 100,
       "steps": [
         {
           "text": "Озвучить диалог первыми голосами",
@@ -6988,12 +6988,12 @@
         },
         {
           "text": "YouTube и Instagram",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2027-01-01T21:14:41.004Z",
-      "updated": "2027-01-01T23:31:13.759Z",
+      "updated": "2027-01-01T23:37:22.107Z",
       "started": "2027-01-01T21:14:41.004Z",
       "completed": null
     }
@@ -18893,6 +18893,14 @@
       "type": "note",
       "actor": "claude",
       "msg": "Публикую сейчас по просьбе, не дожидаясь 06:15"
+    },
+    {
+      "ts": "2027-01-01T23:37:22.107Z",
+      "task": 187,
+      "type": "step",
+      "actor": "claude",
+      "msg": "YouTube и Instagram",
+      "progress": 100
     }
   ]
 }
