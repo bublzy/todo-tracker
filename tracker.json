@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 182,
-  "updated": "2027-01-01T14:44:26.348Z",
+  "updated": "2027-01-01T14:44:41.010Z",
   "tasks": [
     {
       "id": 1,
@@ -6718,7 +6718,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 80,
+      "progress": 100,
       "steps": [
         {
           "text": "Собрать список роликов и исходников",
@@ -6738,12 +6738,12 @@
         },
         {
           "text": "Проверить на странице канала",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2027-01-01T14:22:46.129Z",
-      "updated": "2027-01-01T14:44:26.347Z",
+      "updated": "2027-01-01T14:44:41.009Z",
       "started": "2027-01-01T14:22:46.129Z",
       "completed": null
     }
@@ -18181,6 +18181,14 @@
       "actor": "claude",
       "msg": "Поставить на YouTube — все 21, везде Changes saved",
       "progress": 80
+    },
+    {
+      "ts": "2027-01-01T14:44:41.009Z",
+      "task": 181,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Проверить на странице канала — проверено на странице канала",
+      "progress": 100
     }
   ]
 }
