@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 188,
-  "updated": "2027-01-01T21:14:41.006Z",
+  "updated": "2027-01-01T21:22:06.230Z",
   "tasks": [
     {
       "id": 1,
@@ -6964,11 +6964,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Озвучить диалог первыми голосами",
-          "done": false
+          "done": true
         },
         {
           "text": "Поставить планы",
@@ -6993,7 +6993,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T21:14:41.004Z",
-      "updated": "2027-01-01T21:14:41.006Z",
+      "updated": "2027-01-01T21:22:06.229Z",
       "started": "2027-01-01T21:14:41.004Z",
       "completed": null
     }
@@ -18832,6 +18832,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2027-01-01T21:22:06.229Z",
+      "task": 187,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Озвучить диалог первыми голосами — 17 реплик, голоса первой пробы",
+      "progress": 17
     }
   ]
 }
