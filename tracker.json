@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 187,
-  "updated": "2027-01-01T19:00:53.382Z",
+  "updated": "2027-01-01T19:09:53.434Z",
   "tasks": [
     {
       "id": 1,
@@ -6923,11 +6923,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Голоса",
-          "done": false
+          "done": true
         },
         {
           "text": "Лицо хозяина, халат, свет",
@@ -6952,7 +6952,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T19:00:53.380Z",
-      "updated": "2027-01-01T19:00:53.381Z",
+      "updated": "2027-01-01T19:09:53.432Z",
       "started": "2027-01-01T19:00:53.380Z",
       "completed": null
     }
@@ -18690,6 +18690,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2027-01-01T19:09:53.432Z",
+      "task": 186,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Голоса — Четыре реплики записаны двумя голосами",
+      "progress": 17
     }
   ]
 }
