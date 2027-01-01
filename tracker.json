@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 189,
-  "updated": "2027-01-01T23:38:44.412Z",
+  "updated": "2027-01-01T23:39:41.973Z",
   "tasks": [
     {
       "id": 1,
@@ -7008,11 +7008,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 17,
       "steps": [
         {
           "text": "Сценарий и голос",
-          "done": false
+          "done": true
         },
         {
           "text": "Надписи и тайминг",
@@ -7037,7 +7037,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T23:38:44.409Z",
-      "updated": "2027-01-01T23:38:44.412Z",
+      "updated": "2027-01-01T23:39:41.971Z",
       "started": "2027-01-01T23:38:44.409Z",
       "completed": null
     }
@@ -18967,6 +18967,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2027-01-01T23:39:41.971Z",
+      "task": 188,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий и голос",
+      "progress": 17
     }
   ]
 }
