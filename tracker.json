@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 180,
-  "updated": "2027-01-01T13:34:36.476Z",
+  "nextId": 181,
+  "updated": "2027-01-01T13:57:44.059Z",
   "tasks": [
     {
       "id": 1,
@@ -6680,6 +6680,35 @@
       "updated": "2027-01-01T13:34:36.476Z",
       "started": "2027-01-01T11:54:25.618Z",
       "completed": "2027-01-01T13:34:36.474Z"
+    },
+    {
+      "id": 180,
+      "title": "Новая обложка для «Птенца»",
+      "description": "YouTube сам взял кадр с песцом, надпись обрезана. Сделать обложку, понятную без звука",
+      "project": "Наука — Сегодня",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Проверить, можно ли менять обложку",
+          "done": false
+        },
+        {
+          "text": "Собрать обложку",
+          "done": false
+        },
+        {
+          "text": "Поставить и проверить в списке",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2027-01-01T13:57:44.057Z",
+      "updated": "2027-01-01T13:57:44.059Z",
+      "started": "2027-01-01T13:57:44.057Z",
+      "completed": null
     }
   ],
   "events": [
@@ -18023,6 +18052,20 @@
       "actor": "claude",
       "msg": "«Ты черепашонок» выложен: YouTube «Наука — Сегодня» (RU, 1:52) и Instagram oddbutscience (EN, 1:45). Досмотр сравнить с «Муравьём» 2–3 января",
       "progress": 100
+    },
+    {
+      "ts": "2027-01-01T13:57:44.059Z",
+      "task": 180,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2027-01-01T13:57:44.059Z",
+      "task": 180,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
