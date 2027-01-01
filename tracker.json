@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 180,
-  "updated": "2027-01-01T13:00:18.872Z",
+  "updated": "2027-01-01T13:31:13.545Z",
   "tasks": [
     {
       "id": 1,
@@ -6644,7 +6644,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 71,
+      "progress": 86,
       "steps": [
         {
           "text": "Факты и сценарий",
@@ -6668,7 +6668,7 @@
         },
         {
           "text": "YouTube «Наука — Сегодня»",
-          "done": false
+          "done": true
         },
         {
           "text": "Instagram oddbutscience",
@@ -6677,7 +6677,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T11:54:25.618Z",
-      "updated": "2027-01-01T13:00:18.863Z",
+      "updated": "2027-01-01T13:31:13.543Z",
       "started": "2027-01-01T11:54:25.618Z",
       "completed": null
     }
@@ -17999,6 +17999,14 @@
       "actor": "claude",
       "msg": "Чистовой рендер, звук, субтитры — Отрендерено 2694 кадра, звук и субтитры готовы на двух языках",
       "progress": 71
+    },
+    {
+      "ts": "2027-01-01T13:31:13.543Z",
+      "task": 179,
+      "type": "step",
+      "actor": "claude",
+      "msg": "YouTube «Наука — Сегодня» — Опубликован: youtube.com/shorts/IMgMcuEYHV8",
+      "progress": 86
     }
   ]
 }
