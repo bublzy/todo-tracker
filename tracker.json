@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 188,
-  "updated": "2027-01-01T23:38:30.210Z",
+  "nextId": 189,
+  "updated": "2027-01-01T23:38:44.412Z",
   "tasks": [
     {
       "id": 1,
@@ -6996,6 +6996,50 @@
       "updated": "2027-01-01T23:38:30.210Z",
       "started": "2027-01-01T21:14:41.004Z",
       "completed": "2027-01-01T23:38:30.207Z"
+    },
+    {
+      "id": 188,
+      "title": "«Чих» на русском для YouTube «Наука — Сегодня»",
+      "description": "Русская версия ролика из Instagram: голос, подписи и надписи в картинке",
+      "project": "reels",
+      "tags": [
+        "youtube",
+        "наука"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий и голос",
+          "done": false
+        },
+        {
+          "text": "Надписи и тайминг",
+          "done": false
+        },
+        {
+          "text": "Рендер",
+          "done": false
+        },
+        {
+          "text": "Обложка",
+          "done": false
+        },
+        {
+          "text": "Проверка",
+          "done": false
+        },
+        {
+          "text": "YouTube",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2027-01-01T23:38:44.409Z",
+      "updated": "2027-01-01T23:38:44.412Z",
+      "started": "2027-01-01T23:38:44.409Z",
+      "completed": null
     }
   ],
   "events": [
@@ -18909,6 +18953,20 @@
       "actor": "claude",
       "msg": "Опубликован на YouTube и в Instagram. Отзыв: идея хорошая, исполнение слабое, хуже всего озвучка; причины записаны, дальше проба живого голоса",
       "progress": 100
+    },
+    {
+      "ts": "2027-01-01T23:38:44.411Z",
+      "task": 188,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2027-01-01T23:38:44.412Z",
+      "task": 188,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
