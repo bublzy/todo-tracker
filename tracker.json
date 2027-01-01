@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 182,
-  "updated": "2027-01-01T14:44:41.010Z",
+  "updated": "2027-01-01T14:44:45.152Z",
   "tasks": [
     {
       "id": 1,
@@ -6717,7 +6717,7 @@
       "project": "Наука — Сегодня",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -6743,9 +6743,9 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T14:22:46.129Z",
-      "updated": "2027-01-01T14:44:41.009Z",
+      "updated": "2027-01-01T14:44:45.152Z",
       "started": "2027-01-01T14:22:46.129Z",
-      "completed": null
+      "completed": "2027-01-01T14:44:45.151Z"
     }
   ],
   "events": [
@@ -18188,6 +18188,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Проверить на странице канала — проверено на странице канала",
+      "progress": 100
+    },
+    {
+      "ts": "2027-01-01T14:44:45.152Z",
+      "task": 181,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Новые обложки у 21 шортса «Науки», «Муравей» не тронут",
       "progress": 100
     }
   ]
