@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 182,
-  "updated": "2027-01-01T14:44:45.152Z",
+  "nextId": 183,
+  "updated": "2027-01-01T14:49:07.397Z",
   "tasks": [
     {
       "id": 1,
@@ -6746,6 +6746,45 @@
       "updated": "2027-01-01T14:44:45.152Z",
       "started": "2027-01-01T14:22:46.129Z",
       "completed": "2027-01-01T14:44:45.151Z"
+    },
+    {
+      "id": 182,
+      "title": "Обложки роликам котов",
+      "description": "Провокационные обложки всем 47 шортсам котов на YouTube, как у «Науки»",
+      "project": "Funny Stuff Zone",
+      "tags": [
+        "covers"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Собрать список роликов",
+          "done": false
+        },
+        {
+          "text": "Придумать слова и сцены",
+          "done": false
+        },
+        {
+          "text": "Нарисовать обложки",
+          "done": false
+        },
+        {
+          "text": "Поставить на YouTube",
+          "done": false
+        },
+        {
+          "text": "Проверить на странице канала",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2027-01-01T14:49:07.396Z",
+      "updated": "2027-01-01T14:49:07.397Z",
+      "started": "2027-01-01T14:49:07.396Z",
+      "completed": null
     }
   ],
   "events": [
@@ -18197,6 +18236,20 @@
       "actor": "claude",
       "msg": "Новые обложки у 21 шортса «Науки», «Муравей» не тронут",
       "progress": 100
+    },
+    {
+      "ts": "2027-01-01T14:49:07.397Z",
+      "task": 182,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2027-01-01T14:49:07.397Z",
+      "task": 182,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
