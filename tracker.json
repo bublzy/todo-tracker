@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 186,
-  "updated": "2027-01-01T18:36:18.336Z",
+  "updated": "2027-01-01T18:36:22.136Z",
   "tasks": [
     {
       "id": 1,
@@ -6885,7 +6885,7 @@
         "instagram"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -6907,9 +6907,9 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T18:28:09.113Z",
-      "updated": "2027-01-01T18:36:18.335Z",
+      "updated": "2027-01-01T18:36:22.136Z",
       "started": "2027-01-01T18:28:09.113Z",
-      "completed": null
+      "completed": "2027-01-01T18:36:22.134Z"
     }
   ],
   "events": [
@@ -18622,6 +18622,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Предложить ролик в этом стиле",
+      "progress": 100
+    },
+    {
+      "ts": "2027-01-01T18:36:22.136Z",
+      "task": 185,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Разбор в reels/ЮМОР-3D.md, пробный кадр с нашим котом в 3D, сценарий «Дверь в ванную». Проба движения ждёт решения",
       "progress": 100
     }
   ]
