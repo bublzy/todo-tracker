@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 184,
-  "updated": "2027-01-01T15:40:01.121Z",
+  "nextId": 185,
+  "updated": "2027-01-01T15:41:51.746Z",
   "tasks": [
     {
       "id": 1,
@@ -6826,6 +6826,54 @@
       "updated": "2027-01-01T15:40:01.121Z",
       "started": "2027-01-01T15:28:04.260Z",
       "completed": "2027-01-01T15:40:01.120Z"
+    },
+    {
+      "id": 184,
+      "title": "Пробный ролик для Instagram: сдержанный чих",
+      "description": "",
+      "project": "reels",
+      "tags": [
+        "instagram",
+        "наука"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Проверить факты",
+          "done": false
+        },
+        {
+          "text": "Сценарий по новым правилам",
+          "done": false
+        },
+        {
+          "text": "Озвучка",
+          "done": false
+        },
+        {
+          "text": "Герои и сцены",
+          "done": false
+        },
+        {
+          "text": "Рендер и монтаж",
+          "done": false
+        },
+        {
+          "text": "Обложка",
+          "done": false
+        },
+        {
+          "text": "Проверить и выложить в Instagram",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2027-01-01T15:41:51.745Z",
+      "updated": "2027-01-01T15:41:51.746Z",
+      "started": "2027-01-01T15:41:51.745Z",
+      "completed": null
     }
   ],
   "events": [
@@ -18408,6 +18456,20 @@
       "actor": "claude",
       "msg": "Правила и хуки записаны в INSTAGRAM-ХУКИ.md. Главное: лайков у нас столько же, пересылок в десятки раз меньше",
       "progress": 100
+    },
+    {
+      "ts": "2027-01-01T15:41:51.746Z",
+      "task": 184,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2027-01-01T15:41:51.746Z",
+      "task": 184,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
