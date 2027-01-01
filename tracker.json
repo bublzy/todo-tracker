@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 188,
-  "updated": "2027-01-01T23:37:22.109Z",
+  "updated": "2027-01-01T23:38:30.210Z",
   "tasks": [
     {
       "id": 1,
@@ -6963,7 +6963,7 @@
       "project": "Funny Stuff Zone",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -6993,9 +6993,9 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T21:14:41.004Z",
-      "updated": "2027-01-01T23:37:22.107Z",
+      "updated": "2027-01-01T23:38:30.210Z",
       "started": "2027-01-01T21:14:41.004Z",
-      "completed": null
+      "completed": "2027-01-01T23:38:30.207Z"
     }
   ],
   "events": [
@@ -18900,6 +18900,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "YouTube и Instagram",
+      "progress": 100
+    },
+    {
+      "ts": "2027-01-01T23:38:30.210Z",
+      "task": 187,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Опубликован на YouTube и в Instagram. Отзыв: идея хорошая, исполнение слабое, хуже всего озвучка; причины записаны, дальше проба живого голоса",
       "progress": 100
     }
   ]
