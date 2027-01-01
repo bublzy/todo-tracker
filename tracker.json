@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 188,
-  "updated": "2027-01-01T22:04:15.274Z",
+  "updated": "2027-01-01T22:04:18.980Z",
   "tasks": [
     {
       "id": 1,
@@ -6993,7 +6993,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T21:14:41.004Z",
-      "updated": "2027-01-01T22:04:15.272Z",
+      "updated": "2027-01-01T22:04:18.979Z",
       "started": "2027-01-01T21:14:41.004Z",
       "completed": null
     }
@@ -18879,6 +18879,13 @@
       "actor": "claude",
       "msg": "Обложка",
       "progress": 83
+    },
+    {
+      "ts": "2027-01-01T22:04:18.979Z",
+      "task": 187,
+      "type": "note",
+      "actor": "claude",
+      "msg": "Ролик готов (42 с). YouTube: выход 02.01 в 06:15 МСК, https://youtube.com/shorts/7dSGiOp2dUc. Instagram funnystuffzone выложу сразу после него, в 06:17."
     }
   ]
 }
