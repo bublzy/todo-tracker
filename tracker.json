@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 184,
-  "updated": "2027-01-01T15:28:04.262Z",
+  "updated": "2027-01-01T15:36:22.540Z",
   "tasks": [
     {
       "id": 1,
@@ -6798,11 +6798,11 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Открыть ролик и страницу автора",
-          "done": false
+          "done": true
         },
         {
           "text": "Собрать просмотры роликов",
@@ -6823,7 +6823,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T15:28:04.260Z",
-      "updated": "2027-01-01T15:28:04.262Z",
+      "updated": "2027-01-01T15:36:22.538Z",
       "started": "2027-01-01T15:28:04.260Z",
       "completed": null
     }
@@ -18360,6 +18360,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2027-01-01T15:36:22.538Z",
+      "task": 183,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Открыть ролик и страницу автора",
+      "progress": 20
     }
   ]
 }
