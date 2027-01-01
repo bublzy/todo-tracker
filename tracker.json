@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 187,
-  "updated": "2027-01-01T19:23:28.243Z",
+  "updated": "2027-01-01T20:19:19.576Z",
   "tasks": [
     {
       "id": 1,
@@ -6922,7 +6922,7 @@
         "проба"
       ],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 100,
       "steps": [
         {
@@ -6952,7 +6952,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T19:00:53.380Z",
-      "updated": "2027-01-01T19:23:28.242Z",
+      "updated": "2027-01-01T20:19:19.574Z",
       "started": "2027-01-01T19:00:53.380Z",
       "completed": null
     }
@@ -18745,6 +18745,14 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "Жду оценку: нравится ли новый хозяин и делать ли полный ролик",
+      "progress": 100
+    },
+    {
+      "ts": "2027-01-01T20:19:19.574Z",
+      "task": 186,
+      "type": "started",
+      "actor": "claude",
+      "msg": "Правка: голоса слишком похожи, хозяину помягче",
       "progress": 100
     }
   ]
