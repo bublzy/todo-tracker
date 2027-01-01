@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 180,
-  "updated": "2027-01-01T13:34:32.439Z",
+  "updated": "2027-01-01T13:34:36.476Z",
   "tasks": [
     {
       "id": 1,
@@ -6643,7 +6643,7 @@
         "наука"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -6677,9 +6677,9 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T11:54:25.618Z",
-      "updated": "2027-01-01T13:34:32.438Z",
+      "updated": "2027-01-01T13:34:36.476Z",
       "started": "2027-01-01T11:54:25.618Z",
-      "completed": null
+      "completed": "2027-01-01T13:34:36.474Z"
     }
   ],
   "events": [
@@ -18014,6 +18014,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Instagram oddbutscience — Опубликован: instagram.com/reel/Dhp6r0Th3FI",
+      "progress": 100
+    },
+    {
+      "ts": "2027-01-01T13:34:36.476Z",
+      "task": 179,
+      "type": "done",
+      "actor": "claude",
+      "msg": "«Ты черепашонок» выложен: YouTube «Наука — Сегодня» (RU, 1:52) и Instagram oddbutscience (EN, 1:45). Досмотр сравнить с «Муравьём» 2–3 января",
       "progress": 100
     }
   ]
