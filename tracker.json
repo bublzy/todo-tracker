@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 191,
-  "updated": "2027-01-02T14:12:39.080Z",
+  "updated": "2027-01-02T14:12:43.444Z",
   "tasks": [
     {
       "id": 1,
@@ -7115,7 +7115,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T11:34:12.063Z",
-      "updated": "2027-01-02T14:12:39.078Z",
+      "updated": "2027-01-02T14:12:43.442Z",
       "started": "2027-01-02T11:34:12.063Z",
       "completed": null
     }
@@ -19238,6 +19238,14 @@
       "type": "note",
       "actor": "claude",
       "msg": "17:13: доступа к oddbutscience пока нет. Профиль скрыт («недоступен»), в Chrome выполнен выход. Английская версия ждёт."
+    },
+    {
+      "ts": "2027-01-02T14:12:43.442Z",
+      "task": 190,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Ждём, когда Instagram вернёт oddbutscience после проверки",
+      "progress": 86
     }
   ]
 }
