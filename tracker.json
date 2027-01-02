@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 192,
-  "updated": "2027-01-02T14:58:15.722Z",
+  "updated": "2027-01-02T15:04:06.532Z",
   "tasks": [
     {
       "id": 1,
@@ -7126,7 +7126,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 50,
       "steps": [
         {
@@ -7148,7 +7148,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T14:58:03.308Z",
-      "updated": "2027-01-02T14:58:15.721Z",
+      "updated": "2027-01-02T15:04:06.531Z",
       "started": "2027-01-02T14:58:03.308Z",
       "completed": null
     }
@@ -19331,6 +19331,14 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "Жду, какое имя выберет владелец",
+      "progress": 50
+    },
+    {
+      "ts": "2027-01-02T15:04:06.531Z",
+      "task": 191,
+      "type": "started",
+      "actor": "claude",
+      "msg": "Подбираю имена без слова «Наука»",
       "progress": 50
     }
   ]
