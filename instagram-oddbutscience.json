@@ -1,33 +1,67 @@
 {
  "version": 1,
- "updated": "2026-12-31T10:29:34.162Z",
+ "updated": "2027-01-02T10:46:57.401Z",
  "channel": {
   "id": "oddbutscience",
   "title": "Odd But Science",
   "handle": "@oddbutscience",
   "thumb": "https://raw.githubusercontent.com/bublzy/todo-tracker/data/thumbs/ig-oddbutscience.jpg",
-  "views": 9954,
+  "views": 13554,
   "subs": 2,
-  "videos": 7
+  "videos": 10
  },
  "videos": [
+  {
+   "id": "DhqOuM9NHWb",
+   "title": "You pinch your nose when you sneeze. It finds another door",
+   "published": "2027-01-01T16:28:00.000Z",
+   "duration": 64,
+   "views": 1742,
+   "likes": 34,
+   "shares": 10,
+   "comments": 0,
+   "reposts": 0,
+   "thumb": "https://raw.githubusercontent.com/bublzy/todo-tracker/data/thumbs/DhqOuM9NHWb.jpg"
+  },
+  {
+   "id": "Dhp6r0Th3FI",
+   "title": "You're a baby turtle. Your mom buried you, and a crab is waiting",
+   "published": "2027-01-01T13:33:00.000Z",
+   "duration": 105,
+   "views": 557,
+   "likes": 12,
+   "shares": 0,
+   "comments": 0,
+   "reposts": 0,
+   "thumb": "https://raw.githubusercontent.com/bublzy/todo-tracker/data/thumbs/Dhp6r0Th3FI.jpg"
+  },
+  {
+   "id": "DhoDfz-BQUr",
+   "title": "You're a day-old gosling. Mom says jump off the cliff",
+   "published": "2026-12-31T20:12:00.000Z",
+   "duration": 93,
+   "views": 1291,
+   "thumb": "https://raw.githubusercontent.com/bublzy/todo-tracker/data/thumbs/DhoDfz-BQUr.jpg"
+  },
   {
    "id": "DhlvyRfBeKW",
    "title": "You're an ant. Your home is sinking, and you can't swim",
    "published": "2026-12-30T22:43:00.000Z",
    "duration": 93,
-   "views": 1360,
-   "thumb": "https://raw.githubusercontent.com/bublzy/todo-tracker/data/thumbs/DhlvyRfBeKW.jpg"
+   "views": 1362,
+   "thumb": "https://raw.githubusercontent.com/bublzy/todo-tracker/data/thumbs/DhlvyRfBeKW.jpg",
+   "likes": 35,
+   "shares": 0
   },
   {
    "id": "DhkZS0IPTOx",
    "title": "This ball falls through the entire Earth 🌍",
    "published": "2026-12-30T10:05:00.000Z",
    "duration": 72,
-   "views": 1873,
-   "likes": 0,
+   "views": 1874,
+   "likes": 32,
    "comments": 0,
-   "reposts": 0,
+   "reposts": 1,
    "shares": 0,
    "thumb": "https://raw.githubusercontent.com/bublzy/todo-tracker/data/thumbs/DhkZS0IPTOx.jpg"
   },
@@ -36,7 +70,7 @@
    "title": "You're trapped at the bottom of the ocean. The way out is on screen 🌊",
    "published": "2026-12-28T22:10:34.000Z",
    "duration": 119,
-   "views": 1260,
+   "views": 1261,
    "likes": 55,
    "comments": 0,
    "reposts": 0,
@@ -48,7 +82,7 @@
    "title": "Stare at this dot. Your eyes will lie to you 👁️",
    "published": "2026-12-28T21:27:44.000Z",
    "duration": 64,
-   "views": 1963,
+   "views": 1968,
    "likes": 74,
    "comments": 0,
    "reposts": 4,
@@ -72,7 +106,7 @@
    "title": "You're a penguin dad. Don't drop this egg for 65 days 🐧🥚",
    "published": "2026-12-27T15:42:13.000Z",
    "duration": 100,
-   "views": 1753,
+   "views": 1754,
    "likes": 95,
    "comments": 0,
    "reposts": 4,
@@ -119,6 +153,24 @@
     "Dhgd0vyOCMQ": 1963,
     "Dhgdl-fttOr": 1196,
     "DhdRfiWB__5": 1753,
+    "DhdRMIOBZlA": 549
+   }
+  },
+  {
+   "ts": "2027-01-02T10:46:57.401Z",
+   "views": 13554,
+   "subs": 2,
+   "videos": 10,
+   "v": {
+    "DhqOuM9NHWb": 1742,
+    "Dhp6r0Th3FI": 557,
+    "DhoDfz-BQUr": 1291,
+    "DhlvyRfBeKW": 1362,
+    "DhkZS0IPTOx": 1874,
+    "DhgivHIhHtD": 1261,
+    "Dhgd0vyOCMQ": 1968,
+    "Dhgdl-fttOr": 1196,
+    "DhdRfiWB__5": 1754,
     "DhdRMIOBZlA": 549
    }
   }
