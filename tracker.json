@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 195,
-  "updated": "2027-01-02T15:37:35.072Z",
+  "updated": "2027-01-02T15:37:38.923Z",
   "tasks": [
     {
       "id": 1,
@@ -7221,7 +7221,7 @@
       "project": "Funny Stuff Zone",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -7239,9 +7239,9 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T15:35:09.167Z",
-      "updated": "2027-01-02T15:37:35.071Z",
+      "updated": "2027-01-02T15:37:38.923Z",
       "started": "2027-01-02T15:35:09.167Z",
-      "completed": null
+      "completed": "2027-01-02T15:37:38.922Z"
     }
   ],
   "events": [
@@ -19629,6 +19629,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Поставить на канал",
+      "progress": 100
+    },
+    {
+      "ts": "2027-01-02T15:37:38.923Z",
+      "task": 194,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Иконка с лицом героя стоит на канале",
       "progress": 100
     }
   ]
