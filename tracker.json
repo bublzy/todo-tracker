@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 196,
-  "updated": "2027-01-02T16:22:49.576Z",
+  "updated": "2027-01-02T16:23:07.461Z",
   "tasks": [
     {
       "id": 1,
@@ -7250,7 +7250,7 @@
       "project": "Funny Stuff Zone",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -7276,9 +7276,9 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T15:43:27.266Z",
-      "updated": "2027-01-02T16:22:49.575Z",
+      "updated": "2027-01-02T16:23:07.461Z",
       "started": "2027-01-02T15:43:27.266Z",
-      "completed": null
+      "completed": "2027-01-02T16:23:07.459Z"
     }
   ],
   "events": [
@@ -19728,6 +19728,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Проверить и выложить",
+      "progress": 100
+    },
+    {
+      "ts": "2027-01-02T16:23:07.461Z",
+      "task": 195,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Ролик без озвучки, 29 секунд, своя обложка. Загружен на Funny Stuff Zone, выйдет 4 января в 00:30 МСК. Копия для Instagram готова, выкладывается с телефона.",
       "progress": 100
     }
   ]
