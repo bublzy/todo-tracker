@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 189,
-  "updated": "2027-01-02T00:08:47.226Z",
+  "nextId": 190,
+  "updated": "2027-01-02T10:40:17.866Z",
   "tasks": [
     {
       "id": 1,
@@ -7040,6 +7040,37 @@
       "updated": "2027-01-02T00:08:47.226Z",
       "started": "2027-01-01T23:38:44.409Z",
       "completed": "2027-01-02T00:08:47.225Z"
+    },
+    {
+      "id": 189,
+      "title": "Цифры роликов: «Чих», «Дверь в ванную», «Черепашонок»",
+      "description": "Просмотры, досмотр и пересылки на YouTube и в Instagram, сравнение с «Муравьём»",
+      "project": "reels",
+      "tags": [
+        "аналитика"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "YouTube",
+          "done": false
+        },
+        {
+          "text": "Instagram",
+          "done": false
+        },
+        {
+          "text": "Сравнение и выводы",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2027-01-02T10:40:17.863Z",
+      "updated": "2027-01-02T10:40:17.866Z",
+      "started": "2027-01-02T10:40:17.863Z",
+      "completed": null
     }
   ],
   "events": [
@@ -19015,6 +19046,20 @@
       "actor": "claude",
       "msg": "Вышел на «Наука — Сегодня»: https://youtube.com/shorts/YGj_9Rkk_9c (74 с, русский голос, обложка «ВЫПУСТИ МЕНЯ!»)",
       "progress": 100
+    },
+    {
+      "ts": "2027-01-02T10:40:17.866Z",
+      "task": 189,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2027-01-02T10:40:17.866Z",
+      "task": 189,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
