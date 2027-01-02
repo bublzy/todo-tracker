@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 190,
-  "updated": "2027-01-02T10:47:24.890Z",
+  "nextId": 191,
+  "updated": "2027-01-02T11:34:12.065Z",
   "tasks": [
     {
       "id": 1,
@@ -7071,6 +7071,53 @@
       "updated": "2027-01-02T10:47:24.890Z",
       "started": "2027-01-02T10:40:17.863Z",
       "completed": "2027-01-02T10:47:24.888Z"
+    },
+    {
+      "id": 190,
+      "title": "Ролик «Ты пчела, и жало у тебя одно»",
+      "description": "Шортс до 1:40 по формуле «Муравья»: русский на YouTube «Наука — Сегодня», английский в Instagram oddbutscience",
+      "project": "reels",
+      "tags": [
+        "ролик"
+      ],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Факты и сценарий",
+          "done": false
+        },
+        {
+          "text": "Голос RU и EN",
+          "done": false
+        },
+        {
+          "text": "Пчела, враги, места",
+          "done": false
+        },
+        {
+          "text": "Черновики всех планов",
+          "done": false
+        },
+        {
+          "text": "Рендер и сборка",
+          "done": false
+        },
+        {
+          "text": "Обложка и проверка",
+          "done": false
+        },
+        {
+          "text": "YouTube и Instagram",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2027-01-02T11:34:12.063Z",
+      "updated": "2027-01-02T11:34:12.065Z",
+      "started": "2027-01-02T11:34:12.063Z",
+      "completed": null
     }
   ],
   "events": [
@@ -19092,6 +19139,20 @@
       "actor": "claude",
       "msg": "Черепашонок идёт в темпе «Муравья» (3,9 тыс. за 21 ч, остались 80 %); «Чих» в Instagram 0,57 % пересылок, лучшее на странице; «Дверь в ванную» пролистывают 57 %",
       "progress": 100
+    },
+    {
+      "ts": "2027-01-02T11:34:12.065Z",
+      "task": 190,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2027-01-02T11:34:12.065Z",
+      "task": 190,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
