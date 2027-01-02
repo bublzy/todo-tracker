@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 191,
-  "updated": "2027-01-02T11:41:03.871Z",
+  "updated": "2027-01-02T11:55:37.344Z",
   "tasks": [
     {
       "id": 1,
@@ -7082,7 +7082,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 29,
+      "progress": 43,
       "steps": [
         {
           "text": "Факты и сценарий",
@@ -7094,7 +7094,7 @@
         },
         {
           "text": "Пчела, враги, места",
-          "done": false
+          "done": true
         },
         {
           "text": "Черновики всех планов",
@@ -7115,7 +7115,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T11:34:12.063Z",
-      "updated": "2027-01-02T11:41:03.869Z",
+      "updated": "2027-01-02T11:55:37.343Z",
       "started": "2027-01-02T11:34:12.063Z",
       "completed": null
     }
@@ -19169,6 +19169,14 @@
       "actor": "claude",
       "msg": "Голос RU и EN",
       "progress": 29
+    },
+    {
+      "ts": "2027-01-02T11:55:37.343Z",
+      "task": 190,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Пчела, враги, места",
+      "progress": 43
     }
   ]
 }
