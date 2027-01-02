@@ -1,22 +1,44 @@
 {
  "version": 1,
- "updated": "2026-12-31T10:29:30.053Z",
+ "updated": "2027-01-02T10:47:03.189Z",
  "channel": {
   "id": "funnystuffzone",
   "title": "Funny Stuff Zone",
   "handle": "@funnystuffzone",
   "thumb": "https://raw.githubusercontent.com/bublzy/todo-tracker/data/thumbs/ig-funnystuffzone.jpg",
-  "views": 3885,
+  "views": 4407,
   "subs": 0,
-  "videos": 6
+  "videos": 8
  },
  "videos": [
+  {
+   "id": "Dhq_sKKJCcl",
+   "title": "Every cat when you lock the bathroom door",
+   "published": "2027-01-01T23:36:00.000Z",
+   "duration": 43,
+   "views": 218,
+   "likes": 4,
+   "shares": 0,
+   "comments": 0,
+   "thumb": "https://raw.githubusercontent.com/bublzy/todo-tracker/data/thumbs/Dhq_sKKJCcl.jpg"
+  },
+  {
+   "id": "Dhnhf97pWvr",
+   "title": "Whatever you do, DON'T touch the jelly",
+   "published": "2026-12-31T15:16:00.000Z",
+   "duration": 29,
+   "views": 303,
+   "likes": 2,
+   "shares": 0,
+   "comments": 0,
+   "thumb": "https://raw.githubusercontent.com/bublzy/todo-tracker/data/thumbs/Dhnhf97pWvr.jpg"
+  },
   {
    "id": "DhkZxpDJPdQ",
    "title": "My landlord is here. I have 60 seconds to hide 2 cats 🐱",
    "published": "2026-12-30T10:08:56.000Z",
    "duration": 59,
-   "views": 335,
+   "views": 336,
    "likes": 0,
    "comments": 0,
    "reposts": 0,
@@ -106,6 +128,22 @@
    "videos": 6,
    "v": {
     "DhkZxpDJPdQ": 335,
+    "Dhgg9pZpHPY": 417,
+    "Dhd-bR5pvK1": 164,
+    "Dhd974vpX8N": 164,
+    "Dhd4nVfpxY7": 1323,
+    "DhdLepnJCdm": 1482
+   }
+  },
+  {
+   "ts": "2027-01-02T10:47:03.189Z",
+   "views": 4407,
+   "subs": 0,
+   "videos": 8,
+   "v": {
+    "Dhq_sKKJCcl": 218,
+    "Dhnhf97pWvr": 303,
+    "DhkZxpDJPdQ": 336,
     "Dhgg9pZpHPY": 417,
     "Dhd-bR5pvK1": 164,
     "Dhd974vpX8N": 164,
