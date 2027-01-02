@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 196,
-  "updated": "2027-01-02T20:01:14.828Z",
+  "updated": "2027-01-02T20:01:18.534Z",
   "tasks": [
     {
       "id": 1,
@@ -6262,7 +6262,7 @@
       ],
       "actor": "claude",
       "created": "2026-12-30T11:29:44.967Z",
-      "updated": "2026-12-30T11:36:04.718Z",
+      "updated": "2027-01-02T20:01:18.533Z",
       "started": "2026-12-30T11:29:44.967Z",
       "completed": null
     },
@@ -19751,6 +19751,14 @@
       "type": "note",
       "actor": "claude",
       "msg": "Ролик вышел и в Instagram funnystuffzone"
+    },
+    {
+      "ts": "2027-01-02T20:01:18.533Z",
+      "task": 169,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "приложение Meta создано; Meta просит подождать с бизнес-портфолио, аккаунт новый. Потом ключ funnystuffzone",
+      "progress": 67
     }
   ]
 }
