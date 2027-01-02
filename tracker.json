@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 193,
-  "updated": "2027-01-02T15:23:15.810Z",
+  "nextId": 194,
+  "updated": "2027-01-02T15:27:26.301Z",
   "tasks": [
     {
       "id": 1,
@@ -7180,6 +7180,39 @@
       "updated": "2027-01-02T15:17:12.953Z",
       "started": "2027-01-02T15:17:01.730Z",
       "completed": "2027-01-02T15:17:12.952Z"
+    },
+    {
+      "id": 193,
+      "title": "Новая шапка, аватар и обложки Funny Stuff Zone",
+      "description": "",
+      "project": "Funny Stuff Zone",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Посмотреть, что стоит сейчас",
+          "done": false
+        },
+        {
+          "text": "Сделать шапку и аватар с котами",
+          "done": false
+        },
+        {
+          "text": "Обновить обложки роликов",
+          "done": false
+        },
+        {
+          "text": "Поставить на YouTube",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2027-01-02T15:27:26.299Z",
+      "updated": "2027-01-02T15:27:26.301Z",
+      "started": "2027-01-02T15:27:26.299Z",
+      "completed": null
     }
   ],
   "events": [
@@ -19477,6 +19510,20 @@
       "actor": "claude",
       "msg": "YouTube просит подождать 1 день до смены имени",
       "progress": 75
+    },
+    {
+      "ts": "2027-01-02T15:27:26.301Z",
+      "task": 193,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2027-01-02T15:27:26.301Z",
+      "task": 193,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
