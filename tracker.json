@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 193,
-  "updated": "2027-01-02T15:17:09.209Z",
+  "updated": "2027-01-02T15:17:12.953Z",
   "tasks": [
     {
       "id": 1,
@@ -7159,7 +7159,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "progress": 100,
       "steps": [
         {
@@ -7177,9 +7177,9 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T15:12:03.424Z",
-      "updated": "2027-01-02T15:17:09.208Z",
+      "updated": "2027-01-02T15:17:12.953Z",
       "started": "2027-01-02T15:17:01.730Z",
-      "completed": null
+      "completed": "2027-01-02T15:17:12.952Z"
     }
   ],
   "events": [
@@ -19422,6 +19422,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Сделать карточку сценария",
+      "progress": 100
+    },
+    {
+      "ts": "2027-01-02T15:17:12.953Z",
+      "task": 192,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Правила, карточка, сетка на 48 секунд и 5 тем записаны",
       "progress": 100
     }
   ]
