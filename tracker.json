@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 194,
-  "updated": "2027-01-02T15:27:26.301Z",
+  "updated": "2027-01-02T15:33:14.632Z",
   "tasks": [
     {
       "id": 1,
@@ -7189,11 +7189,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 25,
       "steps": [
         {
           "text": "Посмотреть, что стоит сейчас",
-          "done": false
+          "done": true
         },
         {
           "text": "Сделать шапку и аватар с котами",
@@ -7210,7 +7210,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T15:27:26.299Z",
-      "updated": "2027-01-02T15:27:26.301Z",
+      "updated": "2027-01-02T15:33:14.630Z",
       "started": "2027-01-02T15:27:26.299Z",
       "completed": null
     }
@@ -19524,6 +19524,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2027-01-02T15:33:14.630Z",
+      "task": 193,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Посмотреть, что стоит сейчас",
+      "progress": 25
     }
   ]
 }
