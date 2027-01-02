@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 193,
-  "updated": "2027-01-02T15:17:16.901Z",
+  "updated": "2027-01-02T15:17:20.663Z",
   "tasks": [
     {
       "id": 1,
@@ -7126,7 +7126,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 50,
       "steps": [
         {
@@ -7148,7 +7148,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T14:58:03.308Z",
-      "updated": "2027-01-02T15:17:16.900Z",
+      "updated": "2027-01-02T15:17:20.661Z",
       "started": "2027-01-02T14:58:03.308Z",
       "completed": null
     },
@@ -19438,6 +19438,14 @@
       "type": "note",
       "actor": "claude",
       "msg": "Готовы макеты шапки и аватара: «Big Oops Theory» и «Теория большого Ой»"
+    },
+    {
+      "ts": "2027-01-02T15:17:20.661Z",
+      "task": 191,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду, какое имя выберет владелец",
+      "progress": 50
     }
   ]
 }
