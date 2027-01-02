@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 189,
-  "updated": "2027-01-02T00:08:38.632Z",
+  "updated": "2027-01-02T00:08:43.059Z",
   "tasks": [
     {
       "id": 1,
@@ -7008,7 +7008,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 67,
+      "progress": 83,
       "steps": [
         {
           "text": "Сценарий и голос",
@@ -7032,12 +7032,12 @@
         },
         {
           "text": "YouTube",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2027-01-01T23:38:44.409Z",
-      "updated": "2027-01-02T00:08:38.631Z",
+      "updated": "2027-01-02T00:08:43.058Z",
       "started": "2027-01-01T23:38:44.409Z",
       "completed": null
     }
@@ -18999,6 +18999,14 @@
       "actor": "claude",
       "msg": "Проверка",
       "progress": 67
+    },
+    {
+      "ts": "2027-01-02T00:08:43.058Z",
+      "task": 188,
+      "type": "step",
+      "actor": "claude",
+      "msg": "YouTube",
+      "progress": 83
     }
   ]
 }
