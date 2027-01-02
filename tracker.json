@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 193,
-  "updated": "2027-01-02T15:17:20.663Z",
+  "updated": "2027-01-02T15:18:31.878Z",
   "tasks": [
     {
       "id": 1,
@@ -7126,7 +7126,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "blocked",
+      "status": "doing",
       "progress": 50,
       "steps": [
         {
@@ -7148,7 +7148,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T14:58:03.308Z",
-      "updated": "2027-01-02T15:17:20.661Z",
+      "updated": "2027-01-02T15:18:31.877Z",
       "started": "2027-01-02T14:58:03.308Z",
       "completed": null
     },
@@ -19445,6 +19445,14 @@
       "type": "blocked",
       "actor": "claude",
       "msg": "Жду, какое имя выберет владелец",
+      "progress": 50
+    },
+    {
+      "ts": "2027-01-02T15:18:31.877Z",
+      "task": 191,
+      "type": "started",
+      "actor": "claude",
+      "msg": "Выбрано имя «Big Oops Theory», меняю на YouTube",
       "progress": 50
     }
   ]
