@@ -1,26 +1,36 @@
 {
  "version": 1,
- "updated": "2027-01-01T23:35:23.999Z",
+ "updated": "2027-01-02T06:07:26.085Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Наука — Сегодня",
   "handle": "@nauka_segodnya",
   "thumb": "https://yt3.ggpht.com/tkIURkvL9C8XJdymSo6Re_7lNLdPVBc-YDWn8TC_8I0XMlYJKH9fiGj1XXTXBHuI_aqlkBkP=s240-c-k-c0x00ffffff-no-rj",
-  "views": 56831,
+  "views": 58657,
   "channelViews": 48285,
-  "subs": 77,
+  "subs": 76,
   "hiddenSubs": false,
-  "videos": 25
+  "videos": 26
  },
  "videos": [
+  {
+   "id": "YGj_9Rkk_9c",
+   "title": "Ты зажимаешь нос, когда чихаешь. Чих найдёт другую дверь",
+   "published": "2027-01-02T00:08:19Z",
+   "duration": 74,
+   "thumb": "https://i.ytimg.com/vi/YGj_9Rkk_9c/mqdefault.jpg",
+   "views": 1136,
+   "likes": 21,
+   "comments": 0
+  },
   {
    "id": "IMgMcuEYHV8",
    "title": "Ты черепашонок. Тебя закопала мама, а наверху ждёт краб",
    "published": "2027-01-01T13:30:54Z",
    "duration": 113,
    "thumb": "https://i.ytimg.com/vi/IMgMcuEYHV8/mqdefault.jpg",
-   "views": 2376,
-   "likes": 78,
+   "views": 2772,
+   "likes": 88,
    "comments": 1
   },
   {
@@ -29,7 +39,7 @@
    "published": "2026-12-31T19:53:52Z",
    "duration": 105,
    "thumb": "https://i.ytimg.com/vi/-22msyipTB8/mqdefault.jpg",
-   "views": 2042,
+   "views": 2056,
    "likes": 43,
    "comments": 1
   },
@@ -39,8 +49,8 @@
    "published": "2026-12-30T13:55:39Z",
    "duration": 106,
    "thumb": "https://i.ytimg.com/vi/aZRMt-fHQKE/mqdefault.jpg",
-   "views": 24505,
-   "likes": 548,
+   "views": 24782,
+   "likes": 547,
    "comments": 4
   },
   {
@@ -49,7 +59,7 @@
    "published": "2026-12-27T20:44:08Z",
    "duration": 103,
    "thumb": "https://i.ytimg.com/vi/xpJa4jmLy8A/mqdefault.jpg",
-   "views": 1072,
+   "views": 1073,
    "likes": 21,
    "comments": 1
   },
@@ -109,7 +119,7 @@
    "published": "2026-12-24T22:30:00Z",
    "duration": 65,
    "thumb": "https://i.ytimg.com/vi/PXdDILbfPpw/mqdefault.jpg",
-   "views": 2118,
+   "views": 2119,
    "likes": 21,
    "comments": 4
   },
@@ -259,7 +269,7 @@
    "published": "2026-11-18T20:26:51Z",
    "duration": 55,
    "thumb": "https://i.ytimg.com/vi/udKb8RWEOgM/mqdefault.jpg",
-   "views": 157,
+   "views": 158,
    "likes": 8,
    "comments": 1
   }
@@ -1899,6 +1909,41 @@
     "swZW4oqivxE": 1288,
     "O0FypmBZ7E4": 20,
     "udKb8RWEOgM": 157
+   }
+  },
+  {
+   "ts": "2027-01-02T06:07:26.085Z",
+   "views": 58657,
+   "channelViews": 48285,
+   "subs": 76,
+   "videos": 26,
+   "v": {
+    "YGj_9Rkk_9c": 1136,
+    "IMgMcuEYHV8": 2772,
+    "-22msyipTB8": 2056,
+    "aZRMt-fHQKE": 24782,
+    "xpJa4jmLy8A": 1073,
+    "m9ey_56JBBA": 1364,
+    "NJZS51AlynE": 4,
+    "ieeFC8TOo7g": 1487,
+    "KfuotYkSYkI": 3479,
+    "bGubvXVFLZs": 1438,
+    "PXdDILbfPpw": 2119,
+    "FRYHLbS3Hwk": 1803,
+    "cGip7ro0nwc": 1201,
+    "uJwlJ9RxLMY": 553,
+    "pNeP1eF9DsY": 1266,
+    "-mp6HpckGAw": 1326,
+    "JUXT36ZD12w": 1443,
+    "N3a-_tpbg0E": 1282,
+    "D6aQmsFkQMs": 1362,
+    "CYRK5N4erCk": 1490,
+    "NTTxBq9iUZM": 1292,
+    "NIMKbOUHFgI": 1215,
+    "1Cl7bDr4AZA": 1248,
+    "swZW4oqivxE": 1288,
+    "O0FypmBZ7E4": 20,
+    "udKb8RWEOgM": 158
    }
   }
  ]
