@@ -1,25 +1,35 @@
 {
  "version": 1,
- "updated": "2027-01-02T06:07:26.085Z",
+ "updated": "2027-01-02T13:39:53.138Z",
  "channel": {
   "id": "UCovx5_eaInF8mZf9GaObQwA",
   "title": "Наука — Сегодня",
   "handle": "@nauka_segodnya",
   "thumb": "https://yt3.ggpht.com/tkIURkvL9C8XJdymSo6Re_7lNLdPVBc-YDWn8TC_8I0XMlYJKH9fiGj1XXTXBHuI_aqlkBkP=s240-c-k-c0x00ffffff-no-rj",
-  "views": 58657,
-  "channelViews": 48285,
-  "subs": 76,
+  "views": 60766,
+  "channelViews": 56852,
+  "subs": 83,
   "hiddenSubs": false,
-  "videos": 26
+  "videos": 27
  },
  "videos": [
+  {
+   "id": "ll-odLm_MyM",
+   "title": "Ты пчела. Жало одно, а в дом лезет шершень",
+   "published": "2027-01-02T13:05:09Z",
+   "duration": 94,
+   "thumb": "https://i.ytimg.com/vi/ll-odLm_MyM/mqdefault.jpg",
+   "views": 283,
+   "likes": 12,
+   "comments": 0
+  },
   {
    "id": "YGj_9Rkk_9c",
    "title": "Ты зажимаешь нос, когда чихаешь. Чих найдёт другую дверь",
    "published": "2027-01-02T00:08:19Z",
    "duration": 74,
    "thumb": "https://i.ytimg.com/vi/YGj_9Rkk_9c/mqdefault.jpg",
-   "views": 1136,
+   "views": 1176,
    "likes": 21,
    "comments": 0
   },
@@ -29,8 +39,8 @@
    "published": "2027-01-01T13:30:54Z",
    "duration": 113,
    "thumb": "https://i.ytimg.com/vi/IMgMcuEYHV8/mqdefault.jpg",
-   "views": 2772,
-   "likes": 88,
+   "views": 4198,
+   "likes": 134,
    "comments": 1
   },
   {
@@ -39,7 +49,7 @@
    "published": "2026-12-31T19:53:52Z",
    "duration": 105,
    "thumb": "https://i.ytimg.com/vi/-22msyipTB8/mqdefault.jpg",
-   "views": 2056,
+   "views": 2075,
    "likes": 43,
    "comments": 1
   },
@@ -49,8 +59,8 @@
    "published": "2026-12-30T13:55:39Z",
    "duration": 106,
    "thumb": "https://i.ytimg.com/vi/aZRMt-fHQKE/mqdefault.jpg",
-   "views": 24782,
-   "likes": 547,
+   "views": 25115,
+   "likes": 549,
    "comments": 4
   },
   {
@@ -99,7 +109,7 @@
    "published": "2026-12-25T19:30:22Z",
    "duration": 101,
    "thumb": "https://i.ytimg.com/vi/KfuotYkSYkI/mqdefault.jpg",
-   "views": 3479,
+   "views": 3484,
    "likes": 64,
    "comments": 0
   },
@@ -129,7 +139,7 @@
    "published": "2026-12-24T21:30:25Z",
    "duration": 79,
    "thumb": "https://i.ytimg.com/vi/FRYHLbS3Hwk/mqdefault.jpg",
-   "views": 1803,
+   "views": 1804,
    "likes": 38,
    "comments": 0
   },
@@ -219,7 +229,7 @@
    "published": "2026-12-15T20:59:27Z",
    "duration": 111,
    "thumb": "https://i.ytimg.com/vi/NTTxBq9iUZM/mqdefault.jpg",
-   "views": 1292,
+   "views": 1294,
    "likes": 30,
    "comments": 0
   },
@@ -636,25 +646,6 @@
     "1Cl7bDr4AZA": 1233,
     "swZW4oqivxE": 1271,
     "O0FypmBZ7E4": 18,
-    "udKb8RWEOgM": 155
-   }
-  },
-  {
-   "ts": "2026-12-19T00:28:42.779Z",
-   "views": 10171,
-   "channelViews": 9194,
-   "subs": 10,
-   "videos": 10,
-   "v": {
-    "JUXT36ZD12w": 934,
-    "N3a-_tpbg0E": 1253,
-    "D6aQmsFkQMs": 1331,
-    "CYRK5N4erCk": 1478,
-    "NTTxBq9iUZM": 1272,
-    "NIMKbOUHFgI": 1214,
-    "1Cl7bDr4AZA": 1234,
-    "swZW4oqivxE": 1281,
-    "O0FypmBZ7E4": 19,
     "udKb8RWEOgM": 155
    }
   },
@@ -1939,6 +1930,42 @@
     "D6aQmsFkQMs": 1362,
     "CYRK5N4erCk": 1490,
     "NTTxBq9iUZM": 1292,
+    "NIMKbOUHFgI": 1215,
+    "1Cl7bDr4AZA": 1248,
+    "swZW4oqivxE": 1288,
+    "O0FypmBZ7E4": 20,
+    "udKb8RWEOgM": 158
+   }
+  },
+  {
+   "ts": "2027-01-02T13:39:53.138Z",
+   "views": 60766,
+   "channelViews": 56852,
+   "subs": 83,
+   "videos": 27,
+   "v": {
+    "ll-odLm_MyM": 283,
+    "YGj_9Rkk_9c": 1176,
+    "IMgMcuEYHV8": 4198,
+    "-22msyipTB8": 2075,
+    "aZRMt-fHQKE": 25115,
+    "xpJa4jmLy8A": 1073,
+    "m9ey_56JBBA": 1364,
+    "NJZS51AlynE": 4,
+    "ieeFC8TOo7g": 1487,
+    "KfuotYkSYkI": 3484,
+    "bGubvXVFLZs": 1438,
+    "PXdDILbfPpw": 2119,
+    "FRYHLbS3Hwk": 1804,
+    "cGip7ro0nwc": 1201,
+    "uJwlJ9RxLMY": 553,
+    "pNeP1eF9DsY": 1266,
+    "-mp6HpckGAw": 1326,
+    "JUXT36ZD12w": 1443,
+    "N3a-_tpbg0E": 1282,
+    "D6aQmsFkQMs": 1362,
+    "CYRK5N4erCk": 1490,
+    "NTTxBq9iUZM": 1294,
     "NIMKbOUHFgI": 1215,
     "1Cl7bDr4AZA": 1248,
     "swZW4oqivxE": 1288,
