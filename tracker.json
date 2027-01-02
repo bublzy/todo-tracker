@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 192,
-  "updated": "2027-01-02T14:58:11.251Z",
+  "updated": "2027-01-02T14:58:15.722Z",
   "tasks": [
     {
       "id": 1,
@@ -7126,7 +7126,7 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 50,
       "steps": [
         {
@@ -7148,7 +7148,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T14:58:03.308Z",
-      "updated": "2027-01-02T14:58:11.249Z",
+      "updated": "2027-01-02T14:58:15.721Z",
       "started": "2027-01-02T14:58:03.308Z",
       "completed": null
     }
@@ -19323,6 +19323,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Написать варианты — Варианты: «Наука выжить», «Побудь муравьём»",
+      "progress": 50
+    },
+    {
+      "ts": "2027-01-02T14:58:15.721Z",
+      "task": 191,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Жду, какое имя выберет владелец",
       "progress": 50
     }
   ]
