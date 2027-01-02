@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 191,
-  "updated": "2027-01-02T14:49:23.705Z",
+  "nextId": 192,
+  "updated": "2027-01-02T14:58:03.311Z",
   "tasks": [
     {
       "id": 1,
@@ -7117,6 +7117,39 @@
       "created": "2027-01-02T11:34:12.063Z",
       "updated": "2027-01-02T14:49:23.704Z",
       "started": "2027-01-02T11:34:12.063Z",
+      "completed": null
+    },
+    {
+      "id": 191,
+      "title": "Новое имя и описание научного канала на YouTube",
+      "description": "",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Посмотреть текущее имя и описание",
+          "done": false
+        },
+        {
+          "text": "Написать варианты",
+          "done": false
+        },
+        {
+          "text": "Поменять на YouTube",
+          "done": false
+        },
+        {
+          "text": "Обновить аватар и шапку",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2027-01-02T14:58:03.308Z",
+      "updated": "2027-01-02T14:58:03.311Z",
+      "started": "2027-01-02T14:58:03.308Z",
       "completed": null
     }
   ],
@@ -19261,6 +19294,20 @@
       "actor": "claude",
       "msg": "Ждём, что Instagram ответит владельцу по странице oddbutscience",
       "progress": 86
+    },
+    {
+      "ts": "2027-01-02T14:58:03.311Z",
+      "task": 191,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2027-01-02T14:58:03.311Z",
+      "task": 191,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
