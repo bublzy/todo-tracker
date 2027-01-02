@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 196,
-  "updated": "2027-01-02T15:54:03.294Z",
+  "updated": "2027-01-02T16:22:40.829Z",
   "tasks": [
     {
       "id": 1,
@@ -7251,7 +7251,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 40,
+      "progress": 60,
       "steps": [
         {
           "text": "Сценарий без озвучки",
@@ -7263,7 +7263,7 @@
         },
         {
           "text": "Рендер ролика",
-          "done": false
+          "done": true
         },
         {
           "text": "Звук, подписи и обложка",
@@ -7276,7 +7276,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T15:43:27.266Z",
-      "updated": "2027-01-02T15:54:03.293Z",
+      "updated": "2027-01-02T16:22:40.828Z",
       "started": "2027-01-02T15:43:27.266Z",
       "completed": null
     }
@@ -19705,6 +19705,14 @@
       "actor": "claude",
       "msg": "Сцены и пробные кадры",
       "progress": 40
+    },
+    {
+      "ts": "2027-01-02T16:22:40.828Z",
+      "task": 195,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер ролика",
+      "progress": 60
     }
   ]
 }
