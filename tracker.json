@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 191,
-  "updated": "2027-01-02T13:02:02.458Z",
+  "updated": "2027-01-02T13:06:35.102Z",
   "tasks": [
     {
       "id": 1,
@@ -7081,7 +7081,7 @@
         "ролик"
       ],
       "priority": "normal",
-      "status": "doing",
+      "status": "blocked",
       "progress": 86,
       "steps": [
         {
@@ -7115,7 +7115,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T11:34:12.063Z",
-      "updated": "2027-01-02T13:02:02.456Z",
+      "updated": "2027-01-02T13:06:35.099Z",
       "started": "2027-01-02T11:34:12.063Z",
       "completed": null
     }
@@ -19214,6 +19214,14 @@
       "type": "step",
       "actor": "claude",
       "msg": "Обложка и проверка",
+      "progress": 86
+    },
+    {
+      "ts": "2027-01-02T13:06:35.099Z",
+      "task": 190,
+      "type": "blocked",
+      "actor": "claude",
+      "msg": "Русская версия вышла: youtube.com/shorts/ll-odLm_MyM. Для английской Instagram просит владельца подтвердить, что аккаунтом пользуется человек.",
       "progress": 86
     }
   ]
