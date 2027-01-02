@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 196,
-  "updated": "2027-01-02T15:43:27.268Z",
+  "updated": "2027-01-02T15:53:59.186Z",
   "tasks": [
     {
       "id": 1,
@@ -7251,11 +7251,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 20,
       "steps": [
         {
           "text": "Сценарий без озвучки",
-          "done": false
+          "done": true
         },
         {
           "text": "Сцены и пробные кадры",
@@ -7276,7 +7276,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T15:43:27.266Z",
-      "updated": "2027-01-02T15:43:27.268Z",
+      "updated": "2027-01-02T15:53:59.184Z",
       "started": "2027-01-02T15:43:27.266Z",
       "completed": null
     }
@@ -19689,6 +19689,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2027-01-02T15:53:59.184Z",
+      "task": 195,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сценарий без озвучки",
+      "progress": 20
     }
   ]
 }
