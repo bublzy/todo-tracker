@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 190,
-  "updated": "2027-01-02T10:47:13.169Z",
+  "updated": "2027-01-02T10:47:17.036Z",
   "tasks": [
     {
       "id": 1,
@@ -7051,7 +7051,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 33,
+      "progress": 67,
       "steps": [
         {
           "text": "YouTube",
@@ -7059,7 +7059,7 @@
         },
         {
           "text": "Instagram",
-          "done": false
+          "done": true
         },
         {
           "text": "Сравнение и выводы",
@@ -7068,7 +7068,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T10:40:17.863Z",
-      "updated": "2027-01-02T10:47:13.167Z",
+      "updated": "2027-01-02T10:47:17.034Z",
       "started": "2027-01-02T10:40:17.863Z",
       "completed": null
     }
@@ -19068,6 +19068,14 @@
       "actor": "claude",
       "msg": "YouTube",
       "progress": 33
+    },
+    {
+      "ts": "2027-01-02T10:47:17.034Z",
+      "task": 189,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Instagram",
+      "progress": 67
     }
   ]
 }
