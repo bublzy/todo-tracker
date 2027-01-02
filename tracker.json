@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 189,
-  "updated": "2027-01-02T00:08:43.059Z",
+  "updated": "2027-01-02T00:08:47.226Z",
   "tasks": [
     {
       "id": 1,
@@ -7007,8 +7007,8 @@
         "наука"
       ],
       "priority": "normal",
-      "status": "doing",
-      "progress": 83,
+      "status": "done",
+      "progress": 100,
       "steps": [
         {
           "text": "Сценарий и голос",
@@ -7020,7 +7020,7 @@
         },
         {
           "text": "Рендер",
-          "done": false
+          "done": true
         },
         {
           "text": "Обложка",
@@ -7037,9 +7037,9 @@
       ],
       "actor": "claude",
       "created": "2027-01-01T23:38:44.409Z",
-      "updated": "2027-01-02T00:08:43.058Z",
+      "updated": "2027-01-02T00:08:47.226Z",
       "started": "2027-01-01T23:38:44.409Z",
-      "completed": null
+      "completed": "2027-01-02T00:08:47.225Z"
     }
   ],
   "events": [
@@ -19007,6 +19007,14 @@
       "actor": "claude",
       "msg": "YouTube",
       "progress": 83
+    },
+    {
+      "ts": "2027-01-02T00:08:47.226Z",
+      "task": 188,
+      "type": "done",
+      "actor": "claude",
+      "msg": "Вышел на «Наука — Сегодня»: https://youtube.com/shorts/YGj_9Rkk_9c (74 с, русский голос, обложка «ВЫПУСТИ МЕНЯ!»)",
+      "progress": 100
     }
   ]
 }
