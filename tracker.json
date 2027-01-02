@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 196,
-  "updated": "2027-01-02T15:53:59.186Z",
+  "updated": "2027-01-02T15:54:03.294Z",
   "tasks": [
     {
       "id": 1,
@@ -7251,7 +7251,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 20,
+      "progress": 40,
       "steps": [
         {
           "text": "Сценарий без озвучки",
@@ -7259,7 +7259,7 @@
         },
         {
           "text": "Сцены и пробные кадры",
-          "done": false
+          "done": true
         },
         {
           "text": "Рендер ролика",
@@ -7276,7 +7276,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T15:43:27.266Z",
-      "updated": "2027-01-02T15:53:59.184Z",
+      "updated": "2027-01-02T15:54:03.293Z",
       "started": "2027-01-02T15:43:27.266Z",
       "completed": null
     }
@@ -19697,6 +19697,14 @@
       "actor": "claude",
       "msg": "Сценарий без озвучки",
       "progress": 20
+    },
+    {
+      "ts": "2027-01-02T15:54:03.293Z",
+      "task": 195,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Сцены и пробные кадры",
+      "progress": 40
     }
   ]
 }
