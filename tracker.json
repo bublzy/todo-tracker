@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 192,
-  "updated": "2027-01-02T15:11:59.400Z",
+  "nextId": 193,
+  "updated": "2027-01-02T15:12:03.426Z",
   "tasks": [
     {
       "id": 1,
@@ -7150,6 +7150,35 @@
       "created": "2027-01-02T14:58:03.308Z",
       "updated": "2027-01-02T15:11:59.399Z",
       "started": "2027-01-02T14:58:03.308Z",
+      "completed": null
+    },
+    {
+      "id": 192,
+      "title": "Правила и карточка: романтичный ролик без слов",
+      "description": "Разбор примера из Instagram по просьбе владельца",
+      "project": "reels",
+      "tags": [],
+      "priority": "normal",
+      "status": "todo",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Посмотреть пример",
+          "done": false
+        },
+        {
+          "text": "Выписать правила",
+          "done": false
+        },
+        {
+          "text": "Сделать карточку сценария",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2027-01-02T15:12:03.424Z",
+      "updated": "2027-01-02T15:12:03.426Z",
+      "started": null,
       "completed": null
     }
   ],
@@ -19363,6 +19392,13 @@
       "actor": "claude",
       "msg": "Делаю макет шапки и аватара под новое имя",
       "progress": 50
+    },
+    {
+      "ts": "2027-01-02T15:12:03.426Z",
+      "task": 192,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
