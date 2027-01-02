@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 192,
-  "updated": "2027-01-02T14:58:03.311Z",
+  "updated": "2027-01-02T14:58:07.443Z",
   "tasks": [
     {
       "id": 1,
@@ -7127,11 +7127,11 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 0,
+      "progress": 25,
       "steps": [
         {
           "text": "Посмотреть текущее имя и описание",
-          "done": false
+          "done": true
         },
         {
           "text": "Написать варианты",
@@ -7148,7 +7148,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T14:58:03.308Z",
-      "updated": "2027-01-02T14:58:03.311Z",
+      "updated": "2027-01-02T14:58:07.440Z",
       "started": "2027-01-02T14:58:03.308Z",
       "completed": null
     }
@@ -19308,6 +19308,14 @@
       "type": "started",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2027-01-02T14:58:07.440Z",
+      "task": 191,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Посмотреть текущее имя и описание",
+      "progress": 25
     }
   ]
 }
