@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 191,
-  "updated": "2027-01-02T11:58:32.477Z",
+  "updated": "2027-01-02T12:03:57.691Z",
   "tasks": [
     {
       "id": 1,
@@ -7082,7 +7082,7 @@
       ],
       "priority": "normal",
       "status": "doing",
-      "progress": 57,
+      "progress": 71,
       "steps": [
         {
           "text": "Факты и сценарий",
@@ -7102,7 +7102,7 @@
         },
         {
           "text": "Рендер и сборка",
-          "done": false
+          "done": true
         },
         {
           "text": "Обложка и проверка",
@@ -7115,7 +7115,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T11:34:12.063Z",
-      "updated": "2027-01-02T11:58:32.476Z",
+      "updated": "2027-01-02T12:03:57.688Z",
       "started": "2027-01-02T11:34:12.063Z",
       "completed": null
     }
@@ -19185,6 +19185,14 @@
       "actor": "claude",
       "msg": "Черновики всех планов",
       "progress": 57
+    },
+    {
+      "ts": "2027-01-02T12:03:57.688Z",
+      "task": 190,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Рендер и сборка",
+      "progress": 71
     }
   ]
 }
