@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 193,
-  "updated": "2027-01-02T15:18:31.878Z",
+  "updated": "2027-01-02T15:23:07.841Z",
   "tasks": [
     {
       "id": 1,
@@ -7127,7 +7127,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 50,
+      "progress": 75,
       "steps": [
         {
           "text": "Посмотреть текущее имя и описание",
@@ -7143,12 +7143,12 @@
         },
         {
           "text": "Обновить аватар и шапку",
-          "done": false
+          "done": true
         }
       ],
       "actor": "claude",
       "created": "2027-01-02T14:58:03.308Z",
-      "updated": "2027-01-02T15:18:31.877Z",
+      "updated": "2027-01-02T15:23:07.839Z",
       "started": "2027-01-02T14:58:03.308Z",
       "completed": null
     },
@@ -19454,6 +19454,14 @@
       "actor": "claude",
       "msg": "Выбрано имя «Big Oops Theory», меняю на YouTube",
       "progress": 50
+    },
+    {
+      "ts": "2027-01-02T15:23:07.839Z",
+      "task": 191,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Обновить аватар и шапку — Новые аватар и шапка стоят на канале",
+      "progress": 75
     }
   ]
 }
