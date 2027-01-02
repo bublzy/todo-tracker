@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 195,
-  "updated": "2027-01-02T15:37:38.923Z",
+  "nextId": 196,
+  "updated": "2027-01-02T15:43:27.268Z",
   "tasks": [
     {
       "id": 1,
@@ -7242,6 +7242,43 @@
       "updated": "2027-01-02T15:37:38.923Z",
       "started": "2027-01-02T15:35:09.167Z",
       "completed": "2027-01-02T15:37:38.922Z"
+    },
+    {
+      "id": 195,
+      "title": "Ролик-мем «Кот уснул на тебе»",
+      "description": "",
+      "project": "Funny Stuff Zone",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Сценарий без озвучки",
+          "done": false
+        },
+        {
+          "text": "Сцены и пробные кадры",
+          "done": false
+        },
+        {
+          "text": "Рендер ролика",
+          "done": false
+        },
+        {
+          "text": "Звук, подписи и обложка",
+          "done": false
+        },
+        {
+          "text": "Проверить и выложить",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2027-01-02T15:43:27.266Z",
+      "updated": "2027-01-02T15:43:27.268Z",
+      "started": "2027-01-02T15:43:27.266Z",
+      "completed": null
     }
   ],
   "events": [
@@ -19638,6 +19675,20 @@
       "actor": "claude",
       "msg": "Иконка с лицом героя стоит на канале",
       "progress": 100
+    },
+    {
+      "ts": "2027-01-02T15:43:27.268Z",
+      "task": 195,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2027-01-02T15:43:27.268Z",
+      "task": 195,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
