@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 195,
-  "updated": "2027-01-02T15:37:27.880Z",
+  "updated": "2027-01-02T15:37:31.605Z",
   "tasks": [
     {
       "id": 1,
@@ -7222,7 +7222,7 @@
       "tags": [],
       "priority": "normal",
       "status": "doing",
-      "progress": 33,
+      "progress": 67,
       "steps": [
         {
           "text": "Отрендерить лицо крупно",
@@ -7230,7 +7230,7 @@
         },
         {
           "text": "Собрать иконку",
-          "done": false
+          "done": true
         },
         {
           "text": "Поставить на канал",
@@ -7239,7 +7239,7 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T15:35:09.167Z",
-      "updated": "2027-01-02T15:37:27.879Z",
+      "updated": "2027-01-02T15:37:31.604Z",
       "started": "2027-01-02T15:35:09.167Z",
       "completed": null
     }
@@ -19614,6 +19614,14 @@
       "actor": "claude",
       "msg": "Отрендерить лицо крупно",
       "progress": 33
+    },
+    {
+      "ts": "2027-01-02T15:37:31.604Z",
+      "task": 194,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Собрать иконку",
+      "progress": 67
     }
   ]
 }
