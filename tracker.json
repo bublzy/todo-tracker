@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "nextId": 194,
-  "updated": "2027-01-02T15:33:30.104Z",
+  "nextId": 195,
+  "updated": "2027-01-02T15:35:09.169Z",
   "tasks": [
     {
       "id": 1,
@@ -7213,6 +7213,35 @@
       "updated": "2027-01-02T15:33:30.104Z",
       "started": "2027-01-02T15:27:26.299Z",
       "completed": "2027-01-02T15:33:30.103Z"
+    },
+    {
+      "id": 194,
+      "title": "Иконка Funny Stuff Zone с лицом героя",
+      "description": "",
+      "project": "Funny Stuff Zone",
+      "tags": [],
+      "priority": "normal",
+      "status": "doing",
+      "progress": 0,
+      "steps": [
+        {
+          "text": "Отрендерить лицо крупно",
+          "done": false
+        },
+        {
+          "text": "Собрать иконку",
+          "done": false
+        },
+        {
+          "text": "Поставить на канал",
+          "done": false
+        }
+      ],
+      "actor": "claude",
+      "created": "2027-01-02T15:35:09.167Z",
+      "updated": "2027-01-02T15:35:09.169Z",
+      "started": "2027-01-02T15:35:09.167Z",
+      "completed": null
     }
   ],
   "events": [
@@ -19563,6 +19592,20 @@
       "actor": "claude",
       "msg": "Новые шапка и аватар с котами стоят на канале, обложки роликов без изменений",
       "progress": 100
+    },
+    {
+      "ts": "2027-01-02T15:35:09.169Z",
+      "task": 194,
+      "type": "created",
+      "actor": "claude",
+      "progress": 0
+    },
+    {
+      "ts": "2027-01-02T15:35:09.169Z",
+      "task": 194,
+      "type": "started",
+      "actor": "claude",
+      "progress": 0
     }
   ]
 }
