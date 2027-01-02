@@ -1,7 +1,7 @@
 {
   "version": 1,
   "nextId": 193,
-  "updated": "2027-01-02T15:12:03.426Z",
+  "updated": "2027-01-02T15:17:01.732Z",
   "tasks": [
     {
       "id": 1,
@@ -7159,12 +7159,12 @@
       "project": "reels",
       "tags": [],
       "priority": "normal",
-      "status": "todo",
-      "progress": 0,
+      "status": "doing",
+      "progress": 33,
       "steps": [
         {
           "text": "Посмотреть пример",
-          "done": false
+          "done": true
         },
         {
           "text": "Выписать правила",
@@ -7177,8 +7177,8 @@
       ],
       "actor": "claude",
       "created": "2027-01-02T15:12:03.424Z",
-      "updated": "2027-01-02T15:12:03.426Z",
-      "started": null,
+      "updated": "2027-01-02T15:17:01.732Z",
+      "started": "2027-01-02T15:17:01.730Z",
       "completed": null
     }
   ],
@@ -19399,6 +19399,14 @@
       "type": "created",
       "actor": "claude",
       "progress": 0
+    },
+    {
+      "ts": "2027-01-02T15:17:01.732Z",
+      "task": 192,
+      "type": "step",
+      "actor": "claude",
+      "msg": "Посмотреть пример",
+      "progress": 33
     }
   ]
 }
